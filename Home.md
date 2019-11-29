@@ -12,3 +12,7 @@
 * Set W=2048 and H=4096 as "360 View Output" and W=2048 as "Cube Map".
 * Start recording (you may tick "Exit Playmode").
 * Upload video to YouTube as described [here](https://support.google.com/youtube/answer/6178631?hl=de).
+
+# Disable/enable VR support
+* Windows=>"SteamVR Input"=>"Advanced Settings"=>"SteamVR Settings": Uncheck "Auto-enable VR"
+* Edit=>"Project Settings"=>Player=>"XR Settings": Check/uncheck "Virtual Reality Supported"
