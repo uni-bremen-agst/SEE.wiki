@@ -1,5 +1,5 @@
 # Prerequisites for Compiling SEE
-* Unity version 2019.2.13f1
+* Unity version 2019.2.15f1
 * Visual Studio 2017 or 2019 (Community edition suffices) with C# and Unity Support package
 
 # 3d 360° Video Production
