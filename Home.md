@@ -8,6 +8,7 @@
 # Table of contents
 
 [Animation of the Code Evolution](EvolutionAnimation)
+
 [Video Recording](VideoRecording)
 
 # Disable/enable VR support
