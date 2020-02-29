@@ -2,6 +2,9 @@
 * Unity version 2019.2.15f1
 * Visual Studio 2017 or 2019 (Community edition suffices) with C# and Unity Support package
 
+# Known problems
+* For large cities with deeply nested node hierarchies, there is a periodic lag during game play when the game is played in the Unity editor without option "Maximize On Play". The problem can be avoided by activating "Maximize On Play". The problem seem to be the NodeRefs requiring the Unity editor to run long-lasting internal updates. Apparently, this problem has occurred only in very recent versions of Unity.
+
 # 3d 360° Video Production
 * Plugin Unity Recorder (can be installed by the Unity package manager when preview packages are enabled through the "Advanced" menu
 * Add script ScriptableCamera.cs as a component to MainCamera in the scene. Enter path of camera through the Inspector window as parameters of this script. Enable this script and disable the FlyCamera.cs script attached to the camera, too.
