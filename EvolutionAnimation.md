@@ -1,18 +1,43 @@
 # Preparing the scene
-Add an instance of AnimationManager prefab to the scene. It has three components:
-   *  A block or house renderer used to draw the leaf nodes.
-   *  A state manager with the following possible settings: 
-       *  the GXL folder containing the evolutionary GXL data files are contained in
-       *  a toggle deciding whether blocks or buildings should be used for leaf nodes; if activated, blocks will be used
-       *  the upper limit of revisions that will be loaded from the GXL data folder
-   *  An animation with the following possible settings:
-       *  the main camera; this camera must have a FlyCamera component attached to it, otherwise one cannot navigate during the game
-       *  the in-game canvas (an instance of AnimationCanvas; already set by the prefab)
-       *  the main menu canvas (an instance of GameMenuCanvas; already set by the prefab)
-       *  the stage manager (must be the parent of this Animation script)
 
-In addition to an AnimationManager, the scene must contain - as usual - a main camera with an instance of FlyCamera attached to it and all other kind of game objects generally added to a SEE scene (e.g., CScapeCity, Directional Light, EventTystem).
+You will find a Unity scene prepared for animating an evolving code city in Assets/Scenes/AnimationScene.unity.
+
+If you want to create your own scene, follow these steps:
+
+## Game Objects normally required
+
+In addition to the game objects described in the following, your scene must contain - as usual - a main camera with an instance of FlyCamera attached to it (see next subsection) and all other kind of game objects generally added to a SEE scene (e.g., CScapeCity, Directional Light, EventTystem).
+
+If you want to (optional, purely for the aesthetics), you can select "Window=>Rendering=>Lighting Settings" to open the lighting settings. Click on the right dotted circle next to the field "Skybox Material" to select WispySkyboxMat.
+
+## Prepare Main Camera
+
+Add a component "Fly Camera (Script)" to the Main Camera of your scene. You can configure that component as you wish by way of various parameters concerning speed, acceleration, and the like. You should consider to increase the "Far" parameter of the "Clipping Planes" of the main camera (e.g., 10000) depending upon the size of your city so that the whole city can be seen from afar. 
+
+## Setting up the animation
+
+Add an instance of Assets/Prefabs/Animation/SEECityEvolutionAnimation.prefab to the scene. It has two children: 
+1. AnimationCanvas: The UI canvas to be shown while the animation is running.
+1. RevisionSelectionCanvas: The UI canvas that allows a user to select the graph revision to start the animation with.
+
+During game play, a user can toggle between the two with the ESC key or "Close" button, respectively.
+
+The SEECityEvolutionAnimation has the following component attached to it (can be seen in the Inspector window):
+
+* AnimationInteraction: Takes care of the user interactions it receives from the AnimationCanvas and RevisionSelectionCanvas.
+
+In addition to that, you need to add a component "SEE City Evolution" to it (use button "Add Component"):
+
+* SEECityEvolution: Allows a user to configure the code city visualization.
+
+### Configuring AnimationInteraction
+
+For the AnimationInteraction component, you must assign the FlyCamera component of the the main camera of the scene to  the attribute "Fly Camera". To do so, click on the circle with a dot icon right on the attribute field and select the main camera.
+
+### Configuring SEECityEvolution
+
+Here you can configure various attributes influencing the visualization. They become effective only when the game starts. One of the most important aspects is the selection of the data. The data path prefix is the directory in which the GXL files of the graph series is looked up. You can select the directory by way of the "Select" button next to it. The GXL files must follow the convention BASE-XXX.gxl where BASE is a base name equal for all graph data files and XXX is a number. The files will be read in lexical order, which determines the time series of the graphs. Each GXL file describes a complete graph as it could be visualized in the non-animated visualization of a single code city. The mapping between nodes of two subsequent graphs is based on the node attribute Linkage.Name. The field "Maximal revisions" determines the maximal number of GXL files read. It can be used if there are too many large graphs to be rendered. Example graph series can be found in "Data\GXL\animation-clones".
 
 # Interactions during game play
 
-When you start the game, you can first press the close button to close the game menu. Then the animation canvas is activated. In that mode, you can use the L key to show the previous revision and the K key to show the next revision. Tab activated the automatic mode which plays all revisions until the last one automatically. ESC brings you back to the game menu, in which you can select the first revision from the selection box.
+When you start the game, you can first press the close button or ESK key to close the game menu. Then the animation canvas is activated. In that mode, you can use the L key to show the previous revision and the K key to show the next revision. Tab activates the automatic mode which plays all revisions until the last one automatically. By pressing any number between 0 and 9, you can change the time for the animation: 1 is for very short cycles and 9 for very long ones. While the animation is running you can navigate around the scene as usual. ESC brings you back to the game menu, in which you can select the first revision to start from in the selection box.
