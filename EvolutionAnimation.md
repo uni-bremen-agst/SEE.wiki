@@ -4,6 +4,10 @@ You will find a Unity scene prepared for animating an evolving code city in Asse
 
 If you want to create your own scene, follow these steps:
 
+## Preparations shared with non-animated code cities
+
+Take the [steps that are required for non-animated code cities](NonAnimatedScene), too.
+
 ## Game Objects normally required
 
 In addition to the game objects described in the following, your scene must contain - as usual - a main camera with an instance of FlyCamera attached to it (see next subsection) and all other kind of game objects generally added to a SEE scene (e.g., CScapeCity, Directional Light, EventTystem).
