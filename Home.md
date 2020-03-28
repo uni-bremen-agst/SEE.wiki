@@ -7,7 +7,9 @@
 
 # Table of contents
 
-[Animation of the Code Evolution](EvolutionAnimation)
+[Showing only one version of a Code City](NonAnimatedScene)
+
+[Animation of the City Evolution](EvolutionAnimation)
 
 [Video Recording](VideoRecording)
 
