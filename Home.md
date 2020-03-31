@@ -7,6 +7,8 @@
 
 # Table of contents
 
+[Developer information](DeveloperInformation)
+
 [Showing only one version of a Code City](NonAnimatedScene)
 
 [Animation of the City Evolution](EvolutionAnimation)
