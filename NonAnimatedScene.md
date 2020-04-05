@@ -75,6 +75,7 @@ Hierarchical show the nesting of inner nodes and leaves. There is generally a de
 * **Edge layout** allows you to determine how edges should be drawn (see below).
 * **Edge width** defines the width of the lines drawn for edges.
 * **Edges above blocks** determines whether edges are draw above the game objects from roof to roof. If you are not selecting this option, the edges will be drawn underneath the game objects from their grounds to grounds, that is, below the city.
+* **Bundling tension** specifies the tension by which hierarchically bundled edges are attracted. The value must be in the range from 0 to 1, where 0 results in straight edges and 1 in maximally bundled edges. The recommended value is 0.85.
 
 **Edge layouts**
 
