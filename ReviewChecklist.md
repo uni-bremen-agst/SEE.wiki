@@ -2,7 +2,7 @@
 
 ## Documentation
 
-* Every declaration **including private and protected **ones must be documented in the [C# documentation comments style](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/documentation-comments).
+* Every declaration **including private and protected** ones must be documented in the [C# documentation comments style](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/documentation-comments).
 * All parameters and the return type of a method must be documented. The summary must state preconditions explicitly (e.g., whether or not a parameter may be null).
 
 ## Code Formatting
