@@ -9,7 +9,7 @@ choco install unity-hub
 choco install visualstudio2019community
 ```
 
-If you have a professional license, you may want to replace `visualstudio2019community` with `visualstudio2019professional`. While installing the packages, you have to confirm several dialogs with `Y<Enter>`. The installation of Visual Studio takes some time. Be patient.
+If you have a professional license, you may want to replace `visualstudio2019community` with `visualstudio2019professional`. While installing the packages, you have to confirm several dialogs with `Y<Enter>`. The installation of Visual Studio takes quite some time. Be patient.
 
 ## Object serialization
 
