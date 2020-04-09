@@ -4,7 +4,7 @@
 You can install the required tools with the Windows package manager [Chocolatey](https://chocolatey.org):
 
 ```bash
-choco install choco install unity
+choco install unity
 choco install unity-hub
 choco install visualstudio2019community
 ```
