@@ -1,5 +1,16 @@
 # Developer Information
 
+## [WIP] Required Tools
+You can install the required tools with the Windows package manager [Chocolatey](https://chocolatey.org):
+
+```bash
+choco install choco install unity
+choco install unity-hub
+choco install visualstudio2019community
+```
+
+If you have a professional license, you may want to replace `visualstudio2019community` with `visualstudio2019professional`. While installing the packages, you have to confirm several dialogs with `Y<Enter>`.
+
 ## Object serialization
 
 Serialization of objects is a very important topic. Objects created in the editor mode will first be serialized before the game actually starts. Moreover, serialization takes also place when you view or edit an object in Unity's inspector.
