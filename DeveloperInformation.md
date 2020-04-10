@@ -9,7 +9,7 @@ choco install unity-hub --yes
 choco install visualstudio2019community --yes
 ```
 
-If you have a professional license, you may want to replace `visualstudio2019community` with `visualstudio2019professional`. The installation of Visual Studio may take quite some time. Be patient. After installing Visual Studio, run `Visual Studio Installer` and press `Modify`. Select the package `Game development with Unity` and apply the changes with `Modify`. Run `Unity Hub` and log in with your user credentials (create a new account if necessary). 
+If you have a professional license, you may want to replace `visualstudio2019community` with `visualstudio2019professional`. The installation of Visual Studio may take quite some time. Be patient. After installing Visual Studio, run `Visual Studio Installer` and press `Modify`. Select the package `Game development with Unity` and apply the changes with `Modify`. Run `Unity Hub` and log in with your user credentials (create a new account if necessary). Wait a few seconds until your Unity license was recognized or acquire a new one. Install the latest stable version of the Unity SDK (`Installs` => `Add`). If selected, deselect `Microsoft Visual Studio Community 2019` as it has already been installed with Chocolatey.
 
 ## Object serialization
 
