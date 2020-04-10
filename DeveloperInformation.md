@@ -13,7 +13,7 @@ If you have a professional license, you may want to replace `visualstudio2019com
 
 ```bash
 git clone https://github.com/uni-bremen-agst/SEE
-`
+```
 
 ## Object serialization
 
