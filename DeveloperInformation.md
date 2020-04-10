@@ -9,12 +9,18 @@ choco install unity-hub --yes
 choco install visualstudio2019community --yes
 ```
 
-If you have a professional license, you may want to replace `visualstudio2019community` with `visualstudio2019professional`. The installation of Visual Studio may take quite some time. Be patient. After installing Visual Studio, run `Visual Studio Installer` and press `Modify`. Select the package `Game development with Unity` and apply the changes with `Modify`. Run `Unity Hub` and log in with your user credentials (create a new account if necessary). Wait a few seconds until your Unity license was recognized or acquire a new one. Install the latest stable version of the Unity SDK. You'll find your installations at `Installs`. When installing a new SDK version, deselect the module `Microsoft Visual Studio Community 2019` as it has already been installed with Chocolatey. Clone the repository:
+If you have a professional license, you may want to replace `visualstudio2019community` with `visualstudio2019professional`. The installation of Visual Studio may take quite some time. Be patient.
+
+After installing Visual Studio, run `Visual Studio Installer` and press `Modify`. Select the package `Game development with Unity` and apply the changes with `Modify`. Run Visual Studio by pressing the `Launch` button at the main menu of `Visual Studio Installer`. Log in with your user credentials (your Microsoft account). If necessary, create a new account.
+
+Run `Unity Hub` and log in with your user credentials. If necessary, create a new account. Wait a few seconds until your Unity license was recognized or acquire a new one. Install the latest stable version of the Unity SDK. You'll find your installations at `Installs`. When installing a new SDK version, deselect the module `Microsoft Visual Studio Community 2019` as it has already been installed with Chocolatey.
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/uni-bremen-agst/SEE
 ```
-
+Add SEE to your projects (`Projects` => `Add`).
 ## Object serialization
 
 Serialization of objects is a very important topic. Objects created in the editor mode will first be serialized before the game actually starts. Moreover, serialization takes also place when you view or edit an object in Unity's inspector.
