@@ -9,7 +9,7 @@ choco install unity-hub
 choco install visualstudio2019community
 ```
 
-If you have a professional license, you may want to replace `visualstudio2019community` with `visualstudio2019professional`. While installing the packages, you have to confirm several dialogs with `Y<Enter>`. The installation of Visual Studio takes quite some time. Be patient.
+If you have a professional license, you may want to replace `visualstudio2019community` with `visualstudio2019professional`. While installing the packages, you have to confirm several dialogs with `Y<Enter>`. The installation of Visual Studio may take quite some time. Be patient. After installing Visual Studio, run `Visual Studio Installer` and press `Modify`. Select the package `Game development with Unity` and apply the changes with `Modify`.
 
 ## Object serialization
 
