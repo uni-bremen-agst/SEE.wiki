@@ -20,7 +20,8 @@ Clone the repository:
 ```bash
 git clone https://github.com/uni-bremen-agst/SEE
 ```
-Add SEE to your projects (`Projects` => `Add`).
+Add SEE to your projects (Unity Hub: `Projects` => `Add`).
+
 ## Object serialization
 
 Serialization of objects is a very important topic. Objects created in the editor mode will first be serialized before the game actually starts. Moreover, serialization takes also place when you view or edit an object in Unity's inspector.
