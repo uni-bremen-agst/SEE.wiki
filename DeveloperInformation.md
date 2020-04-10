@@ -1,6 +1,6 @@
 # Developer Information
 
-## [WIP] Required Tools
+## Required Tools
 You can install the required tools with the Windows package manager [Chocolatey](https://chocolatey.org):
 
 ```bash
