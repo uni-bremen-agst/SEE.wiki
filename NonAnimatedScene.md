@@ -91,4 +91,4 @@ The following edge layouts are available:
 
 ## Loading and deleting a city
 
-After configuring the appearance of the city as describe above, press the "Load City" button to load and create the city. If you want to delete the city, press "Delete City". Both buttons are locate at the bottom of the configuration dialog.
+After configuring the appearance of the city as describe above, press the "Load" button to load a graph from disk. When the graph was loaded successfully, all available node types will be listed. Unselect those you do not want to visualize, then hit the "Draw" button. If you made any changes to the settings, you can hit the "Re-Draw" button to update the visualization. The underlying loaded graph will not be loaded again. If you want to delete the city and the loaded graph, press "Delete". All buttons are locate at the bottom of the configuration dialog.
