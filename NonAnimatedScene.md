@@ -7,17 +7,86 @@ The scene MainScene contains all the necessary objects already. You can use it a
 ## Game Objects normally required
 
 Your scene must contain thew following game objects:
-* A main camera with an instance of FlyCamera attached to it (see below).
 * An instance of a CScape City prefab if you want to use CScape buildings.
 * A Directional Light.
 * An EventTystem.
 * A UI Canvas with a text field child named "Objectname". The latter is required to show the name of a selected object.
+* A VRPlayer as an instance of the player rig prefab by SteamVR (Assets/SteamVR/InteractionSystem/Core/Prefabs/Player.prefab). Attached to it must be the SEE's Actor, input device, and action components (see below). The name of that game object must be "VRPlayer".
+* A game object named "GamepadPlayer" with a Camera (its culling mask must exclude UI) and SEE's Actor, input device, and action components (see below).
+* A game object named "DesktopPlayer" with a Camera and SEE's Actor, input device, and action components (see below).
+* A game object named "PlayerSettings" with SEE's PlayerSetting component.
+* A game object named "InControl" created by the menu "GameObject=>InControl=>Manager". This object is required to support gamepads and touchscreens with virtual gamepad controllers. It must have the following child game objects: "Touch Camera", "Touch Stick Left", "Touch Stick Right", and "Touch Button Control". These implement the virtual controllers for touchscreens. They can be created by "GameObject=>InControl=>Touch=>Manager" and then in the inspector when you click on the "InControl" object through the buttons "Create Button Control" and "Create Stick Control". The "Touch Stick Left" should have "Left Stick" as option "Target" and the "Touch Stick Right" should have "Right Stick" as option "Target". The "Touch Button Control" must have "Left Trigger" as option "Target". The targets are the actions defined in Unity's input manager (these were added by InControl).
 
 If you want to (optional, purely for the aesthetics), you can select "Window=>Rendering=>Lighting Settings" to open the lighting settings. Click on the right dotted circle next to the field "Skybox Material" to select WispySkyboxMat.
 
-## Prepare Main Camera
+## Configuring actor, input devices, and actions
 
-Add a component "Fly Camera (Script)" to the Main Camera of your scene. You can configure that component as you wish by way of various parameters concerning speed, acceleration, and the like. You should consider to increase the "Far" parameter of the "Clipping Planes" of the main camera (e.g., 10000) depending upon the size of your city so that the whole city can be seen from afar. 
+### Actor
+
+Every player object (VRPlayer, DesktopPlayer, GamepadPlayer) must have an Actor component.  An actor 
+defines the reactions of the player on input stimuli. It maps input devices onto high-level actions, 
+such as movements or selections, requiring and reacting to these inputs. This mapping can be specified 
+by the user in the inspector. For instance, in a desktop environment, input of input devices
+based on mice or keyboards are mapped onto the respective actions in that kind of environment. 
+In a virtual reality environment, on the other hand, input from VR controllers based on SteamVR
+will be mapped onto actions that may be specific to this kind of environment.
+
+The implementation of high-level actions may be specific to the
+kind of environment (e.g., how feedback is given when the player
+selects an object) and may also require particular kinds of
+inputs (e.g., 2D or 3D directions). Hence, the mapping between
+input devices and actions is not arbitrary.
+
+The reactions of an Actor may depend upon the state of the player or other circumstances.
+
+### Input Devices
+
+An input devices abstracts from the low-level details of the different kinds of controls which 
+depend upon the environment such as keyboard and mouse, touch screen,
+gamepads, or virtual reality controllers. The input devices also 
+hide the concrete implementation (input for virtual reality is
+derived from SteamVR, other data may be derived from Unity's Input
+System or InControl). An input device also lifts the abstraction
+from low-level controls (e.g., a trigger is pressed) to higher-level
+actions (a throttle is activated to give gas).
+
+### Actions
+
+An action implements the behavior as a reaction of an actor onto certain input. 
+They represent higher-level operations of a player such as movements, selections, and the like.
+Some aspects of an actor may be specific to the environment such as VR, Desktop with keyboard
+and mouse, or Gamepads, in which case subclasses are introduced. The common behavior is
+implemented in a super class for an action and the specifics in subclasses derived from it.
+For instance, during selection in VR a ray is visualized to indicate the direction of the
+selection pointer, while no such feedback is given in a Desktop where the player could simply
+select an object through the mouse position.
+
+Actions do not access SteamVR, InControl, or Unity's Input System. Instead, they use the higher-level input
+devices assigned to them to retrieve their necessary input data. The mapping of input devices
+onto actions is specified in an actor (via the Inspector).
+
+### Connecting input devices and actions
+
+The Actor component allows a user to connect input devices and actions in the inspector. There
+is a slot for each kind of input device and supported action. Tool tips explain the purpose 
+of those slots.
+
+The connection between input devices and actions is not arbitrary. As stated above, some actions
+implement specifics of a particular environment. For instance, there is an XRSelection action intended for
+virtual reality environments which gives visual feedback during selection by a ray visualization. It
+expects 3D directions from an XRDirection input device.
+
+The actions and input devices must be added as components of the player game object holding the Actor component.
+Some of these can be further configured. For instance, an XRDirection input device requires the player's hand
+use to give a direction. Once added and configured, the input devices and actions can be assigned to the slots of the Actor component.
+
+The following assignments make sense.
+
+DesktopPlayer:
+
+GamepadPlayer:
+
+VRPlayer: 
 
 ## Add a GameObject with a SEECity or SEECityRandom component (scripts)
 
