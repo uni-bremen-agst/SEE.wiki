@@ -88,6 +88,10 @@ GamepadPlayer:
 
 VRPlayer: 
 
+### Specifying the environment
+
+The object "Player Settings" allows you to select the environment in which the game is run in the property "Player Input Type". "Desktop" refers to a classic desktop environment with keyboard and mouse. "Touch Gamepad" is intended for gamepad controllers. If you have a touch screen, virtual controllers will be available on the screen and the system will react to touches. "VR" is intended for virtual reality environments with head-mounted displays (HMD) and VR controllers.
+
 ## Add a GameObject with a SEECity or SEECityRandom component (scripts)
 
 Add an empty GameObject to your city. Give it a meaningful name.
