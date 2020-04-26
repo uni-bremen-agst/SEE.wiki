@@ -1,9 +1,9 @@
 # Prerequisites for Compiling SEE
-* Unity version 2019.3.8f1
+* Unity version 2019.3.11f1
 * Visual Studio 2017 or 2019 (Community edition suffices) with C# and Unity Support package
 
 # Known problems
-* For large cities with deeply nested node hierarchies, there is a periodic lag during game play when the game is played in the Unity editor without option "Maximize On Play". The problem can be avoided by activating "Maximize On Play". The problem seem to be the NodeRefs requiring the Unity editor to run long-lasting internal updates. Apparently, this problem has occurred only in very recent versions of Unity.
+
 
 # Use cases
 
