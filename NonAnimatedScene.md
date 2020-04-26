@@ -84,9 +84,15 @@ The following assignments make sense.
 
 DesktopPlayer:
 
+[[images/desktopPlayer.png]]
+
 GamepadPlayer:
 
+[[images/gamepadPlayer.png]]
+
 VRPlayer: 
+
+[[images/vrPlayer.png]]
 
 ### Specifying the environment
 
