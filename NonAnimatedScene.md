@@ -6,10 +6,10 @@ The scene MainScene contains all the necessary objects already. You can use it a
 
 ## Game Objects normally required
 
-Your scene must contain thew following game objects:
+Your scene must contain the following game objects:
 * An instance of a CScape City prefab if you want to use CScape buildings.
 * A Directional Light.
-* An EventTystem.
+* An EventSystem.
 * A UI Canvas with a text field child named "Objectname". The latter is required to show the name of a selected object.
 * A VRPlayer as an instance of the player rig prefab by SteamVR (Assets/SteamVR/InteractionSystem/Core/Prefabs/Player.prefab). Attached to it must be the SEE's Actor, input device, and action components (see below). The name of that game object must be "VRPlayer".
 * A game object named "GamepadPlayer" with a Camera (its culling mask must exclude UI) and SEE's Actor, input device, and action components (see below).
