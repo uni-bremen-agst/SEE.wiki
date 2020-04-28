@@ -1,6 +1,6 @@
 # Preparing the scene
 
-You will find a Unity scene prepared for animating an evolving code city in Assets/Scenes/AnimationScene.unity.
+You will find a Unity scene prepared for animating an evolving code city in Assets/Scenes/EvolutionScene.unity.
 
 If you want to create your own scene, follow these steps:
 
