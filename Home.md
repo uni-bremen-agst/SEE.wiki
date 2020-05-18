@@ -18,7 +18,7 @@ There are different Monobehaviour components for each and also different prepare
 # Table of contents
 
 * [Developer information](DeveloperInformation)
-* [Interactions in the game](GameInteraction)
+* [Interactions in the game](Interactions)
 * [Use case: Visualizing static information for only one version of a software](NonAnimatedScene)
 * [Use case: Visualizing static information for a series of versions of a software](EvolutionAnimation)
 * [Use case: Visualizing dynamic calls for only one version of a software](DynamicAnimation)
