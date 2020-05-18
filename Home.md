@@ -1,5 +1,5 @@
 # Prerequisites for Compiling SEE
-* Unity version 2019.3.11f1
+* Unity version 2019.3.13f1
 * Visual Studio 2017 or 2019 (Community edition suffices) with C# and Unity Support package
 
 # Known problems
@@ -18,7 +18,7 @@ There are different Monobehaviour components for each and also different prepare
 # Table of contents
 
 * [Developer information](DeveloperInformation)
-* [Navigation in the game](GameNavigation)
+* [Interactions in the game](GameNavigation)
 * [Use case: Visualizing static information for only one version of a software](NonAnimatedScene)
 * [Use case: Visualizing static information for a series of versions of a software](EvolutionAnimation)
 * [Use case: Visualizing dynamic calls for only one version of a software](DynamicAnimation)
