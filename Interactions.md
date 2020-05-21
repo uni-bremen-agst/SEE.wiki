@@ -1,6 +1,15 @@
 # Interactions in the game
 
-The offered ways of interactions depend upon your environment: desktop with keyboard/mouse, head mounted display with controllers or the leap motion sensor.
+The offered ways of interactions depend upon your environment. SEE supports the following types of environments:
+
+* desktop with keyboard/mouse
+* gamepad and/or touchscreen
+* VR head mounted display with controllers
+* VR head mounted display with the leap motion sensor
+
+The kind of environment a game is to be executed in can be defined in the Player Settings. The Player Settings is game object in the scene where a PlayerSettings component is attached to. Select that object in hierarchy of the scene editor and use the Unity Inspector to select one of the options in the drop-down box for the Player Input Type. 
+
+There are additional options you can set specifically for a VR environment (whether controllers should be visualized along with the player's hand in the game and whether hints on the controller's functions should be visualized).
 
 ## Desktop with keyboard/mouse
 
