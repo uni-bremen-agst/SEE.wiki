@@ -106,9 +106,9 @@ If you want to create a city for a graph that you can load from disk (in GXL for
 
 If you want to create a random graph instead, add a component SEECityRandom to your GameObject. You can specify the type of nodes for inner nodes and leafe nodes, the type of edges between either inner nodes or leaf nodes, the number of inner nodes and leaf nodes as well as the respective edge densities. The edge density is a value between 0 and 1 specifying the likelihood of existence of an edge between any pair of nodes. In addition to that, you can determine the names of leaf node attributes and two parameters for creating their values randomly. The two parameters are the mean and standard deviation of a normal distribution from which to draw the values randomly. These parameters allow you to control the metric values. Which of these metrics you want to visualize and how is defined in the section at the top of the inspector of this component as explained in the following.
 
-## Graph property
+## Location and scale of the generated city
 
-You can specify the center of the graph where to place the center of the generated code city specifying the x, y, and z co-ordinates.
+The game object where the instance of an AbstractCity is attached to as a component defines the position and scale of the generated code city. More precisely, the width along the x axis of the containing game object specifies the width of the generated city. The position of the generated city is the center of the containing game object.
 
 ## Attributes of leaf nodes
 
