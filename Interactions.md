@@ -81,6 +81,8 @@ Selection and grabbing can be canceled by button B.
 
 ### Zooming into composite objects
 
+To zoom into inner objects in a composite object in the object hierarchy, you must first select the object you want to zoom into and then press the right button of the Dpad of the gamepad. To zoom out to the object that was shown just before you zoomed into one of its descendants, you select any object in the hierarchy and then press the left button of the Dpad of the gamepad. To zoom back to the top-most level of the hierarchy, you press the left bumper on the gamepad. Note that zooming uses animation. Until an animation is finished, all user input is ignored.
+
 ## Leap Motion
 
 ### Direction of travel and viewpoint
