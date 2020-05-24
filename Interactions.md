@@ -35,6 +35,8 @@ Pressing the + key increases the base speed of movements and pressing the - key 
 
 To select an object, hover over the object and press the selection mouse button (by default, the selection mouse button is the left mouse button, but that can be re-assigned by the user). Upon successful selection, the selected object will be highlighted. To grab an object, the object must be selected first and the selection mouse button must be kept pressed for a certain amount of time (0.5 seconds by default; although that can be adjusted by the user). Again, the grabbed object will change its color to indicate that it is grabbed. To release a grabbed object, just release the selection mouse button. You can move a grabbed object by moving the mouse. To pull the grabbed object towards you, you can use the mouse wheel. Turning the mouse wheel towards your hand, pulls the object towards you. Turning it in the opposite direction, pushes the object farther away from you. If you want to cancel a selection or grabbing, press key C on the keyboard. Canceling grabbing releases the object and moves it back to the position where it was grabbed.
 
+### Zooming into composite objects
+
 Composite objects consist of children which in turn may have children, too, and so on. Thus, composite object form a tree hierarchy of objects, for instance, directories may contain subdirectories, subdirectories may contain files, files may contain classes, classes may contain methods, etc. These composite objects can be zoomed into to see the details at the lower level. You can zoom into a selected object in a hierarchy by pressing key I (for "into") on the keyboard. To zoom out to the object that was shown just before you zoomed into one of its descendants, you press key O (for "out") by selecting any object in the hierarchy you want to zoom out again. To zoom back to the top-most level of the hierarchy, you press key R (for "reset"). Note that zooming uses animation. Until an animation is finished, all user input is ignored.
 
 ## VR controllers
@@ -53,7 +55,9 @@ In addition to that, you can teleport yourself using the trackpads of both contr
 
 To enter the selection mode that allows you to select objects, hold the selection button (button A on the right controller by default; you can assign a different button in Steam using the action name "Select") for a short period of time (default 0.5 seconds) until a ray appears. Point this ray to the object you want to select using your selection controller (the right controller by default). When the ray hovers over a selected object, the object will be highlighted. To grab a selected object, use the "Grab" action on the right controller (by default, you need to fully pull the trigger of the right controller; you can re-assign the grab action button in Steam using the action name "Grab"). While you are holding an object by keeping the grab button pressed, the object follows the tip of the ray. If you want to draw the object closer to yourself, use the "Move" axis on the right controller (by default this is the joystick on the right controller, but it can be re-assigned using the action name "Move"). Moving the object along the line of the ray works in both directions using the forward or backward direction, respectively, of the move axis. To release a grabbed object, just release the grabbing button (by default you release the trigger on the right controller). If you want to cancel a selection or grabbing of an object, press the cancel button (by default button B on the right controller, but that can be re-assigned with Steam using the action name "Cancel"). The grabbed object will be moved back to its original position.
 
-To zoom into inner objects in a composite object in the object hierarchy, you must first select the object you want to zoom into and then move the joystick on the selection controller to the right (the action bound as "Move" on the right controller in Steam by default). To zoom out to the object that was shown just before you zoomed into one of its descendants, you select any object in the hierarchy and then move the joystick to the left. To zoom back to the top-most level of the hierarchy, you press the "Home" button on the selection controller (the action "Home" bound in Steam to the controller; by default button XXX). Note that zooming uses animation. Until an animation is finished, all user input is ignored.
+### Zooming into composite objects
+
+To zoom into inner objects in a composite object in the object hierarchy, you must first select the object you want to zoom into and then move the joystick on the zooming controller forward (the action bound as "Zoom" on the left controller in Steam by default). To zoom out to the object that was shown just before you zoomed into one of its descendants, you select any object in the hierarchy and then move the joystick backward. To zoom back to the top-most level of the hierarchy, you press the "Home" button on the zooming controller (the action "Home" bound in Steam to the controller; by default you press the joystick button). Note that zooming uses animation. Until an animation is finished, all user input is ignored.
 
 ## Gamepad and Touchscreen
 
@@ -74,6 +78,8 @@ To turn on the selection mode, press button A. This button works as a toggle, th
 The currently selected object can be grabbed by pulling the right trigger. Releasing the trigger releases the currently held object again. 
 
 Selection and grabbing can be canceled by button B.
+
+### Zooming into composite objects
 
 ## Leap Motion
 
