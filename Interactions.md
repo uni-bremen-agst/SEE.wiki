@@ -11,6 +11,8 @@ The kind of environment a game is to be executed in can be defined in the Player
 
 There are additional options you can set specifically for a VR environment (whether controllers should be visualized along with the player's hand in the game and whether hints on the controller's functions should be visualized).
 
+> **_NOTE:_**   If you select a VR environment, you need to start Steam. Otherwise the controller will not be available in the game.
+
 ## Desktop with keyboard/mouse
 
 ### Direction of travel and viewpoint
