@@ -43,7 +43,7 @@ Composite objects consist of children which in turn may have children, too, and 
 
 ## VR controllers
 
-The binding of controls on VR controllers can be changed by the user via Steam. Here we describe the default settings valid only if the user has not re-mapped the controls.
+The binding of controls on VR controllers can be changed by the user via Steam. Here we describe the default settings valid only if the user has not re-mapped the controls. [Here](VRControllerBindings) you find a description on how to bind actions to the VR controllers yourself.
 
 ### Direction of travel and viewpoint
 
