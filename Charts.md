@@ -1,9 +1,6 @@
 # Graphen
 _Implementiert im Rahmen einer Bachelorarbeit von Robert Bohnsack_
 
-## Funktionen
-TODO
-
 ## Setup in Unity
 Um die Graphen in Unity zu benutzen, müssen folgende Schritte beachtet werden:
 
@@ -18,7 +15,7 @@ Wer sich die Szene selbst erstellen möchte, folgt der bereits bestehenden [Anle
 -- Die Länge der Liste `NonVrObjects` muss auf 2 gestellt werden. Dieser werden die `MainCamera` und das `EventSystem` hinzugefügt.
 -- Dem Kind `ChartsVR` muss unter `CameraTransform` der Transform der VR Kamera (`VRPlayer` $\rightarrow$ `SteamVRObjects` $\rightarrow$ `VRCamera`) hinzugefügt werden.
 
-### Controller Belegung in VR
+### Controller Belegung für VR
 Zur Änderung der Controller Belegung vom Unity Editor aus, muss über den Browser verfahren werden. Die entsprechende Seite wird in Unity über Window $\rightarrow$ SteamVR Input $\rightarrow$ Open Binding UI geöffnet. Aufgrund eines Fehlers muss in manchen Fällen zudem der Port in der URL zu 27062 geändert werden. Dies wird möglicherweise in Zukunft behoben. Nun können den Tasten der Controller über ein simples Interface die in Unity definierten Funktionen nach Belieben zugewiesen werden.
 
 ## Benutzung
