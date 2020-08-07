@@ -1,5 +1,5 @@
 # Prerequisites for Compiling SEE
-* Unity version 2019.3.13f1
+* Unity version 2019.4.5f1
 * Visual Studio 2017 or 2019 (Community edition suffices) with C# and Unity Support package
 
 # Known problems
