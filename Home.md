@@ -23,6 +23,7 @@ There are different Monobehaviour components for each and also different prepare
 * [Use case: Visualizing static information for a series of versions of a software](EvolutionAnimation)
 * [Use case: Visualizing dynamic calls for only one version of a software](DynamicAnimation)
 * [Video Recording](VideoRecording)
+* [Related Research](RelatedResearch)
 
 # Disable/enable VR support
 * Windows=>"SteamVR Input"=>"Advanced Settings"=>"SteamVR Settings": Uncheck "Auto-enable VR"
