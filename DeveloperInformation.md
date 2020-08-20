@@ -37,7 +37,7 @@ When any change is made, we follow the following development steps:
 
 1. An issue is created for each requested change with a meaningful title and description.
 2. A developer, D, is assigned to the issue either by the person who submitted the issue, by self selection, or by any other team member.
-3. D creates a new branch forking - in general - from the master branch.
+3. D creates a new branch forking - in general - from the master branch. The name of the branch must reflect its purpose. The number of the issue must be appended to the name of the branch separated by a dash. For instance, if the branch was named _FooBar_ implementing the change request _#100_, the name should be _FooBar-100_.
 4. D makes her/his changes. Each commit on this branch must have a meaningful description and refer to the issue number in the syntax #N, where N is the number of the issue.
 5. When D thinks she/he is ready, D creates a merge request and assigns a suitable reviewer, R, to the merge request. D links the original issue to this merge request. D puts comments into the form of the merge request explaining how she/he has verified the changes (e.g., created a unit test, ran a system test).
 6. R reviews the changes carefully and makes suggestions wherever appropriate. R bases her/his judgment also on our [review checklist](ReviewChecklist). D replies to those suggestions and implements and commits them in her/his branch. 
