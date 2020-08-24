@@ -35,7 +35,27 @@ Pressing the + key increases the base speed of movements and pressing the - key 
 
 ### Interacting with objects
 
+#### master
+
 To select an object, hover over the object and press the selection mouse button (by default, the selection mouse button is the left mouse button, but that can be re-assigned by the user). Upon successful selection, the selected object will be highlighted. To grab an object, the object must be selected first and the selection mouse button must be kept pressed for a certain amount of time (0.5 seconds by default; although that can be adjusted by the user). Again, the grabbed object will change its color to indicate that it is grabbed. To release a grabbed object, just release the selection mouse button. You can move a grabbed object by moving the mouse. To pull the grabbed object towards you, you can use the mouse wheel. Turning the mouse wheel towards your hand, pulls the object towards you. Turning it in the opposite direction, pushes the object farther away from you. If you want to cancel a selection or grabbing, press key C on the keyboard. Canceling grabbing releases the object and moves it back to the position where it was grabbed.
+
+#### smooth_navigation
+
+* Press 'G' while hovering over an object with the mouse cursor to start or stop grabbing that object
+* Press the left mouse button to select an object
+* Press into the void or press 'Escape' to deselect the current object.
+* Press '1' to switch to move-mode
+* Press '2' to switch to rotate-mode
+* While in move-mode, press the middle mouse-button to start dragging the whole city
+* While in rotate-mode and having an object selected, press the middle mouse-button to start rotating the whole city around the selected object
+* While in drag- or rotate-mode and dragging/rotating, press 'Escape' to cancel dragging/rotating and reset the position/rotation to the previous state
+* While in drag- or rotate-mode, press 'R' to reset position/rotation to the original position/rotation
+* While dragging the city, press 'LeftAlt' to move along one of 8 predefined directions
+* While rotating the city, press 'LeftAlt' to rotate in 45 degree steps
+* Scroll up or down to zoom into or out of the city relatively to the current mouse position
+* While having an object selected, press 'F' repeatedly to zoom towards that object or back to the root
+
+
 
 ### Zooming into composite objects
 
