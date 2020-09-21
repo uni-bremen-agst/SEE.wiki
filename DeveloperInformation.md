@@ -1,6 +1,14 @@
 # Developer Information
 
 ## Required Tools
+
+You need Unity 2019.4 LTS (Unity 2020 will not work) and [Visual Studio Community Edition 2019](https://visualstudio.microsoft.com/de/downloads/) (Edition 2017 may work, too).
+We will generally use the latest minor version (X) of Unity [2019.4.X](https://unity.com/releases/2019-lts) LTS. The exact minor version required may depend upon the branch.
+
+To be able to download Unity, you may need to [create a Unity account](https://store.unity.com/de#plans-individual) as a student or for personal use.
+
+Although Unity runs on Linux, too, we recommend to use Windows as a platform because we have no experience with Unity on Linux yet.
+
 You can install the required tools with the Windows package manager [Chocolatey](https://chocolatey.org):
 
 ```bash
