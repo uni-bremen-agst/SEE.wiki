@@ -7,7 +7,7 @@ We will generally use the latest minor version (X) of Unity [2019.4.X](https://u
 
 To be able to download Unity, you may need to [create a Unity account](https://store.unity.com/de#plans-individual) as a student or for personal use.
 
-Although Unity runs on Linux, too, we recommend to use Windows as a platform because we have no experience with Unity on Linux yet.
+## Developing on Windows
 
 You can install the required tools with the Windows package manager [Chocolatey](https://chocolatey.org):
 
@@ -32,6 +32,41 @@ git clone https://github.com/uni-bremen-agst/SEE
 Add SEE to your projects (Unity Hub: `Projects` => `Add`). Close `Unity Hub` and run `Unity` (which again starts `Unity Hub`). Open the previously added project and wait until Unity finished its setup.
 
 In order to connect Unity with your Visual Studio installation, go to `Edit` => `Preferences` => `External Tools` and select `Visual Studio 2019 (Community)` at `External Script Editor`. Test your configuration by opening a `.cs` file.
+
+## Developing on Linux
+
+### Required Tools
+
+This is largely similar to the [Required Tools](https://github.com/uni-bremen-agst/SEE/wiki/DeveloperInformation#required-tools) on Windows, with the three exceptions that:  
+
+1. Unity Hub must be installed as described in [this guide](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html) 
+2. The "Linux Build Support" module should be selected when installing Unity 2019.4.X LTS from Unity Hub. 
+3. Because Visual Studio Community Edition is not available, a different IDE should be used. [JetBrains Rider](https://www.jetbrains.com/rider/) is a usable alternative with many practical features (e.g. highlighting of performance critical sections) and compatability to Visual Studio projects, but it's only [free for students and faculty](https://www.jetbrains.com/community/education/#students). Another option would be to use [Visual Studio Code](https://code.visualstudio.com/), an open-source IDE which is probably closest to Visual Studio Community Edition, though it hasn't been tested for this guide.
+
+### Steps
+1. Install the correct Unity version as described in _Required Tools_. 
+Note the path where Unity is installed by clicking on "Show in File Browser".
+
+2. Now it should already be possible to open and build the SEE project in Unity. 
+If the menu items appear too small, see _HiDPI scaling issues_.
+
+3. To now generate the C# project files, run the [generateCSProj.sh](https://gist.github.com/falko17/a35ebeb67d3197b9b4ce2724bcea3ef5) script while you'in the SEE root directory.
+If Unity is not in the `PATH` (by default, it isn't), the script must be run with the environment variable `UNITY_PATH` set to its location:  
+```bash
+UNITY_PATH=<unity> ./generateCSProj.sh
+```
+Where `<unity>` is the path to the Unity executable, which can be found in the Unity Hub.
+
+4. Finally, [Rider](https://www.jetbrains.com/rider/), [VSCode](http://code.visualstudio.com/) or a similar IDE should be installed.
+This IDE should then be registered within the Unity editor at "Edit => Preferences => External Tools => External Script Editor".
+
+### HiDPI scaling issues
+In case a 4K screen (or similar) is used, menu elements may be too tiny.
+In this case the scaling must be adjusted by running Unity from the console as follows (where `<unity>` is the path to the Unity executable and `<SEE>` is the path to the SEE project):  
+```bash
+GDK_SCALE=2 GDK_DPI_SCALE=0.5 <unity> -projectpath <SEE>
+```
+Scaling factors may need to be adjusted depending on your setup.
 
 ## Object serialization
 
