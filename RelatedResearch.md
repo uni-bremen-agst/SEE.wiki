@@ -2,10 +2,8 @@
 
 * [Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts](literature/BA_Robert_Bohnsack.pdf "Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts") 
 * [Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE](literature/BA_Nina_Unterberg.pdf "Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE")  
-* [David Wagner, Visualisierung für eine Software-Architekturprüfung in Virtual
-Reality](literature/BA_David_Wagner.pdf "David Wagner, Visualisierung für eine Software-Architekturprüfung in Virtual
-Reality") 
-* [Kevin Döhl](literature/ "Kevin Döhl")
+* [David Wagner, Visualisierung für eine Software-Architekturprüfung in Virtual Reality](literature/BA_David_Wagner.pdf "David Wagner, Visualisierung für eine Software-Architekturprüfung in Virtual Reality") 
+* [Kevin Döhl, Modellierung einer Softwarearchitektur in Virtual Reality mithilfe der Leap Motion](literature/BA_Kevin_Doehl.pdf "Kevin Döhl, Modellierung einer Softwarearchitektur in Virtual Reality mithilfe der Leap Motion")
 * [Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten](literature/BA_Torben_Gross.pdf "Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten")
 
 # Related Research on Code Cities
