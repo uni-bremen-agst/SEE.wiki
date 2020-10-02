@@ -1,7 +1,7 @@
 # Bachelor and Master Theses in the Context of SEE
 
 * Robert Bohnsack
-* Nina Unterberg
+* [Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE](literature/BA_Nina_Unterberg.pdf "Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE")  
 * David Wagner
 * Kevin Döhl
 
