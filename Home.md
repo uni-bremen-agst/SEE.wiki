@@ -18,6 +18,7 @@ There are different Monobehaviour components for each and also different prepare
 # Table of contents
 
 * [Developer information](DeveloperInformation)
+* [How to maintain this Wiki](WikiMaintenance)
 * [Interactions in the game](Interactions)
 * [Use case: Visualizing static information for only one version of a software](NonAnimatedScene)
 * [Use case: Visualizing static information for a series of versions of a software](EvolutionAnimation)
