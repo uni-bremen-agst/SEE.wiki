@@ -1,9 +1,10 @@
 # Bachelor and Master Theses in the Context of SEE
 
-* Robert Bohnsack
+* [Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts](literature/BA_Robert_Bohnsack.pdf "Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts") 
 * [Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE](literature/BA_Nina_Unterberg.pdf "Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE")  
-* David Wagner
-* Kevin Döhl
+* [David Wagner](literature/ "David Wagner") 
+* [Kevin Döhl](literature/ "Kevin Döhl")
+* [Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten](literature/BA_Torben_Gross.pdf "Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten")
 
 # Related Research on Code Cities
 
