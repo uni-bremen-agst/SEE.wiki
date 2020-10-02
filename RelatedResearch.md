@@ -2,7 +2,9 @@
 
 * [Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts](literature/BA_Robert_Bohnsack.pdf "Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts") 
 * [Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE](literature/BA_Nina_Unterberg.pdf "Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE")  
-* [David Wagner](literature/ "David Wagner") 
+* [David Wagner, Visualisierung für eine Software-Architekturprüfung in Virtual
+Reality](literature/BA_David_Wagner.pdf "David Wagner, Visualisierung für eine Software-Architekturprüfung in Virtual
+Reality") 
 * [Kevin Döhl](literature/ "Kevin Döhl")
 * [Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten](literature/BA_Torben_Gross.pdf "Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten")
 
