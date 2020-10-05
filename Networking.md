@@ -2,27 +2,27 @@
 
 ## Network
 
-Networking can be enabled by attaching a **SEE.Net.Network** script to a GameObject and initializing as needed. Both the client and potentially the server are initialized in this script. Also, this script handles the voice server and sending packets.
+Networking can be enabled by attaching the **SEE.Net.Network** script to a GameObject and configuring as needed. Both the client and potentially the server are initialized through this script. This script also handles the voice server and the sending of packets.
 
 ## Server and Client
 
-The **SEE.Net.Server** and the **SEE.Net.Client** connect to each other and transfer every incoming **SEE.Net.Packet** to a **SEE.Net.PacketHandler**, which then handles those packets according to their type.
+The **SEE.Net.Server** and the **SEE.Net.Client** connect to each other and transfer every incoming **SEE.Net.Packet** to a **SEE.Net.PacketHandler**, which handles those packets according to their type.
 
 ## Actions
 
-Actions can hold data and be executed for the server and every connected client.
+Actions can contain data and execute actions for the server and every connected client.
 
 ### Creation
 
-Networked actions can be created by inheriting from **SEE.Net.AbstractAction** and overriding the necessary methods. Note that every action uses **UnityEngine.JsonUtility** for (de)serialization, which limits the structure of every action-class. Specific limitations can be found [here](https://docs.unity3d.com/ScriptReference/JsonUtility.ToJson.html).
+Networked actions can be created by inheriting from **SEE.Net.AbstractAction** and overriding the necessary methods. Note that actions use **UnityEngine.JsonUtility** for (de)serialization, which limits the way action-classes can be structured. Specific limitations can be found [here](https://docs.unity3d.com/ScriptReference/JsonUtility.ToJson.html).
 
 ### Execution
 
-Actions are executed by calling **SEE.Net.AbstractAction.Execute()** on the action. If a player hosts a server, it is ensured that **SEE.Net.AbstractAction.ExecuteOnServer()** is always called before **SEE.Net.AbstractAction.ExecuteOnClient()**.
+Actions are executed by calling **SEE.Net.AbstractAction.Execute()** on the action. This will call both **SEE.Net.AbstractAction.ExecuteOnServer()** (if the given client hosts the server) and **SEE.Net.AbstractAction.ExecuteOnClient()** internally. If a player hosts a server, it is ensured that **SEE.Net.AbstractAction.ExecuteOnServer()** is always called before **SEE.Net.AbstractAction.ExecuteOnClient()**.
 
 ### Example
 
-Note that the ``str`` is ``public``, so that is can be (de)serialized and thus read by every client. The server does not have to do anything in this example, so it just returns ``true`` to indicate that no error occurred.
+Note that the ``str`` is ``public``, so that is can be (de)serialized and thus read by every client. The server does not have to do anything in this example, so it just returns ``true`` to indicate that no error occurred. The client checks whether is is the sender and if not, prints the received message.
 
 ```csharp
 public class HelloWorldAction : AbstractAction
@@ -47,4 +47,10 @@ public class HelloWorldAction : AbstractAction
 
     [...]
 }
+```
+
+This action can be created, sent to the server and clients and executed by calling:
+
+```csharp
+new HelloWorldAction().Execute();
 ```
