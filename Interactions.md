@@ -33,6 +33,11 @@ The right mouse button allows you to change your viewpoint. Keep it pressed and 
 
 Pressing the + key increases the base speed of movements and pressing the - key decreases it.
 
+### Showing metric charts
+
+To enter the metric mode, press key G. Then a small control at the left lower corner appears consisting of two small boxes. Select either of the small box to create a new chart. 
+
+To leave the metric mode, press key G again. It works as toggle. If you re-enter the metric mode, all charts that you have created so far (and not being deleted by you), will be shown again.
 ### Interacting with objects
 
 #### master
