@@ -22,7 +22,7 @@ Actions are executed by calling **SEE.Net.AbstractAction.Execute()** on the acti
 
 ### Example
 
-Note that the ``str`` is ``public``, so that is can be (de)serialized and thus read by every client. The server does not have to do anything in this example, so it just returns ``true`` to indicate that no error occurred. The client checks whether is is the sender and if not, prints the received message.
+Note that the ``str`` is ``public``, so that is can be (de)serialized and thus read by every client. The server does not have to do anything in this example, so it just returns ``true`` to indicate that no error occurred. The client checks whether it is the sender and if not, prints the received message.
 
 ```csharp
 public class HelloWorldAction : AbstractAction
