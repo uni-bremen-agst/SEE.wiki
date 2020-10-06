@@ -10,7 +10,7 @@ The **SEE.Net.Server** and the **SEE.Net.Client** connect to each other and tran
 
 ## Actions
 
-Actions can contain data and execute actions for the server and every connected client.
+Actions are commands that can contain data and can be broadcasted by every client individually. First, every action is sent to the server, where **SEE.Net.AbstractAction.ExecuteOnServer()** is executed. Then, the action is distributed to every client, where **SEE.Net.AbstractAction.ExecuteOnClient()** is executed.
 
 ### Creation
 
