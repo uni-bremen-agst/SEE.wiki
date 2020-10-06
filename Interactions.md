@@ -38,6 +38,9 @@ Pressing the + key increases the base speed of movements and pressing the - key 
 To enter the metric mode, press key G. Then a small control at the left lower corner appears consisting of two small boxes. Select either of the small box to create a new chart. 
 
 To leave the metric mode, press key G again. It works as toggle. If you re-enter the metric mode, all charts that you have created so far (and not being deleted by you), will be shown again.
+
+[More details can be found here.](MetricCharts)
+
 ### Interacting with objects
 
 #### master
@@ -59,8 +62,6 @@ To select an object, hover over the object and press the selection mouse button 
 * While rotating the city, press 'LeftAlt' to rotate in 45 degree steps
 * Scroll up or down to zoom into or out of the city relatively to the current mouse position
 * While having an object selected, press 'F' repeatedly to zoom towards that object or back to the root
-
-
 
 ### Zooming into composite objects
 
