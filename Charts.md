@@ -1,9 +1,9 @@
 
-# Graphen
+# Metriken-Charts
 _Implementiert im Rahmen einer Bachelorarbeit von Robert Bohnsack_
 
 ## Setup in Unity
-Um die Graphen in Unity zu benutzen, müssen folgende Schritte beachtet werden:
+Um die Charts in Unity zu benutzen, müssen folgende Schritte beachtet werden:
 
 ### Setup der Szene
 Zur Benutzung kann die voreingestellte Szene ChartMigration geöffnet und gestartet werden.
@@ -21,28 +21,28 @@ Zur Änderung der Controller Belegung vom Unity Editor aus, muss über den Brows
 
 ## Benutzung
 
-### Erstellung von Graphen
+### Erstellung von Charts
 #### Desktop
-Die Oberfläche zum Erstellen von Graphen kann mit der Taste "G" geöffnet und geschlossen werden. Unten links in der Ecke befindet sich eine Schaltfläche zum Erstellen der Graphen.
+Die Oberfläche zum Erstellen von Charts kann mit der Taste "G" geöffnet und geschlossen werden. Unten links in der Ecke befindet sich eine Schaltfläche zum Erstellen der Charts.
 #### VR
-Die Aktion zum Erstellen eines Graphen kann über die Controller Belegung beliebig zugewiesen werden.
+Die Aktion zum Erstellen eines Charts kann über die Controller Belegung beliebig zugewiesen werden.
 
-### Benutzeroberfläche der Graphen
-In der Folgenden Abbildung ist ein Graph zu sehen, welcher so in der Software auftauchen könnte.
+### Benutzeroberfläche der Charts
+In der folgenden Abbildung ist ein Chart zu sehen, das so in der Software auftauchen könnte.
 
-![Bild eines Graphen](https://i.imgur.com/zBxylMc.png)
+![Bild eines Charts](https://i.imgur.com/zBxylMc.png)
 
 | Nr. in Grafik | Funktion |
 | :---: | ---: |
-| 1 | Schließt den Graphen |
-| 2 | Durch ziehen kann die Größe des Graphen verändert werden |
+| 1 | Schließt das Chart|
+| 2 | Durch ziehen kann die Größe des Charts verändert werden |
 | 3 | Gibt an welche Metrik auf der jeweiligen Achse angezeigt wird. Durch einen Klick wird eine Liste geöffnet, aus welcher eine neue Metrik gewählt werden kann |
 | 4 | Ein Marker. Durch einen einfachen Klick wird dieser, so wie der mit ihm verbundene Knoten und alle anderen mit dem Knoten verbundenen Marker hervorgehoben. Wird dann über ihn gehovert, so wird die Hervorhebung akzentuiert. Durch einen Doppelklick wird die Kamera zu dem verbundenen Knoten bewegt |
 | 5 | Eine rötliche Einfärbung eines Markers bedeutet, dass dieser einen oder mehrere andere Marker überlagert. Je röter die Einfärbung, desto mehr Marker werden überlagert |
 | 6 | Diese Zahlen stellen die maximalen und minimalen Werte auf den beiden Achsen dar |
 | 7 | Ein Infotext, welcher den Namen des verbundenen Knotens, so wie seine Werte für die Metriken auf beiden Achsen enthält |
-| 8 | Wird diese Schaltfläche gedrückt gehalten, so kann der Graph verschoben werden. Ein Klick führt zur Minimierung des Graphen |
-| 9 | Aktiviert oder deaktiviert die Seitenleiste des Graphen |
+| 8 | Wird diese Schaltfläche gedrückt gehalten, so kann der Chart verschoben werden. Ein Klick führt zur Minimierung des Charts |
+| 9 | Aktiviert oder deaktiviert die Seitenleiste des Charts |
 
 ### Benutzeroberfläche der Seitenleiste
 
@@ -51,24 +51,24 @@ In der Folgenden Abbildung ist ein Graph zu sehen, welcher so in der Software au
 | Nr. in Grafik | Funktion |
 | :---: | ---: |
 | 1 | Über diese Schalfläche lässt sich zwischen der Ansicht als Baum und der Standardansicht wechseln |
-| 2 | Diese Schaltfläche aktiviert oder deaktiviert den Knoten im aktuellen Graphen. Ist der Knoten kein Blattknoten, so werden alle darunter liegenden Knoten auch deaktiviert |
+| 2 | Diese Schaltfläche aktiviert oder deaktiviert den Knoten im aktuellen Chart. Ist der Knoten kein Blattknoten, so werden alle darunter liegenden Knoten auch deaktiviert |
 | 3 | Der Name des Knotens |
 
 ### Hotkeys
 | Taste | Funktion |
 | :---: | ---: |
-| G | Öffnet oder schließt die Graphenoberfläche |
-| Strg | Solange diese Taste gedrückt gehalten wird bleibt der Auswahlmodus aktiviert. Dieser bewirkt, dass aktive Hervorhebungen nicht automatisch deaktiviert werden. In VR haben Graphen eine extra Schaltfläche hierfür |
+| G | Toggled den Chart-Modus, d.h. öffnet oder schließt die Chartoberfläche |
+| Strg | Solange diese Taste gedrückt gehalten wird bleibt der Auswahlmodus aktiviert. Dieser bewirkt, dass aktive Hervorhebungen nicht automatisch deaktiviert werden. In VR haben Charts eine extra Schaltfläche hierfür |
 
 ## Anpassbare Werte im Chart Manager
-Über den `Chart Manager` lassen sich die meisten Werte, welche bei der Nutzung der Graphen relevant sind, anpassen. Das kann zum Beispiel die Farbe der Hervorhebungen oder die Zeit in welcher ein Doppelklick registriert wird sein. Hier eine Übersicht:
+Über den `Chart Manager` lassen sich die meisten Werte, welche bei der Nutzung der Charts relevant sind, anpassen. Das kann zum Beispiel die Farbe der Hervorhebungen oder die Zeit in welcher ein Doppelklick registriert wird sein. Hier eine Übersicht:
 
 | Name | Funktion |
 | :---: | ---: |
 | **Settings** | |
-| Minimum Size | Minimale Größe eines Graphen |
+| Minimum Size | Minimale Größe eines Charts |
 | Click Delay | Zeit, in welcher ein zweiter Klick als Doppelklick registriert wird |
-| Drag Delay | Die Zeit, nach welcher ein Graph nach anpassen der Größe seinen Inhalt an die neue Größe anpasst |
+| Drag Delay | Die Zeit, nach welcher ein Chart nach anpassen der Größe seinen Inhalt an die neue Größe anpasst |
 | Chart Scroll Speed | Geschwindigkeit des Scrollens mit dem Mausrad in der Seitenleiste |
 | **Camera Controls** | |
 | Camera Distance | Abstand, bei welchem die Kamera bei einer Kamerafahrt vor dem Zielobjekt anhält |
@@ -84,12 +84,12 @@ In der Folgenden Abbildung ist ein Graph zu sehen, welcher so in der Software au
 | Highlight Duration | Die Zeit bis eine Hervorhebung automatisch deaktiviert wird |
 | **VR** | |
 | Pointer Length | Die Länge des Pointers in VR |
-| Distance Threshold | Der minimale Abstand zwischen dem Nutzer und einem Graphen in VR |
+| Distance Threshold | Der minimale Abstand zwischen dem Nutzer und einem Chart in VR |
 
 ## Quellen
-In der Benutzeroberfläche der Graphen tauchen einige Grafiken auf. Diese stammen aus folgenden Quellen:
-- Icon zum Schließen von Graphen: <a target="_blank" href="https://icons8.com/icons/set/close-window">Close Window icon</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
-- Icon zum Verschieben von Graphen: <a target="_blank" href="https://icons8.com/icons/set/hand-drag">Hand Drag icon</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
+In der Benutzeroberfläche der Charts tauchen einige Grafiken auf. Diese stammen aus folgenden Quellen:
+- Icon zum Schließen von Charts: <a target="_blank" href="https://icons8.com/icons/set/close-window">Close Window icon</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
+- Icon zum Verschieben von Charts: <a target="_blank" href="https://icons8.com/icons/set/hand-drag">Hand Drag icon</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
 - Icon zur Größenveränderung: <a target="_blank" href="https://icons8.com/icons/set/resize-diagonal">Enlarge icon</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
 - Icon zum Öffnen der Seitenleiste: flaticon.com by Kirill Kazachek
 - Icon Darstellung als Baum: flaticon.com by srip
