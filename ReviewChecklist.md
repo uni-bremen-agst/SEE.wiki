@@ -13,4 +13,4 @@
 
 * Names must be meaningful. E.g. `tmp` is no meaningful name. An exception are loop-iteration variables, which may be named `i` or `j` etc.
 * Explicit typing is always preferred. Keyword `var` should be avoided. It may, however, be used to iterate on key/value pairs of dictionaries (not on keys or values alone).
-* Curly brackets must always be used in conditional statements (`if` and all sorts of loops) even if they are optional if there is only one nested statement.
+* Curly brackets must always be used in conditional statements (`if` and all sorts of loops) even if they are optional when there is only one nested statement.
