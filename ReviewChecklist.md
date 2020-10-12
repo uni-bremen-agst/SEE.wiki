@@ -4,6 +4,7 @@
 
 * Every declaration **including private and protected** ones must be documented in the [C# documentation comments style](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/documentation-comments).
 * All parameters and the return type of a method must be documented. The summary must state preconditions explicitly (e.g., whether or not a parameter may be null).
+* Every namespace must be documented. A namespace containing code developed by SEE must be under the root namespace `SEE` or one its descendants. The pyhsical directory structure of code and the logical namespace structure must be the same. If there is a namespace `SEE.X.Y` there must be a file `Y.cs` in the directory `SEE.X.Y` that contains the declaration of the name space with an empty body. In front of the keyword `namespace` there must be a C# summary comment explaining the purpose of this namespace.
 
 ## Code Formatting
 
