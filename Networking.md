@@ -10,7 +10,7 @@ The **SEE.Net.Server** and the **SEE.Net.Client** connect to each other and tran
 
 ## Actions
 
-Actions are commands that can contain data and can be broadcasted by every client individually. First, every action is sent to the server, where **SEE.Net.AbstractAction.ExecuteOnServer()** is executed. Then, the action is distributed to every client, where **SEE.Net.AbstractAction.ExecuteOnClient()** is executed. Note that therefore every action is executed on the server and every connecting client!
+Actions are commands that can contain data and can be broadcasted by every client to a list of clients. First, every action is sent to the server, where **SEE.Net.AbstractAction.ExecuteOnServer()** is executed. Then, the server sends the action to the desired clients, where **SEE.Net.AbstractAction.ExecuteOnClient()** is executed. Note that therefore every action is always executed on the server and on at least one client!
 
 ### Creation
 
@@ -18,7 +18,7 @@ Networked actions can be created by inheriting from **SEE.Net.AbstractAction** a
 
 ### Execution
 
-Actions are executed by calling **SEE.Net.AbstractAction.Execute()** on the action. This will call both **SEE.Net.AbstractAction.ExecuteOnServer()** (if the given client hosts the server) and **SEE.Net.AbstractAction.ExecuteOnClient()** internally. If a player hosts a server, it is ensured that **SEE.Net.AbstractAction.ExecuteOnServer()** is always called before **SEE.Net.AbstractAction.ExecuteOnClient()**.
+Actions are executed by calling **SEE.Net.AbstractAction.Execute(System.Net.IPEndPoint[])** on the action and passing a list of the recipients (everyone if ``null``). If a player hosts a server, it is ensured that **SEE.Net.AbstractAction.ExecuteOnServer()** is always called before **SEE.Net.AbstractAction.ExecuteOnClient()**.
 
 ### Example
 
@@ -49,8 +49,8 @@ public class HelloWorldAction : AbstractAction
 }
 ```
 
-This action can be created, sent to the server and clients and executed by calling:
+This action can be created, sent to the server and every client and executed by calling:
 
 ```csharp
-new HelloWorldAction().Execute();
+new HelloWorldAction().Execute(null);
 ```
