@@ -1,3 +1,7 @@
+# Our publications related to SEE
+
+* [Rainer Koschke, Auge in Auge mit Ihrer Softwarearchitektur](literature/ESE2020_Auge_in_Auge_mit_Ihrer_Softwarearchitektur_Koschke.pdf "Rainer Koschke, Auge in Auge mit Ihrer Softwarearchitektur") 
+
 # Bachelor and Master Theses in the Context of SEE
 
 * [Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts](literature/BA_Robert_Bohnsack.pdf "Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts") 
