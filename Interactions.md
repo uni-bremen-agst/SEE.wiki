@@ -49,19 +49,22 @@ To select an object, hover over the object and press the selection mouse button 
 
 #### smooth_navigation
 
-* Press 'G' while hovering over an object with the mouse cursor to start or stop grabbing that object
-* Press the left mouse button to select an object
-* Press into the void or press 'Escape' to deselect the current object.
+* Press 'LeftMouseButton' to select an object and deselect every other object. Hitting a non-city object will deselect everything
+* Press 'LeftControl+LeftMouseButton' to toggle the selection of an idividual object. Hitting a non-city object will do nothing
+* Press 'Escape' to deselect everything
 * Press '1' to switch to move-mode
 * Press '2' to switch to rotate-mode
-* While in move-mode, press the middle mouse-button to start dragging the whole city
-* While in rotate-mode and having an object selected, press the middle mouse-button to start rotating the whole city around the selected object
-* While in drag- or rotate-mode and dragging/rotating, press 'Escape' to cancel dragging/rotating and reset the position/rotation to the previous state
-* While in drag- or rotate-mode, press 'R' to reset position/rotation to the original position/rotation
-* While dragging the city, press 'LeftAlt' to move along one of 8 predefined directions
-* While rotating the city, press 'LeftAlt' to rotate in 45 degree steps
+* While in move-mode, hold 'MiddleMouseButton' to drag the entire city
+* While in move-mode, hold 'LeftControl+MiddleMouseButton' to drag the hovered object
+* While in rotate-mode and having at least one object selected, hold 'MiddleMouseButton' to rotate the entire city around the center of the selected objects
+* While in move- or rotate-mode and moving/rotating, press 'Escape' to cancel moveing/rotating and reset the position/rotation to the previous state
+* While in move- or rotate-mode, press 'R' to reset position/rotation to the original position/rotation
+* While moving the city, hold 'LeftAlt' to snap to one of 8 predefined directions
+* While rotating the city, hold 'LeftAlt' to rotate in 45 degree steps
 * Scroll up or down to zoom into or out of the city relatively to the current mouse position
-* While having an object selected, press 'F' repeatedly to zoom towards that object or back to the root
+* While having objects selected, press 'F' repeatedly to zoom towards those objects or back to the root
+
+* Press 'C' to toggle between the locked and free camera mode.
 
 ### Zooming into composite objects
 
