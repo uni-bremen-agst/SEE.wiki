@@ -8,7 +8,7 @@ The scene MainScene contains all the necessary objects already. You can use it a
 
 Your scene must contain the following game objects:
 * A Directional Light.
-* Some kind of table with a component SEE.GO.Plane upon which the code cities are to be put. Any kind of game object representing this table can be used. The _Scale Factor_ of the SEE.GO.Plane must be a factor to adjusting the table's scale units to Unity units. If the table is a Unity cube, the factor should be 1; but there are other kinds of objects for which one scale unit is not exactly on Unity unit.
+* Some kind of table with a component SEE.GO.Plane upon which the code cities are to be put. Any kind of game object representing this table can be used. The _Scale Factor_ of the SEE.GO.Plane must be a factor to adjusting the table's scale units to Unity units. If the table is a Unity cube, the factor should be 1; but there are other kinds of objects for which one scale unit is not exactly on Unity unit. The table object must be tagged by _CullingPlane_.
 * A VRPlayer as an instance of the player rig prefab by SteamVR (Assets/SteamVR/InteractionSystem/Core/Prefabs/Player.prefab). Attached to it must be an XRChartAction, XRRay, and XRPlayerMovement component (see below). The name of that game object must be "VRPlayer".
 * A game object named "DesktopPlayer" with a Camera, Event System, and Standalone Input Module (comes along with the Event System). In addition to that the SEE components DesktopPlayerMovement and DesktopChartAction must be attached. The attribute _Focused Object_ of the DesktopPlayerMovement must be a SEE.GO.Plane component of the table the code cities will be placed on.
 * A game object named "PlayerSettings" with SEE's PlayerSetting component.
@@ -19,7 +19,7 @@ If you want to (optional, purely for the aesthetics), you can select "Window=>Re
 
 ## Setting up a code city (a GameObject with a SEECity or SEECityRandom component)
 
-Add a new 3D cube GameObject to your city. We will call this the _city object_ in the following. It will be the container for all necessary components for setting up a code city and all objects representing any kind of information about the code city, such as blocks. Give it a meaningful name.
+Add a new 3D cube GameObject to your city. We will call this the _city object_ in the following. It will be the container for all necessary components for setting up a code city and all objects representing any kind of information about the code city, such as blocks. Give it a meaningful name. The _city object_ must be tagged by _Code City_.
 
 The position and scale of this cube will determine the position and scale of the code city that will be generated within this _city object_. You can place and scale it as you like. For instance, you can put it on a table in your scene. The x and z axis may then be chosen so that it fits on this table. The height (y axis) may be minimal. Remember that one Unity unit corresponds to one meter in reald world. If your _city object_ is a cube, it will also have a mesh renderer and a box collider by default.
 
