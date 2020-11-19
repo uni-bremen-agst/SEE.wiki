@@ -17,6 +17,52 @@ Your scene must contain the following game objects:
 
 If you want to (optional, purely for the aesthetics), you can select "Window=>Rendering=>Lighting Settings" to open the lighting settings. Click on the right dotted circle next to the field "Skybox Material" to select WispySkyboxMat.
 
+## Mixed Reality (HoloLens) Setup
+In order to make the new scene compatible with the HoloLens, several other requirements exist in addition to the ones above:
+* You need to add the **MixedRealityToolkit** GameObject (with this exact name) to the scene.
+  This can be done by selecting _Mixed Reality Toolkit -> Add to Scene and Configure..._
+* A game object named **MRPlayer** must exist. This will be the camera for the HoloLens player. 
+  The easiest way to create this object is by copying the DesktopPlayer and adjusting it.
+  The game object must meet the following requirements:
+   * It must be tagged _MainCamera._
+   * It needs to be at position `(0,0,0)` with a scale of `(1,1,1)`.
+   * It should have a **MixedRealityInputModule** as a component.
+   * It should _not_ have any other input modules (such as "Standalone Input Module") attached.
+   * It should _not_ have scripts for other platforms (such as "Desktop Player Movement") attached.
+* Any game object which either only makes sense on different platforms or which isn't strictly necessary for the user (e.g. purely decorative) must be tagged as "Decoration."
+  Examples for this would be the Chair, Light, or Sofa from the MainScene.
+  These objects will then be disabled when playing on HoloLens, as they're not necessary in mixed reality and cause performance to worsen on mobile GPUs.
+  This is especially relevant for the seated scale (see below), where such objects can be distracting to the user.
+* Note that Portals will be deactivated on HoloLens due to the fact that we use a different material with the MRTKShader.
+
+Finally, you need to choose a mixed reality scale. This scale will define several parameters of the mixed reality environment.
+The scales are documented [on this page](https://docs.microsoft.com/en-us/windows/mixed-reality/design/coordinate-systems), but a short comparison of the two most important scales (**Seated** and **Room**) has been included here:
+| Seated scale | Room scale |
+| :----------------- | :------------------------------ |
+| Stationary position (user doesn't move) | User moves within room |
+| Position CodeCities relative to user | Position CodeCities relative to room |
+| Floor isn't defined | Floor is defined |
+| "Recenter view" button possible | User walks around the room |
+| Origin at head level | Origin at floor level  |
+
+Choose your desired scale in the _Player Settings_ game object, at _Experience Scale_.
+Depending on which scale you choose, you need to consider different points.
+Additionally, be aware that the Room Scale is much better suited for Multiplayer, due to the fact that multiple users interact with objects and each other, thereby requiring basically fixed positions.
+
+### Mixed Reality: Seated Scale
+* A game object named **CityCollection** must exist. As a component, it must have a _GridObjectCollection._
+  Code cities will be positioned using this object.
+   * Configure the _GridObjectCollection_ component in the inspector to arrange the code cities in the way you want. Note that _Cell Width_ will be set automatically, so changes to that field won't matter.
+   * Move this GameObject to the front of the user (i.e. in front of _MRPlayer_). This way, users on a HoloLens don't have to look around and search for the code cities after loading the scene. Instead of placing the CityCollection on the same level as the user, consider moving it down a bit, as the user most likely wants to look at it from above instead of from the side.
+   * Instead of scaling this object, it may be a better idea to use the _City Scaling Factor_ in the _Player Settings_, which controls how code cities should be scaled at startup relative to their usual scale on other platforms.
+
+
+### Mixed Reality: Room Scale
+* Be careful to use sensible scaling for your objects (1 unit in Unity equals about 1 meter.)
+* The room the user walks around in shouldn't be bigger than 5 meters, otherwise a World Scale may be necessary.
+* The _City Scaling Factor_ in _Player Settings_ will not be applied, and a CityCollection (if it exists) will not be used.
+
+
 ## Setting up a code city (a GameObject with a SEECity or SEECityRandom component)
 
 Add a new 3D cube GameObject to your city. We will call this the _city object_ in the following. It will be the container for all necessary components for setting up a code city and all objects representing any kind of information about the code city, such as blocks. Give it a meaningful name. The _city object_ must be tagged by _Code City_.
