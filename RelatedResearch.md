@@ -4,6 +4,7 @@
 
 # Bachelor and Master Theses in the Context of SEE
 
+* [Lennart Kipka, Software-Debugging mithilfe von Code Cities](literature/BA_Lennart_Kipka.pdf "Software-Debugging mithilfe von Code Cities")
 * [Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts](literature/BA_Robert_Bohnsack.pdf "Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts") 
 * [Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE](literature/BA_Nina_Unterberg.pdf "Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE")  
 * [David Wagner, Visualisierung für eine Software-Architekturprüfung in Virtual Reality](literature/BA_David_Wagner.pdf "David Wagner, Visualisierung für eine Software-Architekturprüfung in Virtual Reality") 
