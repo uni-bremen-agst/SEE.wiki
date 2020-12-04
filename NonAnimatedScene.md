@@ -2,9 +2,18 @@
 
 This page describes how to set up an ordinary code-city scene without evolution animation. If you want to animate the evolution of a city, follow the steps described [here](EvolutionAnimation).
 
+## Scene setup
+
 The scene MainScene contains all the necessary objects already. You can use it as a starting point for your own scene.
 
-## Game Objects normally required
+### Automatic setup via PlayerSettings (Recommended)
+Instead of following the manual steps below, it's also possible to quickly setup the scene by doing the following:
+1. Add an empty GameObject to your scene, and name it "Player Settings".
+1. Attach the "Player Settings" script component to it.
+1. Click on "Add required objects to scene".
+1. If your scene should be compatible with the HoloLens, you need to follow the "MixedReality setup" steps further down, as this can't yet be done automatically.
+
+### Manually adding required GameObjects
 
 Your scene must contain the following game objects:
 * A Directional Light.
@@ -17,7 +26,9 @@ Your scene must contain the following game objects:
 
 If you want to (optional, purely for the aesthetics), you can select "Window=>Rendering=>Lighting Settings" to open the lighting settings. Click on the right dotted circle next to the field "Skybox Material" to select WispySkyboxMat.
 
-## Mixed Reality (HoloLens) Setup
+## Mixed Reality (HoloLens) Scene Setup
+_A way to automatically add these objects to the scene is still in development. However, for now, these steps must be followed._
+
 In order to make the new scene compatible with the HoloLens, several other requirements exist in addition to the ones above:
 * You need to add the **MixedRealityToolkit** GameObject (with this exact name) to the scene.
   This can be done by selecting _Mixed Reality Toolkit -> Add to Scene and Configure..._
@@ -65,6 +76,13 @@ Additionally, be aware that the Room Scale is much better suited for Multiplayer
 
 ## Setting up a code city (a GameObject with a SEECity or SEECityRandom component)
 
+### Automatically (Recommended)
+Simply open your _Player Settings_ GameObject, choose your "_City type_" from the dropdown, enter a name for the city at _"Name of new city"_ and click on the button _"Create city._"
+The new code city will be added to the scene using the given name and type.
+
+### Manually
+**_This section is not up to date! Several required components for the city object are not documented._**
+
 Add a new 3D cube GameObject to your city. We will call this the _city object_ in the following. It will be the container for all necessary components for setting up a code city and all objects representing any kind of information about the code city, such as blocks. Give it a meaningful name. The _city object_ must be tagged by _Code City_.
 
 The position and scale of this cube will determine the position and scale of the code city that will be generated within this _city object_. You can place and scale it as you like. For instance, you can put it on a table in your scene. The x and z axis may then be chosen so that it fits on this table. The height (y axis) may be minimal. Remember that one Unity unit corresponds to one meter in reald world. If your _city object_ is a cube, it will also have a mesh renderer and a box collider by default.
@@ -80,22 +98,24 @@ If you want to create a city for a graph that you can load from disk (in GXL for
 
 If you want to create a random graph instead, add a component SEECityRandom to your GameObject. You can specify the type of nodes for inner nodes and leafe nodes, the type of edges between either inner nodes or leaf nodes, the number of inner nodes and leaf nodes as well as the respective edge densities. The edge density is a value between 0 and 1 specifying the likelihood of existence of an edge between any pair of nodes. In addition to that, you can determine the names of leaf node attributes and two parameters for creating their values randomly. The two parameters are the mean and standard deviation of a normal distribution from which to draw the values randomly. These parameters allow you to control the metric values. Which of these metrics you want to visualize and how is defined in the section at the top of the inspector of this component as explained in the following.
 
-## Location and scale of the generated city
+## Code city configuration
+
+### Location and scale of the generated city
 
 The _code city_ object where the instance of an AbstractSEECity is attached to as a component defines the position and scale of the generated code city. More precisely, the width along the x axis of the containing game object specifies the width of the generated city. The position of the generated city is the center of the containing game object.
 
-## Attributes of leaf nodes
+### Attributes of leaf nodes
 
 * **Width** is the leaf node metric attribute (must be numeric) determining the width (x co-ordinate) of the game object created for a leaf node.
 * **Height** is the leaf node metric attribute (must be numeric) determining the height (y co-ordinate) of the game object created for a leaf node.
 * **Depth** is the leaf node metric attribute (must be numeric) determining the depth (z co-ordinate) of the game object created for a leaf node.
 * **Style** is the leaf node metric attribute (must be numeric) determining the style of the game object created for a leaf node. The interpretation of "style" depends upon the kind of visual object you choose for a leaf node. If you select blocks, the style determines a color gradient from white to red. If you choose CScape buildings instead, the style determines the facade of the building.
 
-## Attributes of inner nodes
+### Attributes of inner nodes
 
 * **Style** is the inner node metric attribute (must be numeric) determining the style of the game object created for an inner node. The style determines a color gradient from white to red.
 
-## Nodes and Node Layout
+### Nodes and Node Layout
 
 * **Leaf nodes** determines the kind of visual object to be created for a leaf node. In case of "Blocks", cubes will be used. In case of "Buildings", more realistic CScape buildings will be used instead.
 * **Inner nodes** determines the kind of visual object to be created for an inner node: Blocks (cubes), Rectangles (a line forming a rectangle), Donuts (a circular Donut chart with additional metrics), Circles (a line forming a circle), and Cylinders. If you choose "Empty", no game object will be created for an inner node.
@@ -103,7 +123,7 @@ The _code city_ object where the instance of an AbstractSEECity is attached to a
 * **Z-score scaling** allows you to have the metric values be normalized by the z-score normalization. This normalization enables you to make direct comparisons between two different types of metrics. Some metrics may have a very large value range and some others only a very narrow small value range. Without normalization the dimensions of the game objects representing leaf nodes, will be very different in such a case. With normalization, the dimensions can be compared to each other. The normalization will also smooth out the values. If you do not select this option, the selected dimension of a node will be a linear interpolation between 0 and the maximal value of the metric selected for this dimension.
 * **Show erosions** allows you to show the number of software erosions as a set of icons above the game object for leaf nodes. The size of those icons is a linear interpolation between 0 and the maximal number of the respective kind of erosion depicted by the icon. The icons are stacked above the game building according their size.
 
-### Node layouts
+#### Node layouts
 
 The available node layouts fall into two different categories: (1) flat and (2) hierarchical. Flat layouts do not show the structure of the software, while hierarchical give you insights into the structure. 
 
@@ -123,7 +143,7 @@ Hierarchical show the nesting of inner nodes and leaves. There is generally a de
 * **EvoStreets** The hierarchy is shown as branching streets. The top level node is depicted as the widest street. At each deeper level, streets are forked orthogonally with decreasing street width. The leaves are placed along the street they belong to. Recommended game object for inner nodes: Blocks.
 * **TreeMap** The hierarchy is shown as nested rectangles in a very compact given rectangular space. Recommended game object for inner nodes: Rectangles.
 
-## Edges and Edge Layout
+### Edges and Edge Layout
 
 * **Edge layout** allows you to determine how edges should be drawn (see below).
 * **Edge width** defines the width of the lines drawn for edges.
