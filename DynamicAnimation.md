@@ -1,5 +1,7 @@
 # Use case: Visualizing dynamic calls for only one version of a software
 
+**IMPORTANT NOTE: This page needs update to integrate JGL**
+
 ## Preparing the scene
 
 You will find a Unity scene prepared for animating the dynamic calls of a single version of a software in Assets/Scenes/Dynamic.unity.
@@ -50,10 +52,11 @@ To toggle between both modes, use key _F_.
 
 ### Controls in manual mode:
 
-| Key | Effect                                  |
-|:---:|-----------------------------------------|
-| F   | toggle automatic/manual execution mode  |
-| B   | execute until next breakpoint is reached |
-| N   |  execute next statement                |
-| 3   | execute previous statement              |
+| Key | Effect                                    |
+|:---:|-------------------------------------------|
+| F   | toggle automatic/manual execution mode    |
+| B   | execute until next breakpoint is reached  |
+| N   | execution is back to very first statement | 
+| 1   | execute next statement                    |
+| 3   | execute previous statement                |
 
