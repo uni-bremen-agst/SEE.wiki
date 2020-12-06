@@ -22,6 +22,38 @@ In addition to that, you should select the directory in which your data files ar
 
 After you finished your settings, you can press the _Load City_ button to create the city. Then you can start the game.
 
-## Playing the game
+## Playing the game in a DYN City
 
 You can freely [navigate](GameNavigation) within the scene as normal. To start the animation of the dynamic calls, hit the _Enter_ key. Then press key _+_ to move one step forward in time or key _-_ to go one step back. To exit the animation, you simply press the _Enter_ key again.
+
+| Key     | Effect               |
+|:-------:|----------------------|
+| _Enter_ | toggle execution     |
+|  +      | one step forward     |
+|  -      | one step back        |
+
+## Playing the game in a JGL City
+
+There are two different modes: manual and automatic. In manual mode, the
+next line is executed on demand. In automatic mode, the execution continues
+until the last (or first) statement is reached or the mode is exited.
+To toggle between both modes, use key _F_.
+
+### Controls in automatic mode:
+
+| Key | Effect                                  |
+|:---:|-----------------------------------------|
+| F   | toggle automatic/manual execution mode  |
+| R   | toggle execution order (foward/backward)|
+| 1   | half the execution speed                |
+| 3   | double the execution speed              |
+
+### Controls in manual mode:
+
+| Key | Effect                                  |
+|:---:|-----------------------------------------|
+| F   | toggle automatic/manual execution mode  |
+| B   | execute until next breakpoint is reached |
+| N   |  execute next statement                |
+| 3   | execute previous statement              |
+
