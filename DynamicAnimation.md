@@ -39,7 +39,7 @@ You can freely [navigate](GameNavigation) within the scene as normal. To start t
 There are two different modes: manual and automatic. In manual mode, the
 next line is executed on demand. In automatic mode, the execution continues
 until the last (or first) statement is reached or the mode is exited.
-To toggle between both modes, use key _F_.
+To toggle between both modes, use key _F_. The inital mode is _manual_.
 
 ### Controls in automatic mode:
 
@@ -57,6 +57,6 @@ To toggle between both modes, use key _F_.
 | F   | toggle automatic/manual execution mode    |
 | B   | execute until next breakpoint is reached  |
 | N   | execution is back to very first statement | 
-| 1   | execute next statement                    |
-| 3   | execute previous statement                |
+| 1   | execute previous statement                |
+| 3   | execute next statement                    |
 
