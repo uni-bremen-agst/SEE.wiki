@@ -1,4 +1,4 @@
-**TO DO: Must be translated to English**
+<a href="https://github.com/uni-bremen-agst/SEE/wiki/MetricCharts/#english-version">English Version</a>
 
 # Graphen
 _Implementiert im Rahmen einer Bachelorarbeit von Robert Bohnsack_
@@ -62,3 +62,69 @@ In der Benutzeroberfläche der Graphen tauchen einige Grafiken auf. Diese stamme
 - Icon zur Größenveränderung: <a target="_blank" href="https://icons8.com/icons/set/resize-diagonal">Enlarge icon</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
 - Icon zum Öffnen der Seitenleiste: flaticon.com by Kirill Kazachek
 - Icon Darstellung als Baum: flaticon.com by srip
+
+<hr>
+
+# English Version
+
+# Graphs
+_Implemented as part of a bachelor thesis by Robert Bohnsack_
+
+## Setup in Unity
+To use the graphs, the following steps must be followed:
+
+### Scene Setup
+The preconfigured scene ChartMigration may be opened and started for use.
+
+If one wants to create his own scene, then one should follow the pre-existing [instructions] (NonAnimatedScene). Afterwards, some changes need to be performed:
+- The `VRPlayer` Prefab must be replaced by the `VRPlayer` Prefab of Charts (Assets/SEE/Charts/Prefabs/ChartsPlayer.prefab). The Name should nonetheless remain `VRPlayer`.
+- In the GameObject `GamepadPlayer` the additional fields `ChartControlDevice` and `ChartAction` must be assigned.
+- The same thing must be done to `DesktopPlayer`
+-- The length of the list `NonVrObjects` must be set to 2. These will be added to the `MainCamera` and the `EventSystem`.
+-- The Child `ChartsVR` must be added to the transform of the VR camera in `CameraTransform` (`VRPlayer` $\rightarrow$ `SteamVRObjects` $\rightarrow$ `VRCamera`)
+
+### Controller Assignment in VR
+To change the controller assignment in the Unity editor, the browser must be used. The corresponding site is opened in Unity through  Window $\rightarrow$ SteamVR Input $\rightarrow$ Open Binding UI. In some cases, because of an error, the port must be changed to 27062 in the URL field. This may be resolved in the future. Now the controller keybindings may be defined at will using a simple interface to bind the keys to functions.
+
+## Usage
+
+### Graph Creation
+#### Desktop
+The graph creation interface can be opened and closed with the "G" key. Within that, in the lower left corner, there's a graph creation button. 
+#### VR
+The action for graph creation can be assigned to any controller keybind at will within the keybind settings interface.
+
+### Graph User Interface
+A graph can be seen in the following figure, such a graph may emerge in the software.
+
+![Graph Example](https://i.imgur.com/zBxylMc.png)
+
+| Num. in Graphic | Function |
+| :---: | ---: |
+| 1 | Closes the Graph |
+| 2 | Can be dragged to resize the graph |
+| 3 | Selects which metric is shown on which axis. Can be clicked to open a list and select a different metric |
+| 4 | A Marker. By clicking it the node and the markers connected to the clicked node will be highlighted. If one was to then hover above the node, it will be accentuated. Bei double-clicking it the camera will be moved to the connected node. |
+| 5 | A red coloring of the marker means that the marker overlaps with one or more markers. The redder the coloring, the more markers are being covered |
+| 6 | These numbers display the greatest and smallest numbers on these axis |
+| 7 | An Info Text, which shows the name of the connected node and its metric values on both axis |
+| 8 | Holding this button pressed allows moving the graph. A single click minimizes the graph |
+| 9 | (De-/)Activates the graph's sidebar |
+
+### Sidebar User Interface
+
+![Sidebar Picture](https://i.imgur.com/piku48P.png)
+
+| Num. in Graphic | Function |
+| :---: | ---: |
+| 1 | With this button one may switch between the standard and tree views |
+| 2 | This button activates or deactivates the node in the current graph. If the node is not a leafnode, then all of its childnodes will also be deactivated |
+| 3 | The node's name |
+
+## Sources
+In the user interface of the graphs there are multiple graphics. These are taken from the following sources:
+- Icon for closing the graph view: <a target="_blank" href="https://icons8.com/icons/set/close-window">Close Window icon</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
+- Icon for moving the graph view: <a target="_blank" href="https://icons8.com/icons/set/hand-drag">Hand Drag icon</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
+- Resize icon : <a target="_blank" href="https://icons8.com/icons/set/resize-diagonal">Enlarge icon</a> icon by <a target="_blank" href="https://icons8.com">Icons8</a>
+- Sidebar opening icon: flaticon.com by Kirill Kazachek
+- Treeview icon: flaticon.com by srip
