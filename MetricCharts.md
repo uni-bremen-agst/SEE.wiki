@@ -1,4 +1,4 @@
-<a href="https://github.com/uni-bremen-agst/SEE/wiki/MetricCharts/#english-version">English Version</a>
+<a href="#english-version">English Version</a>
 
 # Graphen
 _Implementiert im Rahmen einer Bachelorarbeit von Robert Bohnsack_
