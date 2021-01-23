@@ -83,3 +83,8 @@ Always make sure, that the firewall allows the Unity Editor to start the server 
 - Delete the entry with the red blocking symbol
 - Double-click the entry with with green tick symbol
 - Select ``Erweitert`` and enable ``Domäne``, ``Privat`` and ``Öffentlich``
+
+## Dependencies
+
+- General networking: [NetworkComms.Net](https://www.networkcomms.net/)
+- Voice and text chat: [Vivox](https://unity.com/products/vivox)
