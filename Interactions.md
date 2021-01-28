@@ -52,6 +52,7 @@ To select an object, hover over the object and press the selection mouse button 
 * Press 'LeftMouseButton' to select an object and deselect every other object. Hitting a non-city object will deselect everything
 * Press 'LeftControl+LeftMouseButton' to toggle the selection of an idividual object. Hitting a non-city object will do nothing
 * Press 'Escape' to deselect everything
+* Press 'Delete' while having atleast one object or Edge selected, to delete the selected object with all its attached children
 * Press '1' to switch to move-mode
 * Press '2' to switch to rotate-mode
 * While in move-mode, hold 'MiddleMouseButton' to drag the entire city
