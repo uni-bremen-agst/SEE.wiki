@@ -2,7 +2,7 @@
 
 ## Required Tools
 
-You need Unity 2019.4 LTS (Unity 2020 will not work) and [Visual Studio Community Edition 2019](https://visualstudio.microsoft.com/de/downloads/) (Edition 2017 may work, too).
+You need Unity 2019.18 LTS (Unity 2020 will not work) and [Visual Studio Community Edition 2019](https://visualstudio.microsoft.com/de/downloads/) (Edition 2017 may work, too).
 We will generally use the latest minor version (X) of Unity [2019.4.X](https://unity.com/releases/2019-lts) LTS. The exact minor version required may depend upon the branch.
 
 To be able to download Unity, you may need to [create a Unity account](https://store.unity.com/de#plans-individual) as a student or for personal use.
@@ -73,6 +73,11 @@ Scaling factors may need to be adjusted depending on your setup.
 Serialization of objects is a very important topic. Objects created in the editor mode will first be serialized before the game actually starts. Moreover, serialization takes also place when you view or edit an object in Unity's inspector.
 
 It is advisable to make yourself familiar with this concept. The first step is to take a look at [general information on Unity's serialization](https://docs.unity3d.com/Manual/script-Serialization.html). Unity's serialization has many limitations. In situations in which those are inacceptable, we are using the serialization framework _Odin_. Hence, you should also take a look at [Odin's serialization](https://odininspector.com/tutorials/serialize-anything/odin-serializer-quick-start).
+
+## Implementation Hints
+
+* How to implement multi-player actions that can be executed locally and remotely is described in the section on [networking](Networking).
+* How to implement the interaction trigger local player actions is described in the section on [player actions](PlayerActions).
 
 ## Development Cycle
 
