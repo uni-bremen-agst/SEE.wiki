@@ -15,3 +15,14 @@
 * Names must be meaningful. E.g. `tmp` is no meaningful name. An exception are loop-iteration variables, which may be named `i` or `j` etc.
 * Explicit typing is always preferred. Keyword `var` should be avoided. It may, however, be used to iterate on key/value pairs of dictionaries (not on keys or values alone).
 * Curly brackets must always be used in conditional statements (`if` and all sorts of loops) even if they are optional when there is only one nested statement.
+
+## Third-Party Components
+
+All third-party components must have licenses compatible with the MIT license (SEE is under MIT). The license and original source must be documented. If the original authors have not provided this information, it should be put into a readme file at the top level of the directory where third-party component was stored.
+
+Third-party components should not be contained in folder SEE. Remember the rule that the physical directory structure should reflect the logical namespaces. If third-party components were part of SEE, they should be contained in namespace SEE. We want a clear separation between code written by us and code imported from another source.
+
+An exeception to this rule may be very small components, e.g., a single file. The original source and license must be made explicit in this file.
+
+All third-party components should be contained in folder Assets at top level. To ease later integrations of updates of these third-party components, changes to the imported code should be kept to a minimum. 
+
