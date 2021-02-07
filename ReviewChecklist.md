@@ -1,5 +1,9 @@
 # Coding Guidelines
 
+This page documents the coding guidelines in SEE. It serves as a checklist for code reviews. Reviewers should check conformance to these rules.
+
+This list is by no means considered complete. Feel free to expand it.
+
 ## Documentation
 
 * Every declaration **including private and protected** ones must be documented in the [C# documentation comments style](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/documentation-comments).
