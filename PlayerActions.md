@@ -5,7 +5,7 @@ In the following, we are assuming that we want to add a new player action X to t
 
 Create a new action-state value in ActionState.Type. Let's call this ActionState.X in the following.
 
-```
+```cs
         public enum Type
         {
             ...
@@ -23,7 +23,7 @@ Likely, it will derive from MonoBehaviour and be added to a game object as a com
 
 Add a constant declaration as follows to XAction:
 
-```
+```cs
 const ActionState.Type ThisActionState = ActionState.Type.X;
 ```
   
@@ -45,7 +45,7 @@ Unity avoids unnecessary calls to Update().
   
 Here is an example:
 
-```  
+```cs  
   private void Start()
   {
     ActionState.OnStateChanged += (ActionState.Type newState) =>
@@ -69,31 +69,32 @@ Here is an example:
 
 ## Entry in PlayerMenu
 
-Add an entry in PlayerMenu. The delegate associated with this
-entry (the callback when the entry is selected) must change
-ActionState.Value to the newly entered state.
+In the class `Assets/SEE/GameObjects/Menu/PlayerMenu.cs`, there is a method `CreateModeMenu()`.
+In this method, there is an array named `entries`: Add your entry here as a new object of type `ToggleMenuEntry`. A short explanation of each parameter follows:
+- `toggled`: Whether the entry should be active on creation. **This should only be true for one of the actions, so it's almost always correct to leave this `false`!**
+- `entryAction`: What action to take when the entry is selected. This should set the action state to the selected entry's state, i.e. (written as a lambda expression) *`() => ActionState.Value = ActionState.Type.X`*, where `X` is your new action state type.
+- `exitAction`: What action to take when the entry is deselected. In most cases, this can be set to `null`.
+- `title`: The title of the entry.
+- `description`: A description of the entry. Should not be more than 3 lines of text. _Not yet used in player menu._
+- `entryColor`: The color with which this entry shall be displayed. _Not yet used in player menu._
+- `icon`: The icon which will be displayed alongside this entry. _Not yet used in player menu._
+- `enabled`: Whether this entry should be enabled on creation. _At the moment, disabled entries don't show up at all._
 
 Example:
 
-```  
+```cs  
    ...
-   new MenuDescriptor(label: "Do X",
-                      spriteFile: menuEntrySprite,
-                      activeColor: Color.green,
-                      inactiveColor: Lighter(Color.green),
-                      entryOn: XOn,
-                      entryOff: null,
-                      isTransient: true),
+   new ToggleMenuEntry(
+                active: true,
+                entryAction: () => ActionState.Value = ActionState.Type.Move,
+                exitAction: null,
+                title: "Move",
+                description: "Move a node within a graph",
+                entryColor: Color.red.Darker(),
+                icon: AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/Materials/Charts/MoveIcon.png")
+                ),
    ...
 ```
-
-At the top-level of PlayerMenu, you declare:
-
-```
-   private void XOn() => ActionState.Value = ActionState.Type.X;
-```
-
-See class SEE.Controls.Action.AddEdgeAction as an example.
 
 ## Note on general interaction behaviour implemented in CircularMenu
 
