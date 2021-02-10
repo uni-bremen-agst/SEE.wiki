@@ -92,7 +92,7 @@ Example:
                 description: "Move a node within a graph",
                 entryColor: Color.red.Darker(),
                 icon: AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/Materials/Charts/MoveIcon.png")
-                ),
+            ),
    ...
 ```
 
