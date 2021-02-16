@@ -26,7 +26,7 @@ All third-party components must have licenses compatible with the MIT license (S
 
 Third-party components should not be contained in folder SEE. Remember the rule that the physical directory structure should reflect the logical namespaces. If third-party components were part of SEE, they should be contained in namespace SEE. We want a clear separation between code written by us and code imported from another source.
 
-An exeception to this rule may be very small components, e.g., a single file. The original source and license must be made explicit in this file.
+An exception to this rule may be very small components, e.g., a single file. The original source and license must be made explicit in this file.
 
 All third-party components should be contained in folder Assets at top level. To ease later integrations of updates of these third-party components, changes to the imported code should be kept to a minimum. 
 
