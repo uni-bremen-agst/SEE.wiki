@@ -33,6 +33,9 @@ Add SEE to your projects (Unity Hub: `Projects` => `Add`). Close `Unity Hub` and
 
 In order to connect Unity with your Visual Studio installation, go to `Edit` => `Preferences` => `External Tools` and select `Visual Studio 2019 (Community)` at `External Script Editor`. Test your configuration by opening a `.cs` file.
 
+It's also recommended to run the `generateHook.bat` script in the root folder (simply double-click it).
+This will create a pre-commit hook which will warn you in case you try to commit any drawn code cities by mistake.
+
 ## Developing on Linux
 
 ### Required Tools
@@ -57,7 +60,10 @@ UNITY_PATH=<unity> ./generateCSProj.sh
 ```
 Where `<unity>` is the path to the Unity executable, which can be found in the Unity Hub.
 
-4. Finally, [Rider](https://www.jetbrains.com/rider/), [VSCode](http://code.visualstudio.com/) or a similar IDE should be installed.
+4. It's also recommended to run the `generateHook.sh` script in the root folder.
+This will create a pre-commit hook which will warn you in case you try to commit any drawn code cities by mistake.
+
+5. Finally, [Rider](https://www.jetbrains.com/rider/), [VSCode](http://code.visualstudio.com/) or a similar IDE should be installed.
 This IDE should then be registered within the Unity editor at "Edit => Preferences => External Tools => External Script Editor".
 
 ### HiDPI scaling issues
