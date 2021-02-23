@@ -1,3 +1,5 @@
+*__NOTE: This is outdated. New types have to be added in `ActionStateType.cs`, and the `PlayerMenu` changes are no longer necessary. The Wiki page should be updated at some point.__*
+
 This page contains a generic description on how to implement player actions executed locally.
 In the following, we are assuming that we want to add a new player action X to the PlayerMenu:
 
