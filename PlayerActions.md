@@ -60,7 +60,7 @@ Here is an example:
         }
         else
         {
-            // The monobehaviour is diabled and Update() no longer be called by Unity.
+            // The monobehaviour is disabled and Update() no longer be called by Unity.
             enabled = false;
             <do whatever needs to be done when XAction is disabled>
         }
