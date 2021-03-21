@@ -43,12 +43,6 @@ To leave the metric mode, press key G again. It works as toggle. If you re-enter
 
 ### Interacting with objects
 
-#### master
-
-To select an object, hover over the object and press the selection mouse button (by default, the selection mouse button is the left mouse button, but that can be re-assigned by the user). Upon successful selection, the selected object will be highlighted. To grab an object, the object must be selected first and the selection mouse button must be kept pressed for a certain amount of time (0.5 seconds by default; although that can be adjusted by the user). Again, the grabbed object will change its color to indicate that it is grabbed. To release a grabbed object, just release the selection mouse button. You can move a grabbed object by moving the mouse. To pull the grabbed object towards you, you can use the mouse wheel. Turning the mouse wheel towards your hand, pulls the object towards you. Turning it in the opposite direction, pushes the object farther away from you. If you want to cancel a selection or grabbing, press key C on the keyboard. Canceling grabbing releases the object and moves it back to the position where it was grabbed.
-
-#### smooth_navigation
-
 * Press 'LeftMouseButton' to select an object and deselect every other object. Hitting a non-city object will deselect everything
 * Press 'LeftControl+LeftMouseButton' to toggle the selection of an idividual object. Hitting a non-city object will do nothing
 * Press 'Escape' to deselect everything
