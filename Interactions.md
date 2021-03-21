@@ -57,7 +57,7 @@ To leave the metric mode, press key M again. It works as toggle. If you re-enter
 * While moving the city, hold 'LeftAlt' to snap to one of 8 predefined directions
 * While rotating the city, hold 'LeftAlt' to rotate in 45 degree steps
 * Scroll up or down to zoom into or out of the city relatively to the current mouse position
-* While having objects selected, press 'F' repeatedly to zoom towards those objects or back to the root
+* While having objects selected, press 'Z' repeatedly to zoom towards those objects or back to the root
 
 * Press 'C' to toggle between the locked and free camera mode.
 
