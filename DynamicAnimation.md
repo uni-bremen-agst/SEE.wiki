@@ -43,20 +43,20 @@ To toggle between both modes, use key _F_. The inital mode is _manual_.
 
 ### Controls in automatic mode:
 
-| Key | Effect                                  |
-|:---:|-----------------------------------------|
-| F   | toggle automatic/manual execution mode  |
-| R   | toggle execution order (foward/backward)|
-| 1   | half the execution speed                |
-| 3   | double the execution speed              |
+| Key        | Effect                                  |
+|:----------:|-----------------------------------------|
+| I          | toggle automatic/manual execution mode  |
+| O          | toggle execution order (foward/backward)|
+| arrow down | half the execution speed                |
+| arrow up   | double the execution speed              |
 
 ### Controls in manual mode:
 
 | Key | Effect                                    |
 |:---:|-------------------------------------------|
-| F   | toggle automatic/manual execution mode    |
+| I   | toggle automatic/manual execution mode    |
 | B   | execute until next breakpoint is reached  |
-| N   | execution is back to very first statement | 
-| 1   | execute previous statement                |
-| 3   | execute next statement                    |
+| #   | execution is back to very first statement | 
+| <   | execute previous statement                |
+| >   | execute next statement                    |
 
