@@ -109,12 +109,3 @@ Selection and grabbing can be canceled by button B.
 
 To zoom into inner objects in a composite object in the object hierarchy, you must first select the object you want to zoom into and then press the right button of the Dpad of the gamepad. To zoom out to the object that was shown just before you zoomed into one of its descendants, you select any object in the hierarchy and then press the left button of the Dpad of the gamepad. To zoom back to the top-most level of the hierarchy, you press the left bumper on the gamepad. Note that zooming uses animation. Until an animation is finished, all user input is ignored.
 
-## Leap Motion
-
-### Direction of travel and viewpoint
-
-Your direction of travel is the direction in which you look. You can change your speed by holding your closed fists in front of your face (so that they can be seen by your Leap Motion sensor). The farther the distance between your fists, the faster you travel. In order to stop, you spread your fingers. If you want sidestep to the left, you open your right hand and close your left one to a fist. Vice versa, you open your left hand and close your right one, to sidestep to the right.
-
-### Boosting movements
-
-### Interacting with objects
