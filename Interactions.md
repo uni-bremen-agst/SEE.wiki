@@ -47,8 +47,8 @@ To leave the metric mode, press key M again. It works as toggle. If you re-enter
 * Press 'LeftControl+LeftMouseButton' to toggle the selection of an idividual object. Hitting a non-city object will do nothing
 * Press 'Escape' to deselect everything
 * Press 'Delete' while having atleast one object or Edge selected, to delete the selected object with all its attached children
-* Press '1' to switch to move-mode
-* Press '2' to switch to rotate-mode
+* Press '1' to switch to move mode
+* Press '2' to switch to rotate mode
 * While in move-mode, hold 'MiddleMouseButton' to drag the entire city
 * While in move-mode, hold 'LeftControl+MiddleMouseButton' to drag the hovered object
 * While in rotate-mode and having at least one object selected, hold 'MiddleMouseButton' to rotate the entire city around the center of the selected objects
@@ -59,7 +59,7 @@ To leave the metric mode, press key M again. It works as toggle. If you re-enter
 * Scroll up or down to zoom into or out of the city relatively to the current mouse position
 * While having objects selected, press 'Z' repeatedly to zoom towards those objects or back to the root
 
-* Press 'C' to toggle between the locked and free camera mode.
+* Press 'L' to toggle between the locked and free camera mode.
 
 ### Zooming into composite objects
 
