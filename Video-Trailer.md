@@ -2,7 +2,7 @@
 
 ## Script
 
-### Intro
+### Intro (25s)
 _[Multiple people are in a Zoom call, including **Speaker A**, **Speaker B** and **Speaker C**.]_
 
 **A**: "Alright, let's go over the new code."
@@ -20,12 +20,24 @@ _[While **A** clicks on "Show Usages" and a large and detailed dialog opens, **B
 
 _[Instead of seeing the screen, the view changes to **A** in front of the computer (the screen still has the overly complex IDE on it). **A** takes out their HoloLens or VR device, and puts it on. We fade to **A**'s POV again, this time in SEE. The pre-recorded camera path starts playing.]_
 
+_(Maybe the SEE logo should be displayed while we switch to **A**'s POV? This way it's clear they now switched to using our visualization.)__
+
 ### Metric Charts
 
-### Evolution
+### Evolution (10s)
 
-### Debugging
+**A**: Here we can see the evolution of our software project. By looking at how often certain components were changed, we can see which ones may need special attention.
+
+### Debugging (15s)
+
+**A**: On this table, we can see our software in action. Watching the flow of components interacting with each other while running the program helps debugging it. We can also look at the source code of each component.
 
 ### Architecture
 
-### Outro
+**A**: By comparing the architecture with the actual implementation, differences are visually highlighted. It quickly becomes apparent _if_ and exactly _where_ the architecture is violated, so that we can adjust the implementation.
+
+### Outro (5s)
+
+**Speaker A** takes off their headset and smiles at the camera.
+
+(Maybe **A** says something like "That was much better, wasn't it?" as an answer to the Intro of the video)
