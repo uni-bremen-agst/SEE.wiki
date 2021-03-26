@@ -11,7 +11,7 @@ _[We can see **A**'s screen, in which an overly complex IDE with barely readable
 
 **A**: "So, please open the file `ReflexionDecorator`, line 1943. And I mean the new version which isn't on master yet. Let's check the usages here..."
 
-_[While **A** clicks on "Show Usages" and a large and detailed dialog opens, **B** and **C** can be heard expressing confusion.]_
+_[While **A** clicks on "Show Usages" and a large and detailed menu opens, **B** and **C** can be heard expressing their confusion.]_
 
 **B**: "Wait, so which one was that again?"  
 **C**: "Uh, the one in the beta branch, I think."  
@@ -20,9 +20,11 @@ _[While **A** clicks on "Show Usages" and a large and detailed dialog opens, **B
 
 _[Instead of seeing the screen, the view changes to **A** in front of the computer (the screen still has the overly complex IDE on it). **A** takes out their HoloLens or VR device, and puts it on. We fade to **A**'s POV again, this time in SEE. The pre-recorded camera path starts playing.]_
 
-_(Maybe the SEE logo should be displayed while we switch to **A**'s POV? This way it's clear they now switched to using our visualization.)__
+_(Maybe the SEE logo should be displayed while we switch to **A**'s POV? This way it's clear they now switched to using our visualization.)_
 
 ### Metric Charts
+
+**TODO**
 
 ### Evolution (10s)
 
@@ -32,7 +34,7 @@ _(Maybe the SEE logo should be displayed while we switch to **A**'s POV? This wa
 
 **A**: On this table, we can see our software in action. Watching the flow of components interacting with each other while running the program helps debugging it. We can also look at the source code of each component.
 
-### Architecture
+### Architecture (15s)
 
 **A**: By comparing the architecture with the actual implementation, differences are visually highlighted. It quickly becomes apparent _if_ and exactly _where_ the architecture is violated, so that we can adjust the implementation.
 
