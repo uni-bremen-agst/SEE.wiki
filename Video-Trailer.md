@@ -22,7 +22,7 @@ _[Instead of seeing the screen, the view changes to **A** in front of the comput
 
 _(Maybe the SEE logo should be displayed while we switch to **A**'s POV? This way it's clear they now switched to using our visualization.)_
 
-### Metric Charts
+### Metric Charts (10s)
 
 **A**: You can get a quick overview of the internal quality of your software. Spot your code issues quickly using metric filters.
 
