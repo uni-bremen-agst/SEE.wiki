@@ -24,7 +24,7 @@ _(Maybe the SEE logo should be displayed while we switch to **A**'s POV? This wa
 
 ### Metric Charts
 
-**TODO**
+**A**: You can get a quick overview of the internal quality of your software. Spot your code issues quickly using metric filters.
 
 ### Evolution (10s)
 
