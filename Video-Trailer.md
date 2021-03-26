@@ -28,15 +28,15 @@ _(Maybe the SEE logo should be displayed while we switch to **A**'s POV? This wa
 
 ### Evolution (10s)
 
-**A**: Here we can see the evolution of our software project. By looking at how often certain components were changed, we can see which ones may need special attention.
+**A**: Here you can see the evolution of your software project. By looking at how often certain components were changed, you can see which ones may need special attention.
 
 ### Debugging (15s)
 
-**A**: On this table, we can see our software in action. Watching the flow of components interacting with each other while running the program helps debugging it. We can also look at the source code of each component.
+**A**: On this table, you can see your software in action. Watching the flow of components interacting with each other while running the program helps debugging it. You can also look at the source code of each component.
 
 ### Architecture (15s)
 
-**A**: By comparing the architecture with the actual implementation, differences are visually highlighted. It quickly becomes apparent _if_ and exactly _where_ the architecture is violated, so that we can adjust the implementation.
+**A**: By comparing the architecture with the actual implementation, differences are visually highlighted. It quickly becomes apparent _if_ and exactly _where_ the architecture is violated, so that you can adjust the implementation.
 
 ### Outro (5s)
 
