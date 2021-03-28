@@ -30,9 +30,10 @@ _(Maybe the SEE logo should be displayed while we switch to **A**'s POV? This wa
 
 **A**: Here you can see the evolution of your software project. By looking at how often certain components were changed, you can see which ones may need special attention.
 
-### Debugging (15s)
+### ~~Debugging~~CodeWindows (15s)
 
-**A**: On this table, you can see your software in action. Watching the flow of components interacting with each other while running the program helps debugging it. You can also look at the source code of each component.
+~~**A**: On this table, you can see your software in action. Watching the flow of components interacting with each other while running the program helps debugging it. You can also look at the source code of each component.~~  
+**A**: On this table, you can see the code for each component of your software. The open window and line number is synchronized across the network, which makes it easy to talk about details of the implementation with others.
 
 ### Architecture (15s)
 
