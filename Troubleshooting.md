@@ -1,4 +1,4 @@
-# Issues Related to the Unity Editor
+# Unity Editor
 
 * The `Game` tab in the Unity editor ignores user inputs (unable to move, rotate, etc.).
 
