@@ -32,7 +32,7 @@ _(Maybe the SEE logo should be displayed while we switch to **A**'s POV? This wa
 
 ### Debugging (15s)
 
-**A**: On this table, you can see your software in action. Watching how the components interacting with each other at run-time. You can also look at the source code of each component.
+**A**: On this table, you can see your software in action. Watch your components interacting with each other at run-time. You can also look at the source code of each component.
 
 ### Architecture (15s)
 
