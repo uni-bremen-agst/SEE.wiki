@@ -1,0 +1,66 @@
+# Demo computers
+
+The demo computers can be accessed remotely via Remote Desktop (RDP), yet only within the Unversity's VPN.
+They are: 
+
+* stvive.informatik.uni-bremen.de
+* stvr1.informatik.uni-bremen.de
+* stvr2.informatik.uni-bremen.de
+
+The user account is _Projekttag_. The credentials for this account are kept in [BitWarden](https://bitwarden.informatik.uni-bremen.de) at entry 'Stvive, Stvr1 stvr2 RDP Remotedesktoverbindung'.
+
+The SEE sources are checked out. Unity, Visual Studio 2019, and the Axivion Suite are installed.
+
+# Analyze a project with the Axivion Suite
+
+We will only use the token-based clone detector _cpf_ to generate the GXL file for a software. This tool will work for C, C#, Java, C++. It does not require any knowledge about the build process and can analyze incomplete and even syntactically incorrect programs.
+
+In the following, we assume the software of the project to be analyzed is located in a folder _SRC_. The following commands must be executed in an Axivion Command Prompt. Switch to directory _SRC_ (one needs to have write permissions in this directory to save the results).
+
+## Run the clone analysis with _cpf_
+
+Gather the clones via _cpf_ and save the results in intermediate files as follows (note: this example is for C; see the discussion of parameters below):
+
+```
+   cpf -m 100 -c clones.cpf -s clones.csv -i "*.c" -i "*.h" .
+```
+
+The relevant parameters are as follows:
+
+* Option -m allows you to specify the minimal length of a clone to be reported (in the number of tokens).
+* Option -c specifies the output file where the clone pairs are saved (in the cpf format).
+* Option -s specifies the output file where the clone statistcs are saved (in CSV format).
+* Option -i specifies a file globbing for the files to be considered (multiple options of this kind are possible). 
+
+What programming language the content of a file is written in is determined by the file extenion as follows:
+
+* C: "i,c,h",
+* C++: "ii,cpp,cxx,c++,cc,tcc,hpp,hxx,h++,hh,C,H,inl,preinc",
+* C#: "cs",
+* Ada: "adb,ads,ada",
+* Java: "java",
+
+## Generate an RFG from the clone information
+```
+cpfcsv2rfg clones.cpf clones.csv clones.rfg
+```
+
+## Export the clone information in the RFG to a GXL file
+
+```
+rfgexport -o Clones -f GXL clones.rfg "$TMPDIR"/clones-"$i".gxl
+```
+
+## Clean up intermediate files no longer needed
+
+You can delete the following files that are generated in the intermediate steps of the analysis as they will no longer be needed.
+
+* clones.cpf: contains the clone pairs
+* clones.csv: contains clone statistics
+* clones.rfg: the RFG containing the clone information
+* tokens.files: the files whose content was processed (lexical analysis)
+* tokens.tok: the complete list of tokens of all files processed
+
+## Visualize the GXL in SEE
+
+In the _Implementation_ game object 
