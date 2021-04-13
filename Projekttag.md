@@ -72,4 +72,23 @@ You can delete the following files that are generated in the intermediate steps 
 
 ## Visualize the GXL in SEE
 
-In the _Implementation_ game object 
+Use the scene _Projekttag_ in _Assets/Scenes_.
+
+In the game object _CloneCity_ select the GXL generated above in section _Data Files_. The metric file should be left empty.
+
+The metrics for leaf nodes should be as follows (mind the exact spelling):
+
+* Width: Metric.LOC
+* Height: Metric.Number_of_Tokens
+* Depth: Metric.LOC
+* Style: Metric.Clone_Rate
+
+The metrics for inner nodes should be as follows:
+
+* Height: 0.001
+* Style: Metric.Level
+
+The recommended layouts are as follows:
+
+* Treemap for nodes (do not use EvoStreets as this is currently broken).
+* Bundling for edges.
