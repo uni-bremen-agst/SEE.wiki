@@ -41,15 +41,24 @@ What programming language the content of a file is written in is determined by t
 * Java: "java",
 
 ## Generate an RFG from the clone information
+
+Import the clone data into a new RFG:
+
 ```
 cpfcsv2rfg clones.cpf clones.csv clones.rfg
 ```
 
+Note: `cpfcsv2rfg` (as well as `cpfcsv2rfg`.py) are generally not distributed in the Axivion Suite. They must be installed separately.
+
 ## Export the clone information in the RFG to a GXL file
 
+The data in the RFG of the previous step are contained in a view named _Clones_. This view can be exported as follows:
+
 ```
-rfgexport -o Clones -f GXL clones.rfg "$TMPDIR"/clones-"$i".gxl
+rfgexport -o Clones -f GXL clones.rfg clones.gxl
 ```
+
+The final result of the analysis is `clones.gxl`.
 
 ## Clean up intermediate files no longer needed
 
