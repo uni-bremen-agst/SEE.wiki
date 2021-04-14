@@ -22,7 +22,7 @@ In the following, we assume the software of the project to be analyzed is locate
 Gather the clones via _cpf_ and save the results in intermediate files as follows (note: this example is for C; see the discussion of parameters below):
 
 ```
-   cpf -m 100 -c clones.cpf -s clones.csv -i "*.c" -i "*.h" .
+   cpf -m 100 -c clones.cpf -s clones.csv -a -i "*.c" -i "*.h" .
 ```
 
 The relevant parameters are as follows:
@@ -30,6 +30,7 @@ The relevant parameters are as follows:
 * Option -m allows you to specify the minimal length of a clone to be reported (in the number of tokens).
 * Option -c specifies the output file where the clone pairs are saved (in the cpf format).
 * Option -s specifies the output file where the clone statistcs are saved (in CSV format).
+* Option -a asks cpf to use absolute paths; this allows SEE to locate the source code when a source viewer is opened
 * Option -i specifies a file globbing for the files to be considered (multiple options of this kind are possible). 
 
 What programming language the content of a file is written in is determined by the file extenion as follows:
