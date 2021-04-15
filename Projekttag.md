@@ -17,6 +17,18 @@ We will only use the token-based clone detector _cpf_ to generate the GXL file f
 
 In the following, we assume the software of the project to be analyzed is located in a folder _SRC_. The following commands must be executed in an Axivion Command Prompt. Switch to directory _SRC_ (one needs to have write permissions in this directory to save the results).
 
+## All-in-one script
+
+Below each separate step of the analysis will be explained. All of these steps are implemented in one batch script named `Data/GXL/scripts/runcpf.bat`.
+This script expects one parameter specifying the programming language of the project as follows (always use lower-case letters):
+
+* _c_ for C
+* _cpp_ for C++
+* _cs_ for C#
+* _java_ for Java
+
+It is expected to be executed in the directory where the source code to be analyzed is located. It will execute the commands explained below in the current directory.
+
 ## Run the clone analysis with _cpf_
 
 Gather the clones via _cpf_ and save the results in intermediate files as follows (note: this example is for C; see the discussion of parameters below):
@@ -71,9 +83,9 @@ You can delete the following files that are generated in the intermediate steps 
 * tokens.files: the files whose content was processed (lexical analysis)
 * tokens.tok: the complete list of tokens of all files processed
 
-## Visualize the GXL in SEE
+# Visualize the GXL in SEE
 
-Use the scene _Projekttag_ in _Assets/Scenes_.
+Use the scene _Projekttag.unity_ in _Assets/Scenes_.
 
 In the game object _CloneCity_ select the GXL generated above in section _Data Files_. The metric file should be left empty.
 
