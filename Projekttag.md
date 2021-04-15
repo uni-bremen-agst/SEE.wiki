@@ -16,7 +16,7 @@ The SEE sources are checked out. Unity, Visual Studio 2019, and the Axivion Suit
 
 ## Starting the server
 1. Connect via RDP as described above.
-2. Run _TightVNC_ on the Desktop.
+2. Run _TightVNC_ on the Desktop (make sure that _Screen polling_ is set to 30ms. This should already be the case for the hosts mentioned above.)
 3. Run `websockify.bat` on the Desktop.
 
 **Important: You need to _stay connected_ in your RDP session for the VNC server to stay active. Once you disconnect, the VNC server will cease to work.**
