@@ -25,7 +25,7 @@ You only need to run these _once_, they will continue in the background. To see 
 
 Now you'll be able to access noVNC at (replace `stvive` with the desired hostname):
 
-http://stvr1.informatik.uni-bremen.de:5901/vnc.html?autoconnect=true&password=tryit&quality=7&compression=9
+http://stvive.informatik.uni-bremen.de:5901/vnc.html?autoconnect=true&password=tryit&quality=7&compression=9
 
 The password is `tryit`.
 
