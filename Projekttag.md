@@ -14,6 +14,16 @@ The user account is _Projekttag_. The credentials for this account are kept in [
 
 The SEE sources are checked out. Unity, Visual Studio 2019, and the Axivion Suite are installed.
 
+## Starting the server
+1. Connect via RDP as described above.
+2. Run _TightVNC_ on the Desktop.
+3. Run `websockify.bat` on the Desktop.
+
+You only need to run these **once**, they will continue in the background (to see whether the VNC server is running, you can check the program icons in the lower right. The TightVNC server will be present if it's running.)
+
+Now you'll be able to access noVNC at http://stvive.informatik.uni-bremen.de:5901/vnc.html (replace `stvive` with the corresponding hostname, if necessary).
+The password is `tryit`.
+
 # Analyze a project with the Axivion Suite
 
 We will only use the token-based clone detector _cpf_ to generate the GXL file for a software. This tool will work for C, C#, Java, C++. It does not require any knowledge about the build process and can analyze incomplete and even syntactically incorrect programs.
