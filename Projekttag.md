@@ -7,6 +7,9 @@ They are:
 * stvr1.informatik.uni-bremen.de
 * stvr2.informatik.uni-bremen.de
 
+The following RDP connection settings should be used under the _"Display"_ (_"Anzeige"_) tab (the screenshot is in German, but the numbers can be used for other languages of Windows):  
+![Resolution should be 1280x720, and color depth should be 32 bit.](https://i.imgur.com/ixbU64T.png)
+
 The user account is _Projekttag_. The credentials for this account are kept in [BitWarden](https://bitwarden.informatik.uni-bremen.de) at entry 'Stvive, Stvr1 stvr2 RDP Remotedesktoverbindung'.
 
 The SEE sources are checked out. Unity, Visual Studio 2019, and the Axivion Suite are installed.
