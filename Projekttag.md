@@ -19,7 +19,9 @@ The SEE sources are checked out. Unity, Visual Studio 2019, and the Axivion Suit
 2. Run _TightVNC_ on the Desktop.
 3. Run `websockify.bat` on the Desktop.
 
-You only need to run these **once**, they will continue in the background. To see whether the VNC server is running, you can check the program icons in the lower right. The TightVNC server will be present if it's running.
+**Important: You need to _stay connected_ in your RDP session for the VNC server to stay active. Once you disconnect, the VNC server will cease to work.**
+
+You only need to run these _once_, they will continue in the background. To see whether the VNC server is running, you can check the program icons in the lower right. The TightVNC server will be present if it's running.
 
 Now you'll be able to access noVNC at http://stvive.informatik.uni-bremen.de:5901/vnc.html (replace `stvive` with the corresponding hostname, if necessary).
 The password is `tryit`.
