@@ -23,9 +23,11 @@ The SEE sources are checked out. Unity, Visual Studio 2019, and the Axivion Suit
 
 You only need to run these _once_, they will continue in the background. To see whether the VNC server is running, you can check the program icons in the lower right. The TightVNC server will be present if it's running.
 
-Now you'll be able to access noVNC at (replace `stvive` with the desired hostname):
+Now you'll be able to access noVNC at:
 
-http://stvive.informatik.uni-bremen.de:5901/vnc.html?autoconnect=true&password=tryit&quality=7&compression=9
+http://stvive.informatik.uni-bremen.de:5901/vnc.html?autoconnect=true&password=tryit&quality=7&compression=9  
+http://stvr1.informatik.uni-bremen.de:5901/vnc.html?autoconnect=true&password=tryit&quality=7&compression=9  
+http://stvr2.informatik.uni-bremen.de:5901/vnc.html?autoconnect=true&password=tryit&quality=7&compression=9
 
 The password is `tryit`.
 
