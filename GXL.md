@@ -1,6 +1,6 @@
 # GXL Format
 
-This page describes the GXL format. GXL is a format to exchange general graphs based on XML. General information on GXL can be found [here](https://userpages.uni-koblenz.de/~ist/GXL/index.php). 
+This page describes the GXL format. GXL is a format to exchange graphs based on XML. General information on GXL can be found [here](https://userpages.uni-koblenz.de/~ist/GXL/index.php). 
 
 The GXL we process is a dialect of the general GXL format, defined by the Axivion Suite, with specific limitations and additional restrictions. Foremost, there is no metaschema and not all aspects of standard GXL are actually supported. Moreover, an implementation detail demands that all nodes of the graph must be provided first, before any edge can be specified. Nesting of nodes is expressed by an edge of type _Belongs_To_. A GXL file must contain exactly one graph.
 
@@ -13,7 +13,7 @@ The format is best explained by an example. Let's suppose we have a graph as fol
 * All four classes are contained in package p1.
 * Method m1 is contained in c1.
 * Field f1 is contained in c1.
-* Method m1 sets field f1.
+* Method m1 sets the value of field f1.
 * Class c2 calls class c3.
 * Class c3 calls class c4.
 
@@ -34,7 +34,7 @@ The graph elements listed above must be surrounded by XML code as follows:
 </gxl>
 ```
 
-The attribute _id_ of the _graph_ clause (here: _CodeFacts) specifies the name of the graph.
+The attribute _id_ of the _graph_ clause (here: _CodeFacts_) specifies the name of the graph.
 You are free to use any name. Everything else is alike for all GXL files.
 
 ## Node declarations
@@ -66,31 +66,46 @@ A node is declared as follows:
 ```
 
 where:
-* The attribute **id** with value _N1_ is a node identifier unique in the GXL file that will be used in edge declarations.
-* The value for `xlink:href` in `<type xlink:href="Class"/>` (here: _Class_) specifies the type of the node; any string is possible to name a type.
-* the clauses `<attr name="...">...</attr>` specify attributes (see next section).
+* The attribute **id** with value _N1_ is a node identifier unique in the GXL file that will be used in edge declarations to specify the source or target, respectively, of an edge.
+* The value for `xlink:href` in `<type xlink:href="Method"/>` (here: _Method_) specifies the type of the node; any string is possible to name a type.
+* The nested clauses `<attr name="...">...</attr>` specify attributes (see next section) of the node.
 
-## Node and Edge Attributes
+## Edge declarations
 
-Nodes and edges can have attributes. They are declared by way of the following clauses:
+Edges are declared as follows:
 
 ```xml
-      <attr name="Source.Name">
-        <!---Here comes the attribute type and value---->
-      </attr>
+  <edge id="E9" from="N1" to="N2">
+    <type xlink:href="Set"/>
+  </edge>
+```
+
+where:
+
+* The attribute **id** with value _E9_ is an edge identifier unique in the GXL file. As opposed to nodes, edges do not have an edge attribute ...
+* The value for `xlink:href` in `<type xlink:href="Set"/>` (here: _Set_) specifies the type of the edge; any string is possible to name a type.
+
+## Node and edge attributes
+
+Nodes and edges can have attributes. They are declared by way of the following `attr` clauses:
+
+```xml
+   <attr name="Source.Name">
+     <!---Here comes the attribute type and value---->
+   </attr>
 ```
 
 where the value for attribute `name` provides the name of the attribute. There are no restriction for attribute names.
-By convention, composite names can be separated by a period _._, but you could as well use other separators. In our 
+By convention, composite names can be separated by a period, but you could as well use other separators. In our 
 use of GXL, metrics to be visualized must be preceeded by _Metric._. That is, if you have a metric _X_ that you want to,
 for instance, map onto the height of a block, its name must be _Metric.X_.
 
 Nodes and edges may have any number and kind of attributes. There are only two restrictions for nodes: Every node must have a string attribute _Source.Name_ and a string attribute _Linkage.Name_:
 
 * The string attribute _Source.Name_ will be used to label the game object representing the node in the visualization.
-* The string attribute _Linkage.Name_ serves as a unique identifier of the node. Above we already mentioned that the attribute **id** in clauses like `<node id="N1">` (here: _N1_) must be unique within a GXL file, too. However, it serves only for the specification of the source or target, respectively, of an edge. The string attribute _Linkage.Name_, on the other hand, can be used to relate the same node between two GXL files. For instance, in the evolution of a software, we have one GXL file for each software revision, but the _Linkage.Name_ of the same node remains the same across each. Moreover, this _Linkage.Name_ can be used as an identifier for CSV files with additional node metrics.
+* The string attribute _Linkage.Name_ serves as a unique identifier of the node. Above we already mentioned that the attribute **id** in clauses like `<node id="N1">` (here: _N1_) must be unique within a GXL file, too. However, that node **id** serves only for the specification of the source or target, respectively, of an edge within a particular GXL file. The string attribute _Linkage.Name_, on the other hand, can be used to relate the same node between two GXL files. For instance, in the evolution of a software, we have one GXL file for each software revision, but the _Linkage.Name_ of the same node remains the same across each. To put it differently, while the attribute **id** for the same logical node in two different graphs may be different, its node attribute _Linkage.Name_ must be the same in those two GXL files, otherwise they will be considered different nodes. Moreover, this _Linkage.Name_ can be used as an identifier for CSV files with additional node metrics.
 
-## Attribute types and values
+### Attribute types and values
 
 There are four different kinds of attribute types.
 
@@ -103,7 +118,7 @@ String attributes are declared as follows:
 ```
 where _c2_ would be the value of the string attribute.
 
-### Integer attributes
+#### Integer attributes
 
 Integer attributes are declared as follows:
 
@@ -112,7 +127,7 @@ Integer attributes are declared as follows:
 ```
 where _1_ would be the value of the integer attribute.
 
-### Floating point attributes
+#### Floating point attributes
 
 Floating point attributes are declared as follows:
 
@@ -124,7 +139,7 @@ A period must be used as a decimal point. Scientific floating
 point notation is possible, but not recommended to avoid potential
 syntax errors.
 
-### Boolean attributes (also known as _toggles_)
+#### Boolean attributes (also known as _toggles_)
 
 Boolean attributes (also known as _toggles_) are declared as follows:
 
@@ -143,7 +158,7 @@ without any further detail. For instance, the clause
   </node>
 ```
 
-declares that 
+declares that the _Method_ has the property _Linkage.Is_Definition_. If there is no such clause for a property, the node or edge does not possess this binary property.
 
 ## Complete Example
 
