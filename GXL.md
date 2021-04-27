@@ -1,0 +1,321 @@
+# GXL Format
+
+This page describes the GXL format. GXL is a format to exchanges general graphs based on XML. General information on GXL can be found [here](https://userpages.uni-koblenz.de/~ist/GXL/index.php). 
+
+The GXL we process is a dialect of the general GXL format, defined by the Axivion Suite, with limitations and additional restrictions. Foremost, there is no metaschema and not all aspects of standard GXL are actually reported. Moreover, an implementation detail demands that all nodes of the graph must be provided first before any edge is specified. Nesting of nodes is expressed by an edge of type _Belongs_To. A GXL file must contain exactly one graph.
+
+The format is best explained by an example. Let's suppose we have a graph as follows of a ficticous Java program:
+
+* There is a package p1.
+* There are four classes c1, c2, c3, and c4.
+* There is one method m1.
+* There is one field f1.
+* All four classes are contained in package p1.
+* Method m1 is contained in c1.
+* Field f1 is contained in c1.
+* Method m1 sets field f1.
+* Class c2 calls class c3.
+* Class c3 calls class c4.
+
+## Containing graph
+
+The graph elements listed above must be surrounded by XML code as follows:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gxl SYSTEM "http://www.gupro.de/GXL/gxl-1.0.dtd">
+<gxl xmlns:xlink="http://www.w3.org/1999/xlink">
+  <graph id="CodeFacts" edgeids="true">
+
+  <!---Here come the node declarations---->
+  <!---Here come the edge declarations---->
+
+  </graph>
+</gxl>
+```
+
+The attribute _id_ of the _graph_ clause (here: _CodeFacts) specifies the name of the graph.
+You are free to use any name. Everything else is alike for all GXL files.
+
+## Node declarations
+
+A node is declared as follows:
+
+```xml
+      <node id="N1">
+      <type xlink:href="Method"/>
+      <attr name="Source.Name">
+        <string>m1</string>
+      </attr>
+      <attr name="Linkage.Name">
+        <string>p1.c1.m1</string>
+      </attr>
+      <attr name="Metric.Number_Of_Calling_Routines">
+        <int>1</int>
+      </attr>
+      <attr name="Metric.Number_Of_Called_Routines">
+        <int>1</int>
+      </attr>	  
+      <attr name="Metric.Lines.LOC">
+        <int>5</int>
+      </attr>
+      <attr name="Metric.McCabe_Complexity">
+        <int>1</int>
+      </attr>	  
+    </node>
+```
+
+where:
+* The attribute **id** with value _N1_ is a node identifier unique in the GXL file that will be used in edge declarations.
+* The value for `xlink:href` in `<type xlink:href="Class"/>` (here: _Class_) specifies the type of the node; any string is possible to name a type.
+* the clauses `<attr name="...">...</attr>` specify attributes (see next section).
+
+## Node and Edge Attributes
+
+Nodes and edges can have attributes. They are declared by way of the following clauses:
+
+```xml
+      <attr name="Source.Name">
+        <!---Here comes the attribute type and value---->
+      </attr>
+```
+
+where the value for attribute `name` provides the name of the attribute. There are no restriction for attribute names.
+By convention, composite names can be separated by a period _._, but you could as well use other separators. In our 
+use of GXL, metrics to be visualized must be preceeded by _Metric._. That is, if you have a metric _X_ that you want to,
+for instance, map onto the height of a block, its name must be _Metric.X_.
+
+Nodes and edges may have any number and kind of attributes. There are only two restrictions for nodes: Every node must have a string attribute _Source.Name_ and a string attribute _Linkage.Name_:
+
+* The string attribute _Source.Name_ will be used to label the game object representing the node in the visualization.
+* The string attribute _Linkage.Name_ serves as a unique identifier of the node. Above we already mentioned that the attribute **id** in clauses like `<node id="N1">` (here: _N1_) must be unique within a GXL file, too. However, it serves only for the specification of the source or target, respectively, of an edge. The string attribute _Linkage.Name_, on the other hand, can be used to relate the same node between two GXL files. For instance, in the evolution of a software, we have one GXL file for each software revision, but the _Linkage.Name_ of the same node remains the same across each. Moreover, this _Linkage.Name_ can be used as an identifier for CSV files with additional node metrics.
+
+## Attribute types and values
+
+There are four different kinds of attribute types.
+
+### String attributes
+
+String attributes are declared as follows:
+
+```xml
+  <string>c2</string>
+```
+where _c2_ would be the value of the string attribute.
+
+### Integer attributes
+
+Integer attributes are declared as follows:
+
+```xml
+  <int>1</int>
+```
+where _1_ would be the value of the integer attribute.
+
+### Floating point attributes
+
+Floating point attributes are declared as follows:
+
+```xml
+  <int>3.141</int>
+```
+where _3.141_ would be the value of the floating point attribute.
+A period must be used as a decimal point. Scientific floating 
+point notation is possible, but not recommended to avoid potential
+syntax errors.
+
+### Boolean attributes (also known as _toggles_)
+
+Boolean attributes (also known as _toggles_) are declared as follows:
+
+```xml
+  <enum/>
+```
+
+without any further detail. For instance, the clause 
+
+```xml
+  <node id="N1">
+  <type xlink:href="Method"/>
+      <attr name="Linkage.Is_Definition">
+        <enum/>
+      </attr>
+  </node>
+```
+
+declares that 
+
+## Complete Example
+
+The complete example for the graph above looks like this:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE gxl SYSTEM "http://www.gupro.de/GXL/gxl-1.0.dtd">
+<gxl xmlns:xlink="http://www.w3.org/1999/xlink">
+  <graph id="CodeFacts" edgeids="true">
+      <node id="N1">
+      <type xlink:href="Method"/>
+      <attr name="Source.Name">
+        <string>m1</string>
+      </attr>
+      <attr name="Linkage.Name">
+        <string>p1.c1.m1</string>
+      </attr>
+      <attr name="Metric.Number_Of_Calling_Routines">
+        <int>1</int>
+      </attr>
+      <attr name="Metric.Number_Of_Called_Routines">
+        <int>1</int>
+      </attr>	  
+      <attr name="Metric.Lines.LOC">
+        <int>5</int>
+      </attr>
+      <attr name="Metric.McCabe_Complexity">
+        <int>1</int>
+      </attr>	  
+    </node>
+    <node id="N2">
+      <type xlink:href="Field"/>
+      <attr name="Source.Name">
+        <string>f1</string>
+      </attr>
+      <attr name="Linkage.Name">
+        <string>p1.c1.f1</string>
+      </attr>  
+      <attr name="Metric.Lines.LOC">
+        <int>1</int>
+      </attr>
+      <attr name="Metric.Number_Of_Calling_Routines">
+        <int>1</int>
+      </attr>
+      <attr name="Metric.Number_Of_Called_Routines">
+        <int>1</int>
+      </attr>	 	  
+      </node>
+	  <node id="N3">
+      <type xlink:href="Class"/>
+      <attr name="Source.Name">
+        <string>c1</string>
+      </attr>
+      <attr name="Linkage.Name">
+        <string>p1.c1</string>
+      </attr>
+      <attr name="Metric.Number_Of_Calling_Routines">
+        <int>1</int>
+      </attr>
+      <attr name="Metric.Number_Of_Called_Routines">
+        <int>1</int>
+      </attr>	  
+      <attr name="Metric.Lines.LOC">
+        <int>1</int>
+      </attr>
+      <attr name="Metric.McCabe_Complexity">
+        <int>1</int>
+      </attr>	  
+    </node>
+    <node id="N4">
+      <type xlink:href="Class"/>
+      <attr name="Source.Name">
+        <string>c2</string>
+      </attr>
+      <attr name="Linkage.Name">
+        <string>p1.c2</string>
+      </attr>
+      <attr name="Metric.Number_Of_Calling_Routines">
+        <int>1</int>
+      </attr>
+      <attr name="Metric.Number_Of_Called_Routines">
+        <int>1</int>
+      </attr>	  
+      <attr name="Metric.Lines.LOC">
+        <int>1</int>
+      </attr>
+      <attr name="Metric.McCabe_Complexity">
+        <int>1</int>
+      </attr>	  
+    </node>
+    <node id="N5">
+      <type xlink:href="Class"/>
+      <attr name="Source.Name">
+        <string>c3</string>
+      </attr>
+      <attr name="Linkage.Name">
+        <string>p1.c3</string>
+      </attr>
+      <attr name="Metric.Number_Of_Calling_Routines">
+        <int>2</int>
+      </attr>
+      <attr name="Metric.Number_Of_Called_Routines">
+        <int>2</int>
+      </attr>	  
+      <attr name="Metric.Lines.LOC">
+        <int>2</int>
+      </attr>
+      <attr name="Metric.McCabe_Complexity">
+        <int>2</int>
+      </attr>		  
+    </node>
+    <node id="N6">
+      <type xlink:href="Class"/>
+      <attr name="Source.Name">
+        <string>c4</string>
+      </attr>
+      <attr name="Linkage.Name">
+        <string>p1.c4</string>
+      </attr>
+      <attr name="Metric.Number_Of_Calling_Routines">
+        <int>3</int>
+      </attr>
+      <attr name="Metric.Number_Of_Called_Routines">
+        <int>3</int>
+      </attr>	  
+      <attr name="Metric.Lines.LOC">
+        <int>3</int>
+      </attr>
+      <attr name="Metric.McCabe_Complexity">
+        <int>3</int>
+      </attr>		  
+    </node>
+    <node id="N7">
+      <type xlink:href="Package"/>
+      <attr name="Source.Name">
+        <string>p1</string>
+      </attr>
+      <attr name="Linkage.Name">
+        <string>p1</string>
+      </attr>
+	  <attr name="Metric.Number_Of_Descendants">
+        <int>3</int>
+      </attr>	
+    </node>
+	<edge id="E1" from="N1" to="N3">
+      <type xlink:href="Belongs_To"/>
+    </edge>
+    <edge id="E2" from="N2" to="N3">
+      <type xlink:href="Belongs_To"/>
+    </edge>
+    <edge id="E3" from="N3" to="N7">
+      <type xlink:href="Belongs_To"/>
+    </edge>	
+    <edge id="E4" from="N4" to="N7">
+      <type xlink:href="Belongs_To"/>
+    </edge>
+    <edge id="E5" from="N5" to="N7">
+      <type xlink:href="Belongs_To"/>
+    </edge>
+    <edge id="E6" from="N6" to="N7">
+      <type xlink:href="Belongs_To"/>
+    </edge>	
+    <edge id="E7" from="N4" to="N5">
+      <type xlink:href="Call"/>
+    </edge>
+    <edge id="E8" from="N5" to="N6">
+      <type xlink:href="Call"/>
+    </edge>
+	<edge id="E9" from="N1" to="N2">
+      <type xlink:href="Set"/>
+    </edge>
+  </graph>
+</gxl>
+```
