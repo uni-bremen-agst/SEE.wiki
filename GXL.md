@@ -1,8 +1,8 @@
 # GXL Format
 
-This page describes the GXL format. GXL is a format to exchanges general graphs based on XML. General information on GXL can be found [here](https://userpages.uni-koblenz.de/~ist/GXL/index.php). 
+This page describes the GXL format. GXL is a format to exchange general graphs based on XML. General information on GXL can be found [here](https://userpages.uni-koblenz.de/~ist/GXL/index.php). 
 
-The GXL we process is a dialect of the general GXL format, defined by the Axivion Suite, with limitations and additional restrictions. Foremost, there is no metaschema and not all aspects of standard GXL are actually reported. Moreover, an implementation detail demands that all nodes of the graph must be provided first before any edge is specified. Nesting of nodes is expressed by an edge of type _Belongs_To. A GXL file must contain exactly one graph.
+The GXL we process is a dialect of the general GXL format, defined by the Axivion Suite, with specific limitations and additional restrictions. Foremost, there is no metaschema and not all aspects of standard GXL are actually supported. Moreover, an implementation detail demands that all nodes of the graph must be provided first, before any edge can be specified. Nesting of nodes is expressed by an edge of type _Belongs_To_. A GXL file must contain exactly one graph.
 
 The format is best explained by an example. Let's suppose we have a graph as follows of a ficticous Java program:
 
