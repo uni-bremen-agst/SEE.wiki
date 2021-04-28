@@ -4,7 +4,7 @@ This page describes the GXL format. GXL is a format to exchange graphs based on 
 
 # GXL syntax
 
-The GXL we process is a dialect of the general GXL format, defined by the Axivion Suite, with specific limitations and additional restrictions. Foremost, there is no metaschema and not all aspects of standard GXL are actually supported. Moreover, an implementation detail demands that all nodes of the graph must be provided first, before any edge can be specified. Nesting of nodes is expressed by an edge of type _Belongs_To_. A GXL file must contain exactly one graph.
+The GXL we process is a dialect of the general GXL format, defined by the Axivion Suite, with specific limitations and additional restrictions. Foremost, there is no metaschema and not all aspects of standard GXL are actually supported. Moreover, an implementation detail demands that all nodes of a graph must be provided first, before any edge can be specified. Nesting of nodes is expressed by an edge of type _Belongs_To_. A GXL file must contain exactly one graph.
 
 The DTD for Axivion's GXL variant defining the syntax supported is as follows (it is a subset of the [complete GXL DTD specification](https://userpages.uni-koblenz.de/~ist/GXL/dtd/gxl-1.0.html)):
 
