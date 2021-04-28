@@ -2,7 +2,98 @@
 
 This page describes the GXL format. GXL is a format to exchange graphs based on XML. General information on GXL can be found [here](https://userpages.uni-koblenz.de/~ist/GXL/index.php). 
 
+# GXL syntax
+
 The GXL we process is a dialect of the general GXL format, defined by the Axivion Suite, with specific limitations and additional restrictions. Foremost, there is no metaschema and not all aspects of standard GXL are actually supported. Moreover, an implementation detail demands that all nodes of the graph must be provided first, before any edge can be specified. Nesting of nodes is expressed by an edge of type _Belongs_To_. A GXL file must contain exactly one graph.
+
+The DTD for Axivion's GXL variant is as follows:
+
+```xml
+<!-- subset of GXL 1.0 used in the Axivion Suite
+     Document Type Definition
+     (based on GXL DTD 1.0 of April 25, 2002)
+
+copyright of original GXL DTD 1.0 by
+
+       Andy Schuerr
+         Real-Time Systems Lab
+         Darmstadt University of Technology
+         Merckstr. 25, D-64283 Darmstadt, Germany
+         andy.schuerr@es.tu-darmstadt.de
+
+       Susan Elliott Sim
+         School of Information and Computer Science
+         444 Computer Science Bldg.
+         University of California, Irvine
+         ses@ics.uci.edu
+
+       Ric Holt
+         Department of Computer Science
+         University of Waterloo
+         Waterloo N2L 3G1, Canada
+         holt@plg.uwaterloo.ca
+
+       Andreas Winter
+         Institute for Software Technology
+         University of Koblenz-Landau
+         Universitaetsstrasse 1, D-56070 Koblenz, Germany
+         winter@uni-koblenz.de
+-->
+<!-- Attribute values -->
+<!ENTITY % val "
+           bool    |
+           int     |
+           float   |
+           string  |
+           toogle
+           ">
+<!-- gxl -->
+<!ELEMENT gxl (graph) >
+<!ATTLIST gxl
+	xmlns:xlink CDATA #FIXED "http://www.w3.org/1999/xlink"
+>
+<!-- type -->
+<!ELEMENT type EMPTY>
+<!ATTLIST type
+	xlink:type (simple) #FIXED "simple"
+	xlink:href CDATA #REQUIRED
+>
+<!-- graph -->
+<!ELEMENT graph (type? , attr* , ( node | edge )*) >
+<!ATTLIST graph
+	id ID #REQUIRED
+	role NMTOKEN #IMPLIED
+	edgeids (true | false) "false"
+	>
+<!-- node -->
+<!ELEMENT node (type? , attr*) >
+<!ATTLIST node
+	id ID #REQUIRED
+>
+<!-- edge -->
+<!ELEMENT edge (type?, attr*) >
+<!ATTLIST edge
+	id ID #IMPLIED
+	from IDREF #REQUIRED
+	to IDREF #REQUIRED
+>
+
+<!-- attr -->
+<!ELEMENT attr>
+<!ATTLIST attr
+	id ID #IMPLIED
+	name NMTOKEN #REQUIRED
+	kind NMTOKEN #IMPLIED
+>
+
+<!-- atomic values -->
+<!ELEMENT bool (#PCDATA)>
+<!ELEMENT int (#PCDATA)>
+<!ELEMENT float (#PCDATA)>
+<!ELEMENT string (#PCDATA)>
+<!ELEMENT toggle (#PCDATA)>
+```
+## Explanation by example
 
 The format is best explained by an example. Let's suppose we have a graph as follows of a ficticous Java program:
 
