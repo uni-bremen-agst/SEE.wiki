@@ -1,4 +1,4 @@
-# GXL Format
+# GXL format
 
 This page describes the GXL format. GXL is a format to exchange graphs based on XML. A graph consists of nodes and edges connecting exactly two nodes. Nodes and edges are typed and can have attributes. Nodes can be hierarchical, that is, a node can have child nodes. General information on GXL can be found [here](https://userpages.uni-koblenz.de/~ist/GXL/index.php). 
 
@@ -276,7 +276,7 @@ For instance, the clause
 
 declares that the _Method_ has the property _Linkage.Is_Definition_. If there is no such clause for a property, the node or edge does not possess this binary property.
 
-### Complete Example
+### Complete example
 
 The complete example for the graph above looks like this:
 
