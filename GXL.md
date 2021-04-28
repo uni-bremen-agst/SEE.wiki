@@ -1,6 +1,6 @@
 # GXL Format
 
-This page describes the GXL format. GXL is a format to exchange graphs based on XML. General information on GXL can be found [here](https://userpages.uni-koblenz.de/~ist/GXL/index.php). 
+This page describes the GXL format. GXL is a format to exchange graphs based on XML. A graph consists of nodes and edges connecting exactly two nodes. Nodes and edges are typed and can have attributes. Nodes can be hierarchical, that is, a node can have child nodes. General information on GXL can be found [here](https://userpages.uni-koblenz.de/~ist/GXL/index.php). 
 
 # GXL syntax
 
@@ -108,6 +108,8 @@ The format is best explained by an example. Let's suppose we have a graph for a 
 * Class c2 calls class c3.
 * Class c3 calls class c4.
 
+In the following subsections we describe in detail how this graph is encoded in GXL.
+
 ## Containing graph
 
 The graph elements listed above must be surrounded by XML code as follows:
@@ -133,7 +135,7 @@ You are free to use any name. Everything else is alike for all GXL files.
 A node is declared as follows:
 
 ```xml
-      <node id="N1">
+    <node id="N1">
       <type xlink:href="Method"/>
       <attr name="Source.Name">
         <string>m1</string>
