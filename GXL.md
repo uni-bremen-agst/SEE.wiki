@@ -465,4 +465,6 @@ The user can configure the visualization for a graph stored in GXL in many ways.
 * The **color** of a cylinder for an inner node is determined by the node attribute _Metric.Level_ on a color gradient from light blue to blue. The metric _Metric.Level_ is not contained in the input GXL file, but computed when the graph is read. The level of a node is the number of hierarchical levels from the node to its root. A root has level 0. An immediate child of the root has level 1 and so on.
 * A circular layout was chosen to compute the positions of the nodes. Here the nesting of circles and blocks depicts the node hierarchy.
 * The edges are hierarchically bundled.
+
+
 ![Visualization of example graph](images/CodeFacts.png)
