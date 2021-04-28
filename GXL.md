@@ -182,6 +182,17 @@ where:
 * The value for `xlink:href` in `<type xlink:href="Set"/>` (here: _Set_) specifies the type of the edge; any string is possible to name a type. Type names are case-sensitive. Although the same name could be used for both a node and edge type, we recommend not to do that.
 * Edges can have attributes, too, completely analogous to nodes. 
 
+To express that one node is contained in another node, a special edge type _Belongs_To_ is used (mind the exact case-sensitive spelling)
+from the child to its parent node. For instance, the following edge declaration:
+
+```xml
+    <edge id="E1" from="N1" to="N3">
+      <type xlink:href="Belongs_To"/>
+    </edge>
+```xml
+
+specifies that the node with the **id** _N1_ is a child of the node with the **id** _N2_. Although these hierarchical edges can have attributes in the input GXL file, too, these attributes will be ignored for the visualization.
+
 ## Node and edge attributes
 
 Nodes and edges can have attributes. They are declared by way of the following `attr` clauses:
@@ -405,7 +416,7 @@ The complete example for the graph above looks like this:
         <int>3</int>
       </attr>	
     </node>
-	<edge id="E1" from="N1" to="N3">
+    <edge id="E1" from="N1" to="N3">
       <type xlink:href="Belongs_To"/>
     </edge>
     <edge id="E2" from="N2" to="N3">
