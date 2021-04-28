@@ -453,4 +453,16 @@ The complete example for the graph above looks like this:
 
 ## Visualization of example graph
 
+The user can configure the visualization for a graph stored in GXL in many ways. The following picture shows how the example graph would look like with the following visualization settings:
+
+* Leaf nodes are visualized as blocks.
+* The **width** of a block for a leaf node is determined by the node attribute _Metric.Number_Of_Calling_Routines_.
+* The **height** of a block for a leaf node is determined by the node attribute _Metric.Lines.LOC_.
+* The **width** of a block for a leaf node is determined by the node attribute _Metric.Number_Of_Called_Routines_.
+* The **color** of a block for a leaf node is determined by the node attribute _Metric.McCabe_Complexity_ on a color gradient from white to red.
+* Inner nodes are drawn as cylinders.
+* The **height** of a cylinder for an inner node is set to the fixed constant 0.001.
+* The **color** of a cylinder for an inner node is determined by the node attribute _Metric.Level_ on a color gradient from light blue to blue. The metric _Metric.Level_ is not contained in the input GXL file, but computed when the graph is read. The level of a node is the number of hierarchical levels from the node to its root. A root has level 0. An immediate child of the root has level 1 and so on.
+* A circular layout was chosen to compute the positions of the nodes. Here the nesting of circles and blocks depicts the node hierarchy.
+* The edges are hierarchically bundled.
 ![Visualization of example graph](images/CodeFacts.png)
