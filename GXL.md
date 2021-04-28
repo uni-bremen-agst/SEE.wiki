@@ -110,7 +110,7 @@ The format is best explained by an example. Let's suppose we have a graph for a 
 
 In the following subsections we describe in detail how this graph is encoded in GXL.
 
-## Containing graph
+### Containing graph
 
 The graph elements listed above must be surrounded by XML code as follows:
 
@@ -130,7 +130,7 @@ The graph elements listed above must be surrounded by XML code as follows:
 The attribute _id_ of the _graph_ clause (here: _CodeFacts_) specifies the name of the graph.
 You are free to use any name. Everything else is alike for all GXL files.
 
-## Node declarations
+### Node declarations
 
 A node is declared as follows:
 
@@ -163,7 +163,7 @@ where:
 * The value for `xlink:href` in `<type xlink:href="Method"/>` (here: _Method_) specifies the type of the node; any string is possible to name a type. Type names are case-sensitive.
 * The nested clauses `<attr name="...">...</attr>` specify attributes (see below) of the node.
 
-## Edge declarations
+### Edge declarations
 
 Edges are declared as follows:
 
@@ -195,7 +195,7 @@ specifies that the node with the **id** _N1_ is a child of the node with the **i
 
 Although these hierarchical edges can have attributes in the input GXL file, too, these attributes will be ignored for the visualization.
 
-## Node and edge attributes
+### Node and edge attributes
 
 Nodes and edges can have attributes. They are declared by way of the following `attr` clauses:
 
@@ -217,15 +217,15 @@ Attribute names are case-sensitive.
 Nodes and edges may have any number and kind of attributes. There are only two restrictions for nodes: Every node must have a string attribute _Source.Name_ and a string attribute _Linkage.Name_:
 
 * The string attribute _Source.Name_ will be used to label the game object representing the node in the visualization. It will be shown to the user.
-* The string attribute _Linkage.Name_ serves as a unique identifier of the node. It is used only internally. Above we already mentioned that the attribute **id** in clauses like `<node id="N1">` (here: _N1_) must be unique within a GXL file, too. However, that node **id** serves only for the specification of the source or target, respectively, of an edge within a particular GXL file. The string attribute _Linkage.Name_, on the other hand, can be used to relate the same node between two GXL files. For instance, in the evolution of a software, we have one GXL file for each software revision, but the _Linkage.Name_ of the same node remains the same across each. To put it differently, while the attribute **id** for the same logical node in two different graphs may be different, its node attribute _Linkage.Name_ must be the same in those two GXL files, otherwise they will be considered different nodes. Moreover, this _Linkage.Name_ can be used as an identifier for CSV files with additional node metrics.
+* The string attribute _Linkage.Name_ serves as a unique identifier of the node. It is used only internally. Above we already mentioned that the attribute **id** in clauses like `<node id="N1">` (here: _N1_) must be unique within a GXL file, too. However, the node **id** serves only for the specification of the source or target, respectively, of an edge within a particular GXL file. The string attribute _Linkage.Name_, on the other hand, can be used to relate the same node between two GXL files. For instance, in the evolution of a software we have one GXL file for each software revision, but the _Linkage.Name_ of the same node remains the same across each. To put it differently, while the attribute **id** for the same logical node in two different graphs may be different, its node attribute _Linkage.Name_ must be the same in those two GXL files, otherwise they will be considered different nodes. Moreover, this _Linkage.Name_ can be used as an identifier for CSV files with additional node metrics.
 
 As opposed to nodes, edges do not have an edge attribute _Linkage.Name_ that identifies them across different GXL files.
 
-### Attribute types and values
+#### Attribute types and values
 
 There are four different kinds of attribute types.
 
-### String attributes
+#### String attributes
 
 String attributes are declared as follows:
 
@@ -276,7 +276,7 @@ For instance, the clause
 
 declares that the _Method_ has the property _Linkage.Is_Definition_. If there is no such clause for a property, the node or edge does not possess this binary property.
 
-## Complete Example
+### Complete Example
 
 The complete example for the graph above looks like this:
 
