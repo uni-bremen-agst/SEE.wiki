@@ -458,7 +458,6 @@ The user can configure the visualization for a graph stored in GXL in many ways.
 * Leaf nodes are visualized as blocks.
 * The **width** of a block for a leaf node is determined by the node attribute _Metric.Number_Of_Calling_Routines_.
 * The **height** of a block for a leaf node is determined by the node attribute _Metric.Lines.LOC_.
-* The **width** of a block for a leaf node is determined by the node attribute _Metric.Number_Of_Called_Routines_.
 * The **color** of a block for a leaf node is determined by the node attribute _Metric.McCabe_Complexity_ on a color gradient from white to red.
 * Inner nodes are drawn as cylinders.
 * The **height** of a cylinder for an inner node is set to the fixed constant 0.001.
