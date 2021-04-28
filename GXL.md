@@ -189,7 +189,7 @@ from the child to its parent node. For instance, the following edge declaration:
     <edge id="E1" from="N1" to="N3">
       <type xlink:href="Belongs_To"/>
     </edge>
-```xml
+```
 
 specifies that the node with the **id** _N1_ is a child of the node with the **id** _N2_. Although these hierarchical edges can have attributes in the input GXL file, too, these attributes will be ignored for the visualization.
 
