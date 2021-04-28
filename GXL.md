@@ -208,7 +208,9 @@ Nodes and edges can have attributes. They are declared by way of the following `
 where the value for attribute `name` provides the name of the attribute. There are no restriction for attribute names. 
 By convention, composite names can be separated by a period, but you could as well use other separators. In our 
 use of GXL, metrics to be visualized must have the prefix _Metric._. That is, if you have a metric _X_ that you want to,
-for instance, map onto the height of a block, its name must be _Metric.X_.
+for instance, map onto the height of a block, its name must be _Metric.X_. Only numeric (integer and floating point numbers) properties
+can currently be visualized. String and toggles may be shown as values, but cannot otherwise influence visual attributes of visual
+objects such as height, depth, width, or color.
 
 Attribute names are case-sensitive.
 
