@@ -191,7 +191,9 @@ from the child to its parent node. For instance, the following edge declaration:
     </edge>
 ```
 
-specifies that the node with the **id** _N1_ is a child of the node with the **id** _N2_. Although these hierarchical edges can have attributes in the input GXL file, too, these attributes will be ignored for the visualization.
+specifies that the node with the **id** _N1_ is a child of the node with the **id** _N3_. 
+
+Although these hierarchical edges can have attributes in the input GXL file, too, these attributes will be ignored for the visualization.
 
 ## Node and edge attributes
 
