@@ -450,3 +450,7 @@ The complete example for the graph above looks like this:
   </graph>
 </gxl>
 ```
+
+## Visualization of example graph
+
+![Visualization of example graph](images/CodeFacts.png)
