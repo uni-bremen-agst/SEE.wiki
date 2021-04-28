@@ -159,9 +159,9 @@ A node is declared as follows:
 ```
 
 where:
-* The attribute **id** with value _N1_ is a node identifier unique in the GXL file that will be used in edge declarations to specify the source or target, respectively, of an edge.
-* The value for `xlink:href` in `<type xlink:href="Method"/>` (here: _Method_) specifies the type of the node; any string is possible to name a type.
-* The nested clauses `<attr name="...">...</attr>` specify attributes (see next section) of the node.
+* The attribute **id** with value _N1_ is a node identifier unique in the GXL file that will be used in edge declarations to specify the source or target, respectively, of an edge. Node identifiers are case-sensitive.
+* The value for `xlink:href` in `<type xlink:href="Method"/>` (here: _Method_) specifies the type of the node; any string is possible to name a type. Type names are case-sensitive.
+* The nested clauses `<attr name="...">...</attr>` specify attributes (see below) of the node.
 
 ## Edge declarations
 
@@ -170,13 +170,17 @@ Edges are declared as follows:
 ```xml
   <edge id="E9" from="N1" to="N2">
     <type xlink:href="Set"/>
+      <attr name="Metric.Number_Of_Calls">
+        <int>5</int>
+      </attr>	
   </edge>
 ```
 
 where:
 
-* The attribute **id** with value _E9_ is an edge identifier unique in the GXL file. As opposed to nodes, edges do not have an edge attribute ...
-* The value for `xlink:href` in `<type xlink:href="Set"/>` (here: _Set_) specifies the type of the edge; any string is possible to name a type.
+* The attribute **id** with value _E9_ is an edge identifier unique in the GXL file. Edge identifiers are case-sensitive.
+* The value for `xlink:href` in `<type xlink:href="Set"/>` (here: _Set_) specifies the type of the edge; any string is possible to name a type. Type names are case-sensitive. Although the same name could be used for both a node and edge type, we recommend not to do that.
+* Edges can have attributes, too, completely analogous to nodes. 
 
 ## Node and edge attributes
 
@@ -188,15 +192,19 @@ Nodes and edges can have attributes. They are declared by way of the following `
    </attr>
 ```
 
-where the value for attribute `name` provides the name of the attribute. There are no restriction for attribute names.
+where the value for attribute `name` provides the name of the attribute. There are no restriction for attribute names. 
 By convention, composite names can be separated by a period, but you could as well use other separators. In our 
-use of GXL, metrics to be visualized must be preceeded by _Metric._. That is, if you have a metric _X_ that you want to,
+use of GXL, metrics to be visualized must have the prefix _Metric._. That is, if you have a metric _X_ that you want to,
 for instance, map onto the height of a block, its name must be _Metric.X_.
+
+Attribute names are case-sensitive.
 
 Nodes and edges may have any number and kind of attributes. There are only two restrictions for nodes: Every node must have a string attribute _Source.Name_ and a string attribute _Linkage.Name_:
 
-* The string attribute _Source.Name_ will be used to label the game object representing the node in the visualization.
-* The string attribute _Linkage.Name_ serves as a unique identifier of the node. Above we already mentioned that the attribute **id** in clauses like `<node id="N1">` (here: _N1_) must be unique within a GXL file, too. However, that node **id** serves only for the specification of the source or target, respectively, of an edge within a particular GXL file. The string attribute _Linkage.Name_, on the other hand, can be used to relate the same node between two GXL files. For instance, in the evolution of a software, we have one GXL file for each software revision, but the _Linkage.Name_ of the same node remains the same across each. To put it differently, while the attribute **id** for the same logical node in two different graphs may be different, its node attribute _Linkage.Name_ must be the same in those two GXL files, otherwise they will be considered different nodes. Moreover, this _Linkage.Name_ can be used as an identifier for CSV files with additional node metrics.
+* The string attribute _Source.Name_ will be used to label the game object representing the node in the visualization. It will be shown to the user.
+* The string attribute _Linkage.Name_ serves as a unique identifier of the node. It is used only internally. Above we already mentioned that the attribute **id** in clauses like `<node id="N1">` (here: _N1_) must be unique within a GXL file, too. However, that node **id** serves only for the specification of the source or target, respectively, of an edge within a particular GXL file. The string attribute _Linkage.Name_, on the other hand, can be used to relate the same node between two GXL files. For instance, in the evolution of a software, we have one GXL file for each software revision, but the _Linkage.Name_ of the same node remains the same across each. To put it differently, while the attribute **id** for the same logical node in two different graphs may be different, its node attribute _Linkage.Name_ must be the same in those two GXL files, otherwise they will be considered different nodes. Moreover, this _Linkage.Name_ can be used as an identifier for CSV files with additional node metrics.
+
+As opposed to nodes, edges do not have an edge attribute _Linkage.Name_ that identifies them across different GXL files.
 
 ### Attribute types and values
 
@@ -234,13 +242,13 @@ syntax errors.
 
 #### Boolean attributes (also known as _toggles_)
 
-Boolean attributes (also known as _toggles_) are declared as follows:
+Boolean attributes (also known as _toggles_ or _binary properties_) are declared without any further value as follows:
 
 ```xml
   <enum/>
 ```
 
-without any further detail. For instance, the clause 
+For instance, the clause 
 
 ```xml
   <node id="N1">
