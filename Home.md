@@ -25,6 +25,7 @@ There are different Monobehaviour components for each and also different prepare
 * [Use case: Visualizing static information for only one version of a software](NonAnimatedScene)
 * [Use case: Visualizing static information for a series of versions of a software](EvolutionAnimation)
 * [Use case: Visualizing dynamic calls for only one version of a software](DynamicAnimation)
+* [New ideas for future extensions](NewIdeas)
 * [GXL Format](GXL)
 * [Video Recording](VideoRecording)
 * [Related Research](RelatedResearch)
