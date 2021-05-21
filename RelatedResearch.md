@@ -13,6 +13,7 @@
 * [Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten](literature/BA_Torben_Gross.pdf "Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten")
 * [Florian Garbade, 3-dimensionale Darstellung von Codeänderungen in Unity](literature/BA_Florian_Garbade.pdf "Florian Garbade, 3-dimensionale Darstellung von Codeänderungen in Unity")
 * [Christoph Pawlowski, Chancen und Risiken beim Umstieg auf Unity für Projekt SEE](literature/BA_Christoph_Pawlowski.pdf "Christoph Pawlowski, Chancen und Risiken beim Umstieg auf Unity für Projekt SEE")
+* [Jannik Bohling, Integration eines Debuggers in ein Unreal Engine Projekt](literature/BA_Jannik_Bohling.pdf "Jannik Bohling, Integration eines Debuggers in ein Unreal Engine Projekt")
 * [Johannes Ganser und Marc-Oliver Rüdel, Orientierung in VR-basierten Software-Cities mit hierarchisch gebündelten Abhängigkeiten](literature/BA_Ganser_Ruedel.pdf "Johannes Ganser und Marc-Oliver Rüdel, Orientierung in VR-basierten Software-Cities mit hierarchisch gebündelten Abhängigkeiten")
 
 # Related Research on Code Cities
