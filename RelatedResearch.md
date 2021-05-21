@@ -11,6 +11,9 @@
 * [David Wagner, Visualisierung für eine Software-Architekturprüfung in Virtual Reality](literature/BA_David_Wagner.pdf "David Wagner, Visualisierung für eine Software-Architekturprüfung in Virtual Reality") 
 * [Kevin Döhl, Modellierung einer Softwarearchitektur in Virtual Reality mithilfe der Leap Motion](literature/BA_Kevin_Doehl.pdf "Kevin Döhl, Modellierung einer Softwarearchitektur in Virtual Reality mithilfe der Leap Motion")
 * [Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten](literature/BA_Torben_Gross.pdf "Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten")
+* [Florian Garbade, 3-dimensionale Darstellung von Codeänderungen in Unity](literature/BA_Christoph_Pawlowski.pdf "Florian Garbade, 3-dimensionale Darstellung von Codeänderungen in Unity")
+* [Christoph Pawlowski, Chancen und Risiken beim Umstieg auf Unity für Projekt SEE](literature/BA_Florian_Garbade.pdf "Christoph Pawlowski, Chancen und Risiken beim Umstieg auf Unity für Projekt SEE")
+* [Johannes Ganser und Marc-Oliver Rüdel, Orientierung in VR-basierten Software-Cities mit hierarchisch gebündelten Abhängigkeiten](literature/BA_Ganser_Ruedel.pdf "Johannes Ganser und Marc-Oliver Rüdel, Orientierung in VR-basierten Software-Cities mit hierarchisch gebündelten Abhängigkeiten")
 
 # Related Research on Code Cities
 
