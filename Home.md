@@ -22,6 +22,7 @@ There are different Monobehaviour components for each and also different prepare
 * [Developer information](DeveloperInformation)
 * [How to maintain this Wiki](WikiMaintenance)
 * [Interactions in the game](Interactions)
+* [How to enable speech recognition](SpeechRecognition)
 * [Use case: Visualizing static information for only one version of a software](NonAnimatedScene)
 * [Use case: Visualizing static information for a series of versions of a software](EvolutionAnimation)
 * [Use case: Visualizing dynamic calls for only one version of a software](DynamicAnimation)
