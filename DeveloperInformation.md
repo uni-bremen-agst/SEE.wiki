@@ -3,7 +3,7 @@
 ## Required Tools
 
 You need Unity 2020.3.17f1 LTS and [Visual Studio Community Edition 2019](https://visualstudio.microsoft.com/de/downloads/) (Edition 2017 may work, too).
-We will generally use the latest minor version (X) of Unity [2019.4.X](https://unity.com/releases/2019-lts) LTS. The exact minor version required may depend upon the branch.
+We will generally use the latest minor version of Unity LTS. The exact minor version required may depend upon the branch.
 
 To be able to download Unity, you may need to [create a Unity account](https://store.unity.com/de#plans-individual) as a student or for personal use.
 
