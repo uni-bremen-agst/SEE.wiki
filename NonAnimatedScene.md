@@ -1,3 +1,7 @@
+**Note: This page is somewhat outdated, as we now have a single scene with multiple tables instead of one scene per city type.**
+
+---
+
 # Preparing a scene without animation
 
 This page describes how to set up an ordinary code-city scene without evolution animation. If you want to animate the evolution of a city, follow the steps described [here](EvolutionAnimation).
