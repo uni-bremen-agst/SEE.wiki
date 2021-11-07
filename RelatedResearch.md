@@ -4,6 +4,10 @@
 
 # Bachelor and Master Theses in the Context of SEE
 
+* [Nico Weiser, Modellierung einer Software-Architektur mithilfe zweidimensionaler Strichgesten](literature/BA_Nico_Weiser.pdf "Modellierung einer Software-Architektur mithilfe zweidimensionaler Strichgesten")
+* [Falko Galperin, Visualisierung von Code-Smells in Code-Cities](literature/BA_Falko_Galperin.pdf "Visualisierung von Code-Smells in Code-Cities")
+* [Yannis Rohloff, Performance-Profiling und Visualisierung in Software-Städten](literature/MA_Yannis_Rohloff.pdf "Performance-Profiling und Visualisierung in Software-Städten")
+* [Projektgruppe SEA, Projekt SEE](literature/SEA_Projektbericht_2021.pdf "Projekt SEE")
 * [Hannes Masuch, Virtuelle Software-Städte annotieren und umgestalten](literature/BA_Hannes_Masuch.pdf "Virtuelle Software-Städte annotieren und umgestalten")
 * [Lennart Kipka, Software-Debugging mithilfe von Code Cities](literature/BA_Lennart_Kipka.pdf "Software-Debugging mithilfe von Code Cities")
 * [Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts](literature/BA_Robert_Bohnsack.pdf "Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts") 
