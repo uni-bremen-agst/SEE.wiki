@@ -1,5 +1,7 @@
 # Visual Studio Plugin
 
+## Install the certificate for the Axivion Dashboard Server
+
 Install the following self-signed CA certificate in your system's 
 certificate store (OS/browser, Java, Python) to trust the Axivion 
 Dashboard Server.
@@ -53,4 +55,12 @@ To do so on a Windows machine, follow these steps (see also [here](https://www.t
 7. In the Actions pane, go to More Actions > All Tasks > Import.
 8. In the Certificate Import wizard, click Next and browse to the location where the certificate "axivion.crt" is stored.
 9.  Select the certificate file and click Open. To display your certificate file type, you can select its file format from the File name drop-down menu.
+
+## Download, install, and configure the Visual Studio Plugin
+
+1. Go to the [Axivion Dashboard](https://stvive.informatik.uni-bremen.de:9443/axivion/). The necessary credentials can be received from Rainer.
+2. After having logged in, click on the book icon at the top right corner to unfold a menu. Select the menu entry _Visual Studio Plugin_.
+3. On the next page, select your version of _Visual Studio_. This will start the download of the Visual Studio plugin. Select "Open with VisualStudioLauncher.vsix" and install the plugin.
+4. Then follow the instruction provided [here](https://stvive.informatik.uni-bremen.de:9443/axivion/doc/user_interface/vsplugin/index.html) and in particular the instructions on how to configure the plugin provided [here](https://stvive.informatik.uni-bremen.de:9443/axivion/doc/user_interface/vsplugin/configuration/index.html). The URL of the Axivion Dashboard must be `https://stvive.informatik.uni-bremen.de:9443/axivion`.
+5. If you have installed the Axivion Dashboard Server certificate as described above, a dialog should open asking you for your credentials for the Axivion Dashboard. These are the same you have used to login to the [Axivion Dashboard](https://stvive.informatik.uni-bremen.de:9443/axivion/).
 
