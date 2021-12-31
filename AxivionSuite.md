@@ -39,3 +39,18 @@ W6HGD1QMYt0Rts8ejA1Vbglzx5IVR8t9YkHvOvo6/qV+78TfVd6suvCxi44ervwY
 m0CC7Q0ewbtxIIKSe1D5pMNSse2CGzrunTPibCRXNcEqBsRq4pD4EVbx
 -----END CERTIFICATE-----
 ```
+
+Save this certificate in a file "axivion.crt".
+
+To do so on a Windows machine, follow these steps (see also [here](https://www.thesslstore.com/knowledgebase/ssl-install/how-to-import-intermediate-root-certificates-using-mmc/)):
+
+1. On your Windows computer, click Start and type `mmc.exe`.
+2. In the MMC window, go to File > Add/Remove Snap-in.
+3. In the Add or Remove Snap-ins window, select Certificates and click Add.
+4. In the Certificates Snap-in window, select Computer account, click Next, select Local computer, and click Finish.
+5. In the Add or Remove Snap-in window, click OK.
+6. In the MMC window on the Windows Server host, expand the Certificates (Local Computer) node and select the _Trusted Root Certification Authorities_ folder.
+7. In the Actions pane, go to More Actions > All Tasks > Import.
+8. In the Certificate Import wizard, click Next and browse to the location where the certificate "axivion.crt" is stored.
+9.  Select the certificate file and click Open. To display your certificate file type, you can select its file format from the File name drop-down menu.
+
