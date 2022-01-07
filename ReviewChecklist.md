@@ -14,6 +14,11 @@ This list is by no means considered complete. Feel free to expand it.
 
 * The code is formatted using Visual studio's style. Use Ctrl-K F to format your code.
 
+## Visibility modifiers `public`, `internal`, `protected`, `private`
+
+* Whenever possible, declarations should be made `private`.
+* `internal` should be preferred over `public`. Note the visiblity rules in C#: `public` declarations will be visibile across assemblies, while `internal` declarations are visibile only within the same assembly. SEE is not a library, so everything could be declared `internal`, unless, however, it is used by editor or test code which are in other assemblies.
+
 ## Coding
 
 * Names must be meaningful. E.g. `tmp` is no meaningful name. An exception are loop-iteration variables, which may be named `i` or `j` etc.
