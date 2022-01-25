@@ -20,6 +20,7 @@ There are different Monobehaviour components for each and also different prepare
 
 * [Projekttag](Projekttag)
 * [Developer information](DeveloperInformation)
+* [User information](UserInformation)
 * [How to maintain this Wiki](WikiMaintenance)
 * [Interactions in the game](Interactions)
 * [How to enable speech recognition](SpeechRecognition)
