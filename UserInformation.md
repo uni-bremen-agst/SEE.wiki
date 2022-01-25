@@ -1,0 +1,25 @@
+# Selecting the Network Configuration
+
+When SEE is started, a dialog appears in which the network configuration can be selected.
+
+SEE can be started in two modes:
+* _Host_: Starts a server and a local client. The server manages synchronizes the different clients so that all clients have always a consistent world.
+* _Client_: Starts a local client connecting to a remote server.
+
+If one of those two options is selected, the scene is loaded and the game begins.
+
+There must always be one server. There may be multiple clients connecting to this server.
+If you want to run SEE for a single user only, you still need to start a server and local client by selecting _Host_.
+
+If clients connect via the Internet, make sure that your server is visible and the ports are available for remote access.
+The server and all clients must agree on the server address and ports.
+
+The IPv4 address and the ports of the server can be configured under _Settings_.
+
+* _Server IPv4 Address_: The IPv4 address of the server in the numeric format `<number>.<number>.<number>.<number>` where _<number>_ is any number between 0 and 255. SEE currently does not support names for addresses. For a local host, you can use `127.0.0.1`.
+* _Server TCP Port_: The TCP port number where the server listens to incoming requests of its clients. The port must be available and open. A port number must be in the range 0..65535, although some port numbers are reserved. For more information on TCP ports, see [here](https://en.wikipedia.org/wiki/Port_(computer_networking)), for instance.
+* _Server Action TCP Port_: The TCP port number where the server listens to incoming action requests of its clients. It must be different from the  _Server TCP Port_. This additional port is needed for technical reasons at presence. In the future, SEE may require only one port.
+* _Voice Chat_: SEE allows players to communicate via voice chats. There are currently three options:
+   1. _None_ means no voice chat system. Players cannot communicate via voice chat.
+   2. _Dissonance_ is a peer-to-peer voice chat system that routes the voice signal only between this server and its clients. It our recommended choice if a voice chat should be available.
+   3. _Vivox_ is a voice chat system provided by Unity. The voice signal will be routed through a Unity server. To learn more about Vivox, see [here](https://unity.com/products/vivox).
