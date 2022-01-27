@@ -4,6 +4,7 @@
 
 # Bachelor and Master Theses in the Context of SEE
 
+* [Sulan Abubakarov, Aufzeichnung und Visualisierung von Software-Laufzeitdaten mit SEE](literature/BA_Sulan_Abubakarov.pdf "Aufzeichnung und Visualisierung von Software-Laufzeitdaten mit SEE")
 * [Nico Weiser, Modellierung einer Software-Architektur mithilfe zweidimensionaler Strichgesten](literature/BA_Nico_Weiser.pdf "Modellierung einer Software-Architektur mithilfe zweidimensionaler Strichgesten")
 * [Falko Galperin, Visualisierung von Code-Smells in Code-Cities](literature/BA_Falko_Galperin.pdf "Visualisierung von Code-Smells in Code-Cities")
 * [Yannis Rohloff, Performance-Profiling und Visualisierung in Software-Städten](literature/MA_Yannis_Rohloff.pdf "Performance-Profiling und Visualisierung in Software-Städten")
