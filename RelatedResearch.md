@@ -4,6 +4,9 @@
 
 # Bachelor and Master Theses in the Context of SEE
 
+
+* [Thore Frenzel, Verbesserung der User-Experience von SEE durch ein interaktives Hilfe-System](literature/BA_Thore_Frenzel.pdf "Verbesserung der User-Experience von SEE durch ein interaktives Hilfe-System", January 2022)
+* [Felix Gaebler, Extraktion von Daten aus Versionskontrollsystemen zur anschließenden Visualisierung in einer CodeCity](literature/BA_Felix_Gaebler.pdf "Extraktion von Daten aus Versionskontrollsystemen zur anschließenden Visualisierung in einer CodeCity", December 2021)
 * [Sulan Abubakarov, Aufzeichnung und Visualisierung von Software-Laufzeitdaten mit SEE](literature/BA_Sulan_Abubakarov.pdf "Aufzeichnung und Visualisierung von Software-Laufzeitdaten mit SEE")
 * [Nico Weiser, Modellierung einer Software-Architektur mithilfe zweidimensionaler Strichgesten](literature/BA_Nico_Weiser.pdf "Modellierung einer Software-Architektur mithilfe zweidimensionaler Strichgesten")
 * [Falko Galperin, Visualisierung von Code-Smells in Code-Cities](literature/BA_Falko_Galperin.pdf "Visualisierung von Code-Smells in Code-Cities")
