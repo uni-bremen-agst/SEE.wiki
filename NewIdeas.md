@@ -6,7 +6,7 @@ This is a loose collection of new ideas on possible future directions and extens
 * Integrate and visualize data of issue trackers (including links to code changes via version control system). Make browser available in game to access issue tracker and other web applications.
 * Visualize changes between two branches.
 * Animate the faces of avatars (facial expressions), possibly also gestures.
-* Use of sound for user interactions as well as visualization of execute code.
+* Use of sound for user interactions as well as visualization of executed code.
 * Integration of _Multiple Graph And Chart UI Pack_ for showing additional metrics (details for selected nodes or city as a whole) including a uniform concept for metric aggregation.
 * Save and load scenes (multi-user).
 * Better build process so that the executable can be provided for users. Even integration into normal continous integration process.
