@@ -26,7 +26,13 @@ The IPv4 address and the ports of the server can be configured under _Settings_.
 
 # Configuring a code city
 
-## Configuring metrics and their visualization
+## Configuring metrics and their visualization through colors
+
+1. List the available metrics in the loaded graph by pushing button _List Node Metrics_. They will be listed in the console of the Unity editor. Note: A graph must have been loaded before.
+2. Define the name of a node metric and its color range (lower, upper color and number of colors in the color range) in the _Metric To Color_ section.
+3. Add the metric name to where you want to use it:
+   * To use the metric to determine the color of a node type: Go to section _Node Types_/_Node Type_ for the respective node type and select the property toggle _Metric_ and add the metric name to _Color Metric_ in the subsection _Color Property_.
+   * To use the metric to determine an antenna segment of a node type: Go to section _Node Types_/_Node Type_ for the respective node type and add the metric name to _Antenna Sections_ in the subsection _Antenna Settings_.
 
 ![Configuring metrics in the inspector of a code city](images/CodeCityInspector.png)
 
