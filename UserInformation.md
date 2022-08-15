@@ -23,3 +23,10 @@ The IPv4 address and the ports of the server can be configured under _Settings_.
    1. _None_ means no voice chat system. Players cannot communicate via voice chat.
    2. _Dissonance_ is a peer-to-peer voice chat system that routes the voice signal only between this server and its clients. It our recommended choice if a voice chat should be available.
    3. _Vivox_ is a voice chat system provided by Unity. The voice signal will be routed through a Unity server. To learn more about Vivox, see [here](https://unity.com/products/vivox).
+
+# Configuring a code city
+
+## Configuring metrics and their visualization
+
+![Configuring metrics in the inspector of a code city](images/CodeCityInspector.png)
+
