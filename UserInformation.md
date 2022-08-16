@@ -51,3 +51,10 @@ You need to specify at least three metrics for each node type. Some kinds of sha
 
 ![Configuring metrics in the inspector of a code city](images/CodeCityInspector.png)
 
+## Using the color of a node to depict its type
+
+1. Go to section _Node Types_/_Node Type_ for the respective node type and select the property toggle _Type_ in the subsection _Color Property_.
+2. Pick the _Type Color_ for the node type.
+3. Toggle on/off _By Level_. If _By Level_ is set, the _Type Color_ will be varied by the level of the node in the node hierarchy of the underlying graph. This way, two nested nodes of the same node type can be distinguished visually. The color range for this variation starts at a lightened variant of _Type Color_ and ends at _Type Color_. That is, the node with the lowest level has _Type Color_ as its color. If _By Level_ is not set, all nodes of the same type have the same _Type Color_.
+
+![Configuring the color of a node to depict its type in the inspector of a code city](images/CodeCityInspectorTypeColor.png)
