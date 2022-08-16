@@ -26,11 +26,26 @@ The IPv4 address and the ports of the server can be configured under _Settings_.
 
 # Configuring a code city
 
+## Retrieving the available node metrics of a graph
+
+A graph must have been loaded. Then list the available metrics in the loaded graph by pushing button _List Node Metrics_ in the Inspector when selecting a game object with a code city component attached to it. The node metrics will be listed in the console of the Unity editor.
+
+## Mapping node metrics onto the lengths of the node shapes
+
+To specify which metric determines a particular length of a shape drawn for a node, go to section _Node Types_/_Node Type_ for the respective node type and add the metric name to _Metric To Length_ list. Uniformly to Unity's co-ordinate system, the first entry specifies the x axis (width), the second entry the y axis (height), and the third entry the z axis (depth).
+
+Alternative to a metric name, you can enter a constant float number, in which case that value will be used as a fixed length.
+
+Note: a metric value as well as a constant float will be clamped into the value range defined by _Minimal Block Length_ and _Maximal Block Length_. 
+
+You need to specify at least three metrics for each node type. Some kinds of shapes (e.g., polygons and spiders) accept more metrics. If a node leverages fewer metrics than specified, the surplus metrics will be ignored.
+
+![Mapping node metrics onto the lengths of a shape](images/CodeCityInspectorLengths.png)
+
 ## Configuring metrics and their visualization through colors
 
-1. List the available metrics in the loaded graph by pushing button _List Node Metrics_. They will be listed in the console of the Unity editor. Note: A graph must have been loaded before.
-2. Define the name of a node metric and its color range (lower, upper color and number of colors in the color range) in the _Metric To Color_ section.
-3. Add the metric name to where you want to use it:
+1. Define the name of a node metric and its color range (lower, upper color and number of colors in the color range) in the _Metric To Color_ section.
+2. Add the metric name to where you want to use it:
    * To use the metric to determine the color of a node type: Go to section _Node Types_/_Node Type_ for the respective node type and select the property toggle _Metric_ and add the metric name to _Color Metric_ in the subsection _Color Property_.
    * To use the metric to determine an antenna segment of a node type: Go to section _Node Types_/_Node Type_ for the respective node type and add the metric name to _Antenna Sections_ in the subsection _Antenna Settings_.
 
