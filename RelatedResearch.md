@@ -7,6 +7,8 @@
 ## 2022
 * [Thore Frenzel, Verbesserung der User-Experience von SEE durch ein interaktives Hilfe-System (January 2022)](literature/BA_Thore_Frenzel.pdf "Verbesserung der User-Experience von SEE durch ein interaktives Hilfe-System")
 * [Jan-Philipp Schramm, Bidirektionale integrierte Entwicklungsumgebung (February 2022)](literature/BA_Jan-Philipp_Schramm.pdf "Bidirektionale integrierte Entwicklungsumgebung")
+* [Moritz Blecker, Entwicklung eines mehrbenutzerfähigen Quelltexteditors für SEE (January 2022)](literature/BA_Moritz_Blecker.pdf "Entwicklung eines mehrbenutzerfähigen Quelltexteditors für SEE")
+
 
 ## 2021
 * [Felix Gaebler, Extraktion von Daten aus Versionskontrollsystemen zur anschließenden Visualisierung in einer CodeCity (December 2021)](literature/BA_Felix_Gaebler.pdf "Extraktion von Daten aus Versionskontrollsystemen zur anschließenden Visualisierung in einer CodeCity")
