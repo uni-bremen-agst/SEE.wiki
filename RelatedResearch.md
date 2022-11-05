@@ -9,6 +9,7 @@
 * [Sulan Abubakarov, Aufzeichnung und Visualisierung von Software-Laufzeitdaten mit SEE (December 2021)](literature/BA_Sulan_Abubakarov.pdf "Aufzeichnung und Visualisierung von Software-Laufzeitdaten mit SEE")
 * [Nico Weiser, Modellierung einer Software-Architektur mithilfe zweidimensionaler Strichgesten (November 2021)](literature/BA_Nico_Weiser.pdf "Modellierung einer Software-Architektur mithilfe zweidimensionaler Strichgesten")
 * [Falko Galperin, Visualisierung von Code-Smells in Code-Cities (September 2021)](literature/BA_Falko_Galperin.pdf "Visualisierung von Code-Smells in Code-Cities")
+* [Ruben Smidt, Laufzeitkonfiguration von SEE-Cities (Juni 2021)](literature/BA_Ruben_Smidt.pdf "Laufzeitkonfiguration von SEE-Cities")
 * [Yannis Rohloff, Performance-Profiling und Visualisierung in Software-Städten (August 2021)](literature/MA_Yannis_Rohloff.pdf "Performance-Profiling und Visualisierung in Software-Städten")
 * [Projektgruppe SEA, Projekt SEE (May 2021)](literature/SEA_Projektbericht_2021.pdf "Projekt SEE")
 * [Hannes Masuch, Virtuelle Software-Städte annotieren und umgestalten (December 2020)](literature/BA_Hannes_Masuch.pdf "Virtuelle Software-Städte annotieren und umgestalten")
