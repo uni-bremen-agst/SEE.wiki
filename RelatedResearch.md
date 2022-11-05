@@ -4,7 +4,10 @@
 
 # Bachelor and Master Theses in the Context of SEE
 
+## 2022
 * [Thore Frenzel, Verbesserung der User-Experience von SEE durch ein interaktives Hilfe-System (January 2022)](literature/BA_Thore_Frenzel.pdf "Verbesserung der User-Experience von SEE durch ein interaktives Hilfe-System")
+
+## 2021
 * [Felix Gaebler, Extraktion von Daten aus Versionskontrollsystemen zur anschließenden Visualisierung in einer CodeCity (December 2021)](literature/BA_Felix_Gaebler.pdf "Extraktion von Daten aus Versionskontrollsystemen zur anschließenden Visualisierung in einer CodeCity")
 * [Sulan Abubakarov, Aufzeichnung und Visualisierung von Software-Laufzeitdaten mit SEE (December 2021)](literature/BA_Sulan_Abubakarov.pdf "Aufzeichnung und Visualisierung von Software-Laufzeitdaten mit SEE")
 * [Nico Weiser, Modellierung einer Software-Architektur mithilfe zweidimensionaler Strichgesten (November 2021)](literature/BA_Nico_Weiser.pdf "Modellierung einer Software-Architektur mithilfe zweidimensionaler Strichgesten")
@@ -12,6 +15,8 @@
 * [Ruben Smidt, Laufzeitkonfiguration von SEE-Cities (Juni 2021)](literature/BA_Ruben_Smidt.pdf "Laufzeitkonfiguration von SEE-Cities")
 * [Yannis Rohloff, Performance-Profiling und Visualisierung in Software-Städten (August 2021)](literature/MA_Yannis_Rohloff.pdf "Performance-Profiling und Visualisierung in Software-Städten")
 * [Projektgruppe SEA, Projekt SEE (May 2021)](literature/SEA_Projektbericht_2021.pdf "Projekt SEE")
+
+## 2020
 * [Hannes Masuch, Virtuelle Software-Städte annotieren und umgestalten (December 2020)](literature/BA_Hannes_Masuch.pdf "Virtuelle Software-Städte annotieren und umgestalten")
 * [Lennart Kipka, Software-Debugging mithilfe von Code Cities (October 2020)](literature/BA_Lennart_Kipka.pdf "Software-Debugging mithilfe von Code Cities")
 * [Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts (August 2020)](literature/BA_Robert_Bohnsack.pdf "Robert Bohnsack, Graphische Darstellung der Metriken des SEE City Projekts") 
@@ -20,8 +25,14 @@
 * [Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE (June 2020)](literature/BA_Nina_Unterberg.pdf "Nina Unterberg, Implementierung eines Force-Directed Layouts zur Visualisierung von Graphen in SEE")  
 * [Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten (January 2020)](literature/BA_Torben_Gross.pdf "Torben Groß, Visualisierung von dynamischen Aufrufgraphen mit VR-basierten Software-Städten")
 * [Florian Garbade, 3-dimensionale Darstellung von Codeänderungen in Unity (January 2020)](literature/BA_Florian_Garbade.pdf "Florian Garbade, 3-dimensionale Darstellung von Codeänderungen in Unity")
+
+## 2019
 * [Christoph Pawlowski, Chancen und Risiken beim Umstieg auf Unity für Projekt SEE (November 2019)](literature/BA_Christoph_Pawlowski.pdf "Christoph Pawlowski, Chancen und Risiken beim Umstieg auf Unity für Projekt SEE")
+
+## 2018
 * [Jannik Bohling, Integration eines Debuggers in ein Unreal Engine Projekt (March 2018)](literature/BA_Jannik_Bohling.pdf "Jannik Bohling, Integration eines Debuggers in ein Unreal Engine Projekt")
+
+## 2017
 * [Johannes Ganser und Marc-Oliver Rüdel, Orientierung in VR-basierten Software-Cities mit hierarchisch gebündelten Abhängigkeiten (August 2017)](literature/BA_Ganser_Ruedel.pdf "Johannes Ganser und Marc-Oliver Rüdel, Orientierung in VR-basierten Software-Cities mit hierarchisch gebündelten Abhängigkeiten")
 
 # Related Research on Code Cities
