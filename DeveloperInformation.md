@@ -40,14 +40,36 @@ It's also recommended to run the `generateHook.bat` script in the root folder (s
 This will create a pre-commit hook which will warn you in case you try to commit any drawn code cities by mistake.
 
 ## Developing on Linux
+Building SEE was only tested on Kubuntu 22.04 (Ubuntu should be fine also).
 
 ### Required Tools
 
 This is largely similar to the [Required Tools](https://github.com/uni-bremen-agst/SEE/wiki/DeveloperInformation#required-tools) on Windows, with the three exceptions that:  
 
+The following tools are required also:
+
+* ffmpeg codec
+This can be done by running 
+```
+apt install ubuntu-restricted-extras
+```
+* libssl-1.0
+Can be installed with:
+
+```bash
+  add-apt-repository ppa:rael-gc/rvm
+  apt-get update
+  apt install libssl1.0-dev
+```
+* libvpx (technically optional, but can cause errors if missing)
+```
+apt install libvpx
+```
+
 1. Unity Hub must be installed as described in [this guide](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html) 
 2. The "Linux Build Support" module should be selected when installing Unity 2019.4.X LTS from Unity Hub. 
 3. Because Visual Studio Community Edition is not available, a different IDE should be used. [JetBrains Rider](https://www.jetbrains.com/rider/) is a usable alternative with many practical features (e.g. highlighting of performance critical sections) and compatability to Visual Studio projects, but it's only [free for students and faculty](https://www.jetbrains.com/community/education/#students). Another option would be to use [Visual Studio Code](https://code.visualstudio.com/), an open-source IDE which is probably closest to Visual Studio Community Edition, though it hasn't been tested for this guide.
+
 
 ### Steps
 1. Install the correct Unity version as described in _Required Tools_. 
@@ -56,7 +78,7 @@ Note the path where Unity is installed by clicking on "Show in File Browser".
 2. Now it should already be possible to open and build the SEE project in Unity. 
 If the menu items appear too small, see _HiDPI scaling issues_.
 
-3. To now generate the C# project files, run the [generateCSProj.sh](https://gist.github.com/falko17/a35ebeb67d3197b9b4ce2724bcea3ef5) script while you'in the SEE root directory.
+3. To now generate the C# project files, run the [generateCSProj.sh](https://gist.github.com/falko17/a35ebeb67d3197b9b4ce2724bcea3ef5) script while you'in the SEE root directory (This can take quite a bit of time).
 If Unity is not in the `PATH` (by default, it isn't), the script must be run with the environment variable `UNITY_PATH` set to its location:  
 ```bash
 UNITY_PATH=<unity> ./generateCSProj.sh
