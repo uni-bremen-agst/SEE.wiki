@@ -5,6 +5,7 @@
 # Bachelor and Master Theses in the Context of SEE
 
 ## 2022
+* [Maximilian Wick, Visualisierung holistischer Code-Metriken von Code Cities in SEE (December 2022)](literature/BA_Maximilian_Wick.pdf "Visualisierung holistischer Code-Metriken von Code Cities in SEE")
 * [Thore Frenzel, Verbesserung der User-Experience von SEE durch ein interaktives Hilfe-System (January 2022)](literature/BA_Thore_Frenzel.pdf "Verbesserung der User-Experience von SEE durch ein interaktives Hilfe-System")
 * [Jan-Philipp Schramm, Bidirektionale integrierte Entwicklungsumgebung (February 2022)](literature/BA_Jan-Philipp_Schramm.pdf "Bidirektionale integrierte Entwicklungsumgebung")
 * [Moritz Blecker, Entwicklung eines mehrbenutzerfähigen Quelltexteditors für SEE (January 2022)](literature/BA_Moritz_Blecker.pdf "Entwicklung eines mehrbenutzerfähigen Quelltexteditors für SEE")
