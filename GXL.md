@@ -1,12 +1,25 @@
 # GXL format
 
-This page describes the GXL format. GXL is a format to exchange graphs based on XML. A graph consists of nodes and edges connecting exactly two nodes. Nodes and edges are typed and can have attributes. Nodes can be hierarchical, that is, a node can have child nodes. General information on GXL can be found [here](https://userpages.uni-koblenz.de/~ist/GXL/index.php). 
+This page describes the GXL format. GXL is a format to exchange graphs
+based on XML. A graph consists of nodes and edges connecting exactly
+two nodes. Nodes and edges are typed and can have attributes. Nodes
+can be hierarchical, that is, a node can have child nodes. General
+information on GXL can be found
+[here](https://userpages.uni-koblenz.de/~ist/GXL/index.php).
 
 # GXL syntax
 
-The GXL we process is a dialect of the general GXL format, defined by the Axivion Suite, with specific limitations and additional restrictions. Foremost, there is no metaschema and not all aspects of standard GXL are actually supported. Moreover, an implementation detail demands that all nodes of a graph must be provided first, before any edge can be specified. Nesting of nodes is expressed by an edge of type _Belongs_To_. A GXL file must contain exactly one graph.
+The GXL we process is a dialect of the general GXL format, defined by
+the Axivion Suite, with specific limitations and additional
+restrictions. Foremost, there is no metaschema and not all aspects of
+standard GXL are actually supported. Moreover, an implementation
+detail demands that all nodes of a graph must be provided first,
+before any edge can be specified. Nesting of nodes is expressed by an
+edge of type _Belongs_To_. A GXL file must contain exactly one graph.
 
-The DTD for Axivion's GXL variant defining the syntax supported is as follows (it is a subset of the [complete GXL DTD specification](https://userpages.uni-koblenz.de/~ist/GXL/dtd/gxl-1.0.html)):
+The DTD for Axivion's GXL variant defining the syntax supported is as
+follows (it is a subset of the [complete GXL DTD
+specification](https://userpages.uni-koblenz.de/~ist/GXL/dtd/gxl-1.0.html)):
 
 ```xml
 <!-- subset of GXL 1.0 used in the Axivion Suite
@@ -108,11 +121,13 @@ The format is best explained by an example. Let's suppose we have a graph for a 
 * Class c2 calls class c3.
 * Class c3 calls class c4.
 
-In the following subsections we describe in detail how this graph is encoded in GXL.
+In the following subsections we describe in detail how this graph is
+encoded in GXL.
 
 ### Containing graph
 
-The graph elements listed above must be surrounded by XML code as follows:
+The graph elements listed above must be surrounded by XML code as
+follows:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -127,8 +142,9 @@ The graph elements listed above must be surrounded by XML code as follows:
 </gxl>
 ```
 
-The attribute _id_ of the _graph_ clause (here: _CodeFacts_) specifies the name of the graph.
-You are free to use any name. Everything else is alike for all GXL files.
+The attribute _id_ of the _graph_ clause (here: _CodeFacts_) specifies
+the name of the graph.  You are free to use any name. Everything else
+is alike for all GXL files.
 
 ### Node declarations
 
@@ -179,11 +195,17 @@ Edges are declared as follows:
 where:
 
 * The attribute **id** with value _E9_ is an edge identifier unique in the GXL file. Edge identifiers are case-sensitive.
-* The value for `xlink:href` in `<type xlink:href="Set"/>` (here: _Set_) specifies the type of the edge; any string is possible to name a type. Type names are case-sensitive. Although the same name could be used for both a node and edge type, we recommend not to do that.
+* The value for `xlink:href` in `<type xlink:href="Set"/>` (here:
+  _Set_) specifies the type of the edge; any string is possible to
+  name a type. Type names are case-sensitive. Although the same name
+  could be used for both a node and edge type, we recommend not to do
+  that.
 * Edges can have attributes, too, completely analogous to nodes. 
 
-To express that one node is contained in another node, a special edge type _Belongs_To_ is used (mind the exact case-sensitive spelling)
-from the child to its parent node. For instance, the following edge declaration:
+To express that one node is contained in another node, a special edge
+type _Belongs_To_ is used (mind the exact case-sensitive spelling)
+from the child to its parent node. For instance, the following edge
+declaration:
 
 ```xml
     <edge id="E1" from="N1" to="N3">
@@ -191,13 +213,16 @@ from the child to its parent node. For instance, the following edge declaration:
     </edge>
 ```
 
-specifies that the node with the **id** _N1_ is a child of the node with the **id** _N3_. 
+specifies that the node with the **id** _N1_ is a child of the node
+with the **id** _N3_.
 
-Although these hierarchical edges can have attributes in the input GXL file, too, these attributes will be ignored for the visualization.
+Although these hierarchical edges can have attributes in the input GXL
+file, too, these attributes will be ignored for the visualization.
 
 ### Node and edge attributes
 
-Nodes and edges can have attributes. They are declared by way of the following `attr` clauses:
+Nodes and edges can have attributes. They are declared by way of the
+following `attr` clauses:
 
 ```xml
    <attr name="Source.Name">
@@ -205,21 +230,45 @@ Nodes and edges can have attributes. They are declared by way of the following `
    </attr>
 ```
 
-where the value for attribute `name` provides the name of the attribute. There are no restriction for attribute names. 
-By convention, composite names can be separated by a period, but you could as well use other separators. In our 
-use of GXL, metrics to be visualized must have the prefix _Metric._. That is, if you have a metric _X_ that you want to,
-for instance, map onto the height of a block, its name must be _Metric.X_. Only numeric (integer and floating point numbers) properties
-can currently be visualized. String and toggles may be shown as values, but cannot otherwise influence visual attributes of visual
-objects such as height, depth, width, or color.
+where the value for attribute `name` provides the name of the
+attribute. There are no restriction for attribute names.  By
+convention, composite names can be separated by a period, but you
+could as well use other separators. In our use of GXL, metrics to be
+visualized must have the prefix _Metric._. That is, if you have a
+metric _X_ that you want to, for instance, map onto the height of a
+block, its name must be _Metric.X_. Only numeric (integer and floating
+point numbers) properties can currently be visualized. String and
+toggles may be shown as values, but cannot otherwise influence visual
+attributes of visual objects such as height, depth, width, or color.
 
 Attribute names are case-sensitive.
 
-Nodes and edges may have any number and kind of attributes. There are only two restrictions for nodes: Every node must have a string attribute _Source.Name_ and a string attribute _Linkage.Name_:
+Nodes and edges may have any number and kind of attributes. There are
+only two restrictions for nodes: Every node must have a string
+attribute _Source.Name_ and a string attribute _Linkage.Name_:
 
-* The string attribute _Source.Name_ will be used to label the game object representing the node in the visualization. It will be shown to the user.
-* The string attribute _Linkage.Name_ serves as a unique identifier of the node. It is used only internally. Above we already mentioned that the attribute **id** in clauses like `<node id="N1">` (here: _N1_) must be unique within a GXL file, too. However, the node **id** serves only for the specification of the source or target, respectively, of an edge within a particular GXL file. The string attribute _Linkage.Name_, on the other hand, can be used to relate the same node between two GXL files. For instance, in the evolution of a software we have one GXL file for each software revision, but the _Linkage.Name_ of the same node remains the same across each. To put it differently, while the attribute **id** for the same logical node in two different graphs may be different, its node attribute _Linkage.Name_ must be the same in those two GXL files, otherwise they will be considered different nodes. Moreover, this _Linkage.Name_ can be used as an identifier for CSV files with additional node metrics.
+* The string attribute _Source.Name_ will be used to label the game
+  object representing the node in the visualization. It will be shown
+  to the user.
+* The string attribute _Linkage.Name_ serves as a unique identifier of
+  the node. It is used only internally. Above we already mentioned
+  that the attribute **id** in clauses like `<node id="N1">` (here:
+  _N1_) must be unique within a GXL file, too. However, the node
+  **id** serves only for the specification of the source or target,
+  respectively, of an edge within a particular GXL file. The string
+  attribute _Linkage.Name_, on the other hand, can be used to relate
+  the same node between two GXL files. For instance, in the evolution
+  of a software we have one GXL file for each software revision, but
+  the _Linkage.Name_ of the same node remains the same across each. To
+  put it differently, while the attribute **id** for the same logical
+  node in two different graphs may be different, its node attribute
+  _Linkage.Name_ must be the same in those two GXL files, otherwise
+  they will be considered different nodes. Moreover, this
+  _Linkage.Name_ can be used as an identifier for CSV files with
+  additional node metrics.
 
-As opposed to nodes, edges do not have an edge attribute _Linkage.Name_ that identifies them across different GXL files.
+As opposed to nodes, edges do not have an edge attribute
+_Linkage.Name_ that identifies them across different GXL files.
 
 #### Attribute types and values
 
@@ -232,6 +281,7 @@ String attributes are declared as follows:
 ```xml
   <string>c2</string>
 ```
+
 where _c2_ would be the value of the string attribute.
 
 #### Integer attributes
@@ -241,6 +291,7 @@ Integer attributes are declared as follows:
 ```xml
   <int>1</int>
 ```
+
 where _1_ would be the value of the integer attribute.
 
 #### Floating point attributes
@@ -250,14 +301,16 @@ Floating point attributes are declared as follows:
 ```xml
   <int>3.141</int>
 ```
-where _3.141_ would be the value of the floating point attribute.
-A period must be used as a decimal point. Scientific floating 
-point notation is possible, but not recommended to avoid potential
-syntax errors.
+
+where _3.141_ would be the value of the floating point attribute.  A
+period must be used as a decimal point. Scientific floating point
+notation is possible, but not recommended to avoid potential syntax
+errors.
 
 #### Boolean attributes (also known as _toggles_)
 
-Boolean attributes (also known as _toggles_ or _binary properties_) are declared without any further value as follows:
+Boolean attributes (also known as _toggles_ or _binary properties_)
+are declared without any further value as follows:
 
 ```xml
   <enum/>
@@ -274,7 +327,9 @@ For instance, the clause
   </node>
 ```
 
-declares that the _Method_ has the property _Linkage.Is_Definition_. If there is no such clause for a property, the node or edge does not possess this binary property.
+declares that the _Method_ has the property
+_Linkage.Is_Definition_. If there is no such clause for a property,
+the node or edge does not possess this binary property.
 
 ### Complete example
 
@@ -453,17 +508,30 @@ The complete example for the graph above looks like this:
 
 ## Visualization of example graph
 
-The user can configure the visualization for a graph stored in GXL in many ways. The following picture shows how the example graph would look like with the following visualization settings:
+The user can configure the visualization for a graph stored in GXL in
+many ways. The following picture shows how the example graph would
+look like with the following visualization settings:
 
 * Leaf nodes are visualized as blocks.
-* The **width** of a block for a leaf node is determined by the node attribute _Metric.Number_Of_Calling_Routines_.
-* The **height** of a block for a leaf node is determined by the node attribute _Metric.Lines.LOC_.
-* The **color** of a block for a leaf node is determined by the node attribute _Metric.McCabe_Complexity_ on a color gradient from white to red.
+* The **width** of a block for a leaf node is determined by the node
+  attribute _Metric.Number_Of_Calling_Routines_.
+* The **height** of a block for a leaf node is determined by the node
+  attribute _Metric.Lines.LOC_.
+* The **color** of a block for a leaf node is determined by the node
+  attribute _Metric.McCabe_Complexity_ on a color gradient from white
+  to red.
 * Inner nodes are drawn as cylinders.
-* The **height** of a cylinder for an inner node is set to the fixed constant 0.001.
-* The **color** of a cylinder for an inner node is determined by the node attribute _Metric.Level_ on a color gradient from light blue to blue. The metric _Metric.Level_ is not contained in the input GXL file, but computed when the graph is read. The level of a node is the number of hierarchical levels from the node to its root. A root has level 0. An immediate child of the root has level 1 and so on.
-* A circular layout was chosen to compute the positions of the nodes. Here the nesting of circles and blocks depicts the node hierarchy.
+* The **height** of a cylinder for an inner node is set to the fixed
+  constant 0.001.
+* The **color** of a cylinder for an inner node is determined by the
+  node attribute _Metric.Level_ on a color gradient from light blue to
+  blue. The metric _Metric.Level_ is not contained in the input GXL
+  file, but computed when the graph is read. The level of a node is
+  the number of hierarchical levels from the node to its root. A root
+  has level 0. An immediate child of the root has level 1 and so on.
+* A circular layout was chosen to compute the positions of the
+  nodes. Here the nesting of circles and blocks depicts the node
+  hierarchy.
 * The edges are hierarchically bundled.
-
 
 ![Visualization of example graph](images/CodeFacts.png)
