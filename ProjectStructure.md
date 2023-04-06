@@ -1,78 +1,166 @@
 # Project Structure
 
-.gitattributes:
-- welche datein in lfs kommen etc
+This pages aims to provide an overview of the most critical project
+files and where they are found:
 
+## /Assets/
 
-.gitignore: is klar
+Most directories in this directory are external plugins, that are
+currently managed by git-lfs. Documentation for these plugins should
+be sought within that plugin's documentation.
 
+The directories that are written by or managed by the SEE-developing
+people are explained below:
 
-.lfsconfig: lfs configuration
+### /Assets/Editor
 
-.vsconfig: für visual studio
-- TODO kann das weg?
+Everything concerning built-in editors.
 
+### /Assets/Models
 
-curvedui:
-- TODO brauchen wir das noch? rainer
+TODO 
 
+### /Assets/Native
 
-SEE.cs:
-- ... muss euch nicht interessieren
-- rootfile für c#projekt
+TODO 
 
+### /Assets/SEE
 
-packages.config:
-- TODO kann weg?
+The backend of SEE itself.
 
+### /Assets/Plugins
 
-VsSEEExtension:
-- bachelorprojekt: SEE soll dateien im Editor öffnen
+Plugins used in SEE.
 
+### /Assets/Parser
 
-ProjectSettings:
-- irgendwelche asset dateien und die Projektversion
+Parsers required to show source code in code windows within SEE.
 
+### /Assets/Resources
 
-Packages:
-- unit packagemanager settings
-- manifest muss nicht angefasst werden, aber commited
-- TODO systemsnumericsvector: kann das weg?
+Resources like audio, video, fonts, prefabs, etc.
 
+### /Assets/SEETests
 
-GitScripts:
-- hattenwaschon
+Tests that do not require UnityUI.
 
+That separation is due to the CI/CD pipeline. 
 
-Data:
-- Analysedaten
-- große GXL-Datein sollte man mit xz komprimieren
+### /Assets/SEEPlayModeTests
 
+Tests that require UnityUI.
 
-Axivion:
-- konfig-dateien für das Dashboard
-- currently out of date -> falko
-- muss man nix mit machen
+### /Assets/Scenes
 
+The scenes that we currently have.
 
-Assets:
-- ordner sind fast alle plugins
-  - fast alles lfs pointer dateien
+More information [here](Scenes).
 
-alles von uns in Assets:
-- Editor: alles was mit Editor zu tun hat
-- Models
-- Native
-- SEE: SEE selbst
-- Plugins: TODO: alle plugins in unterordner "plugins"?
-- Parser: codewindows quelltext anzeigen lassen (parser etc)
-- Prefabs: TODO sollte eventuell in Resources/Prefacs?
-- Resources: ... resourcen halt (audio, schriftarten etc..)
-- SEETests: Edit-ModeTests für SEE (brauchen kein UnityUI) -> TODO vielleicht rename: SEEPlayModeTests
-- SEEPlayModeTests
-- Scenes:
-  - TODO ArchitectureLibrary -> kann die weg?
-- StreamingAssets: alles was auch in den Build rein soll
-  - examples vllt in unterordner examples?
+### /Assets/StreamingAssets
 
-- Trailer: ... für den Trailer halt: Ansprechpartner: rainer koschke
+Everything that should go into a build.
+
+### /Assets/Trailer
+
+Everything related to the SEE Trailer. 
+
+(Further questions: Rainer Koschke.)
+
+## /Axivion/
+
+Configuration files for the Axivion Dashboard.
+
+(Further questions: Falko Galperin)
+
+## /Data/
+
+Data from software analyses.
+
+Attention: large GXL-Files ( > 10mb) should be compressed with the
+xz-Format. Further information [here](GXL).
+
+## /GitScripts/
+
+Scripts managing GITs (version control system) behaviour in this project.
+
+These files are copied by `generateHook.sh/bat` to the 'pre-commit' directory and therefore executed before each git commit.
+
+See [Workflow](Workflow) for more information.
+
+## /Packages/
+
+Settings for the Unity Package Manager.
+
+If you install a new package, the *manifest* file is changed and has
+to be commited (if you want to propagate the package installation).
+
+## /ProjectSettings/
+
+Project information files (asset files and project version...)
+
+## /Tools/VsSEEExtension:
+
+Result of a former bachelor project. The idea was that SEE should be
+able to open files in Visual Studio and the other way around.
+
+## /.gitattributes
+
+Holds information about which files are managed by git lfs (large file storage).
+
+## /.gitignore
+
+Holds regexes for the files that git should not handle. 
+
+## /.lfsconfig
+
+Git-LFS configuration files.
+
+## /.vsconfig
+
+Visual Studio configuration file. 
+
+## /CurvedUIEditor.asmdef
+
+TODO: maybe deprecated?
+
+## /CurvedUIEditor.asmdef.meta
+
+TODO: maybe deprecated?
+
+## /README.md
+
+The classic README that is shown at the landing page of a GitHub project.
+
+## /SEE.cs
+
+The root file for SEEs C# project.
+
+(should not be of any concern for bachelor project students.)
+
+## /generateCSProj.bat
+
+This file generates csproj files (C# project files) to build the unity
+project (on Windows).
+
+More information within the files comments.
+
+## /generateHook.bat & /generateHook.sh
+
+These files copy the files contained in */GitScripts/* to this
+projects git pre-commit hooks directory.
+
+*generateHook.bat* is for Windows and *generateHook.sh* for unix-like
+systems.
+
+This file should be executed after cloning the repository and before
+ever comitting anything.
+
+(See [Workflow](Workflow) for more information.)
+
+## /packages.config
+
+TODO: maybe deprecated?
+
+## /unityProject.vrmanifest
+
+TODO: description required
