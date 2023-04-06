@@ -83,7 +83,7 @@ xz-Format. Further information [here](GXL).
 
 Scripts managing GITs (version control system) behaviour in this project.
 
-These files are copied by `generateHook.sh/bat` to the 'pre-commit' directory and therefore executed before each git commit.
+These files are executed before each git commit.
 
 See [Workflow](Workflow) for more information.
 
@@ -146,7 +146,7 @@ More information within the files comments.
 
 ## /generateHook.bat & /generateHook.sh
 
-These files copy the files contained in */GitScripts/* to this
+These files copy the file `run_all` contained in */GitScripts/* to this
 projects git pre-commit hooks directory.
 
 *generateHook.bat* is for Windows and *generateHook.sh* for unix-like
