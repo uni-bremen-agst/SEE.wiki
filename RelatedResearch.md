@@ -1,10 +1,17 @@
 # Our publications related to SEE
 
-* [Rainer Koschke, Auge in Auge mit Ihrer Softwarearchitektur](literature/ESE2020_Auge_in_Auge_mit_Ihrer_Softwarearchitektur_Koschke.pdf "Rainer Koschke, Auge in Auge mit Ihrer Softwarearchitektur") 
+* [Rainer Koschke, Auge in Auge mit Ihrer
+  Softwarearchitektur](literature/ESE2020_Auge_in_Auge_mit_Ihrer_Softwarearchitektur_Koschke.pdf
+  "Rainer Koschke, Auge in Auge mit Ihrer Softwarearchitektur")
 
 # Bachelor and Master Theses in the Context of SEE
 
 ## 2022
+
+* [Maximilian Wick, Visualisierung holistischer Code-Metriken von Code
+  Cities in SEE (December 2022)](literature/BA_Maximilian_Wick.pdf
+  "Visualisierung holistischer Code-Metriken von Code Cities in SEE")
+
 * [Thore Frenzel, Verbesserung der User-Experience von SEE durch ein
   interaktives Hilfe-System (January
   2022)](literature/BA_Thore_Frenzel.pdf "Verbesserung der
