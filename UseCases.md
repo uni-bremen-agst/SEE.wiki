@@ -8,7 +8,7 @@ There are currently three different use cases supported.
 
 There are different Monobehaviour components for each and also different prepared scenes. Details can be found below.
 
-# Other Use Cases
+## Use Case Examples
 
 * [Use case: Visualizing static information for only one version of a software](NonAnimatedScene)
 * [Use case: Visualizing static information for a series of versions of a software](EvolutionAnimation)
