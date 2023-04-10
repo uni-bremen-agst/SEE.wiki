@@ -3,7 +3,8 @@
 This document serves as a quick introduction for new SEE developers to
 get them productive in a shorter amount of time.
 
-The main questions when trying to become productive in SEE (and the wiki entries that try to answer them) seem to be:
+The main questions when trying to become productive in SEE (and the
+wiki entries that try to answer them) seem to be:
 
 * How is the SEE repository structured? → [Project
   Structure](ProjectStructure)
