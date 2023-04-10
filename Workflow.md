@@ -3,7 +3,6 @@
 ## Setting up the project locally
 
 These are the steps to set up SEE on your local machine:
-* TODO: can this be further automated? (Ansible Playbook maybe?)
 
 1. Clone the repository from GitHub: `git clone
    git@github.com:uni-bremen-agst/SEE.git`

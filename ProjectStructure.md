@@ -121,11 +121,11 @@ Visual Studio configuration file.
 
 ## /CurvedUIEditor.asmdef
 
-TODO: maybe deprecated?
+<!-- TODO: maybe deprecated? -->
 
 ## /CurvedUIEditor.asmdef.meta
 
-TODO: maybe deprecated?
+<!-- TODO: maybe deprecated? -->
 
 ## /README.md
 
@@ -159,8 +159,8 @@ ever comitting anything.
 
 ## /packages.config
 
-TODO: maybe deprecated?
+<!-- TODO: maybe deprecated? -->
 
 ## /unityProject.vrmanifest
 
-TODO: description required
+<!-- TODO: description required -->
