@@ -1,8 +1,3 @@
-- TODO Wiki-Prozess - Updates
-- TODO wie man das Wiki am besten benutzt
-- TODO was steht eigentlich im Wiki drin?
-- TODO Knowledge Base besser pflegen mit klarem Prozess und Struktur
-
 # How to add files to a GitHub Wiki
 
 This page describes how to add images and other kinds of files to a
