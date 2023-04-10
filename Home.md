@@ -2,15 +2,15 @@
 
 * [Onboarding of new Developers](Onboarding)
 * [Project Structure / Architecture](ProjectStructure)
-* TODO [Software Structure / Architecture](SoftwareStructure)
+* [Software Structure / Architecture](SoftwareStructure)
 * [CI / CD](CICD)
 * [Git / Development Workflow](Workflow)
-* TODO [Building SEE Executables](Builds)
-* TODO [Current Scenes](Scenes)
-* TODO [Creating a new scene](SceneCreation)
-* TODO [Debugging](Debugging)
+* [Building SEE Executables](Builds)
+* [Current Scenes](Scenes)
+* [Creating a new scene](SceneCreation)
+* [Debugging](Debugging)
 * [Troubleshooting Knowledge Base](Troubleshooting)
-* TODO [How to maintain this Wiki](WikiMaintenance)
+* [How to maintain this Wiki](WikiMaintenance)
 
 # Active Deployment Information
 
