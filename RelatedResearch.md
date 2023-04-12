@@ -1,6 +1,14 @@
 # Our publications related to SEE
 
-* [Rainer Koschke, Auge in Auge mit Ihrer Softwarearchitektur](literature/ESE2020_Auge_in_Auge_mit_Ihrer_Softwarearchitektur_Koschke.pdf "Rainer Koschke, Auge in Auge mit Ihrer Softwarearchitektur") 
+## 2022
+* [Rainer Koschke, Marcel Steinbeck: City of Clones](literature/2022_IWSC_City_of_Clones.pdf "Rainer Koschke, Marcel Steinbeck: City of Clones")
+
+## 2021
+* [Rainer Koschke, Marcel Steinbeck: Modeling, Visualizing, and Checking Software Architectures Collaboratively in Shared Virtual Worlds](literature/Saerocon_2021_Reflexion_Analysis.pdf "Rainer Koschke, Marcel Steinbeck: Modeling, Visualizing, and Checking Software Architectures Collaboratively in Shared Virtual Worlds") 
+* [Rainer Koschke, Marcel Steinbeck: SEE Your Clones With Your Teammates](literature/IWSC_2021_SEE_Your_Clones_With_Your_Teammates.pdf "Rainer Koschke, Marcel Steinbeck: SEE Your Clones With Your Teammates") 
+
+## 2020
+* [Rainer Koschke: Auge in Auge mit Ihrer Softwarearchitektur](literature/ESE2020_Auge_in_Auge_mit_Ihrer_Softwarearchitektur_Koschke.pdf "Rainer Koschke, Auge in Auge mit Ihrer Softwarearchitektur")
 
 # Bachelor and Master Theses in the Context of SEE
 
