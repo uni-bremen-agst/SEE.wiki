@@ -31,3 +31,7 @@ wiki entries that try to answer them) seem to be:
   [Troubleshooting Knowledge Base](Troubleshooting)
 
 * What is a good way to debug my code? → [Debugging](Debugging)
+
+* Other topics that I should familiarize myself with?
+  * Object Serialization in C#
+  
