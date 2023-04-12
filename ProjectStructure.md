@@ -115,18 +115,6 @@ Holds regexes for the files that git should not handle.
 
 Git-LFS configuration files.
 
-## /.vsconfig
-
-Visual Studio configuration file. 
-
-## /CurvedUIEditor.asmdef
-
-<!-- TODO: maybe deprecated? -->
-
-## /CurvedUIEditor.asmdef.meta
-
-<!-- TODO: maybe deprecated? -->
-
 ## /README.md
 
 The classic README that is shown at the landing page of a GitHub project.
@@ -156,11 +144,3 @@ This file should be executed after cloning the repository and before
 ever comitting anything.
 
 (See [Workflow](Workflow) for more information.)
-
-## /packages.config
-
-<!-- TODO: maybe deprecated? -->
-
-## /unityProject.vrmanifest
-
-<!-- TODO: description required -->
