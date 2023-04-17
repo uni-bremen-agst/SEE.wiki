@@ -34,4 +34,7 @@ wiki entries that try to answer them) seem to be:
 
 * Other topics that I should familiarize myself with?
   * Object Serialization in C#
-  
+  * Test Creation
+  * Profiler (or other Unity tools)
+  * Adding new plugins/libraries (UPM, Assets, asmdef)
+  * Coding Conventions
