@@ -78,7 +78,7 @@ What programming language the content of a file is written in is determined by t
 Import the clone data into a new RFG:
 
 ```
-cpfcsv2rfg clones.cpf clones.csv clones.rfg
+C:\Program Files (x86)\bin\cpfcsv2rfg clones.cpf clones.csv clones.rfg
 ```
 
 Note: `cpfcsv2rfg` (as well as `cpfcsv2rfg`.py) are generally not distributed in the Axivion Suite. They must be installed separately.
