@@ -32,9 +32,14 @@ wiki entries that try to answer them) seem to be:
 
 * What is a good way to debug my code? → [Debugging](Debugging)
 
-* Other topics that I should familiarize myself with?
+* Other topics that I should familiarize myself with? <!-- TODO -->
   * Object Serialization in C#
   * Test Creation
   * Profiler (or other Unity tools)
   * Adding new plugins/libraries (UPM, Assets, asmdef)
   * Coding Conventions
+  * MonoBehaviour
+  * Components
+  * Async / Await / Asynchronous
+
+
