@@ -1,11 +1,11 @@
 # Project Structure
 
-This pages aims to provide an overview of the most critical project
+This pages aims to provide an overview of the most important project
 files and where they are found:
 
 ## /Assets/
 
-Most directories in this directory are external plugins, that are
+Most directories in this directory are external plugins that are
 currently managed by git-lfs. Documentation for these plugins should
 be sought within that plugin's documentation.
 
@@ -26,7 +26,7 @@ TODO
 
 ### /Assets/SEE
 
-The backend of SEE itself.
+The source code of SEE.
 
 ### /Assets/Plugins
 
@@ -42,27 +42,28 @@ Resources like audio, video, fonts, prefabs, etc.
 
 ### /Assets/SEETests
 
-Tests that do not require UnityUI.
+Tests for SEE that do not require UnityUI (editor-mode tests).
 
 That separation is due to the CI/CD pipeline. 
 
 ### /Assets/SEEPlayModeTests
 
-Tests that require UnityUI.
+Tests for SEE that require UnityUI  (play-mode tests).
 
 ### /Assets/Scenes
 
-The scenes that we currently have.
+The Unity scenes that we currently have.
 
 More information [here](Scenes).
 
 ### /Assets/StreamingAssets
 
-Everything that should go into a build.
+Additional data that should go into a build such as the GXL files 
+for the examples in the scenes.
 
 ### /Assets/Trailer
 
-Everything related to the SEE Trailer. 
+Everything related to the SEE Trailer (a video on SEE). 
 
 (Further questions: Rainer Koschke.)
 
@@ -74,15 +75,14 @@ Configuration files for the Axivion Dashboard.
 
 ## /Data/
 
-Data from software analyses.
+Data from software analyses that are to be visualized by SEE.
 
-Attention: large GXL-Files ( > 10mb) should be compressed with the
+Attention: large GXL-Files ( > 1 MB) should be compressed with the
 xz-Format. Further information [here](GXL).
 
 ## /GitScripts/
 
-Scripts managing GITs (version control system) behaviour in this project.
-
+Scripts managing Git's behaviour in this project.
 These files are executed before each git commit.
 
 See [Workflow](Workflow) for more information.
@@ -92,7 +92,7 @@ See [Workflow](Workflow) for more information.
 Settings for the Unity Package Manager.
 
 If you install a new package, the *manifest* file is changed and has
-to be commited (if you want to propagate the package installation).
+to be committed (if you want to propagate the package installation).
 
 ## /ProjectSettings/
 
@@ -100,8 +100,9 @@ Project information files (asset files and project version...)
 
 ## /Tools/VsSEEExtension:
 
-Result of a former bachelor project. The idea was that SEE should be
-able to open files in Visual Studio and the other way around.
+A plugin for Visual Studio (VS) so that SEE and VS can interact. 
+Allows to show the source code of a game node selected in SEE
+in VS and vice versa.
 
 ## /.gitattributes
 
@@ -141,6 +142,6 @@ projects git pre-commit hooks directory.
 systems.
 
 This file should be executed after cloning the repository and before
-ever comitting anything.
+comitting anything.
 
 (See [Workflow](Workflow) for more information.)
