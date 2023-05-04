@@ -23,9 +23,9 @@ about a missing ICU library, you need to close Unity (and the Unity
 Hub), and start Unity (or the Unity Hub) with environment variable
 `DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=1`.
 
-## Accidentally comitted a code city
+## Accidentally committed a code city
 
-This can happen, when you have not run the `generateHooks.{sh/bat}`
+This can happen when you have not run the `generateHooks.{sh/bat}`
 script after cloning.
 
 **Solution:** 
