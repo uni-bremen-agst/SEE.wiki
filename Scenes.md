@@ -2,20 +2,19 @@
 
 ## SEEStart
 
-The scene used to start SEE from within Unity.
-
-## ArchitectureLibrary
-
-This one might be outdated?
-
-## Empty
-
-An empty scene.
+The scene used to start SEE from within Unity. This scene allows to select the network 
+and environment (desktop/VR) settings and then will start the actual scene
+used for the "game". Normally, that would be _SEEReflexion_.
 
 ## SEEReflexion
 
-A fully furnished SEE scene including an implementation table, an architecture table and an evolution table.
+A fully furnished SEE scene including an implementation table, an architecture table, 
+an evolution table, and a dynamic execution table.
 
-## SEEWorld
+## Empty
 
-A simple scene with an architecture and an implementation table.
+An empty scene. It is needed for technical reasons.
+
+## ArchitectureLibrary
+
+This one was replaced by the office scenery and is meanwhile obsolete.
