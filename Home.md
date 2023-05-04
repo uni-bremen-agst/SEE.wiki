@@ -35,7 +35,7 @@
 
  * [Related Research](RelatedResearch)
 
-# Bachelor project (organizational information)
+# Bachelor Project (organizational information)
 
 * [Projekttagsinformationen](Projekttag)
 * [Plenum Beispielsablauf](Plenum)
