@@ -28,6 +28,13 @@ This list is by no means considered complete. Feel free to expand it.
 * The code is formatted using Visual studio's style. Use Ctrl-K F to
   format your code.
 
+* Do not use trailing whitespace at the end of a line. Trailing whitespace 
+  is unnecessary and is a source of potential merge conflicts and superflous 
+  code differences. There is a plug-in for visual studio that removes
+  trailing whitespace when a file is saved.
+
+* Use only `\n` for line endings.
+
 ## Visibility modifiers `public`, `internal`, `protected`, `private`
 
 * Whenever possible, declarations should be made `private`.
