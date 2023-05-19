@@ -30,7 +30,7 @@ This list is by no means considered complete. Feel free to expand it.
 
 * Do not use trailing whitespace at the end of a line. Trailing whitespace 
   is unnecessary and is a source of potential merge conflicts and superflous 
-  code differences. There is a plug-in for visual studio that removes
+  code differences. There is a plug-in for visual studio named [RemoveTrailingWhitespaces](https://marketplace.visualstudio.com/items?itemName=Predelnik.RemoveTrailingWhitespaces2019) that removes
   trailing whitespace when a file is saved.
 
 * Use only `\n` for line endings.
