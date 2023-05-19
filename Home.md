@@ -5,6 +5,7 @@
 * [Development Workflow](DevelopmentWorkflow)
 * [Project Structure / Architecture](ProjectStructure)
 * [Software Structure / Architecture](SoftwareStructure)
+* [Coding Style and Review Checklist](ReviewChecklist)
 * [CI / CD](CICD)
 * [Git / Development Workflow](Workflow)
 * [Building SEE Executables](Builds)
