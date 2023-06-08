@@ -1,4 +1,4 @@
-# Continuous Integration / Continuous Deployment Pipeline(s) in GitHub
+# Continuous Integration Pipeline in GitHub
 
 A CI is used to make sure that the SEE project can be built and certain
 quality criteria are met (dynamic tests and static checks) whenever
