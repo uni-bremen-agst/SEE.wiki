@@ -6,7 +6,7 @@
 * [Project Structure / Architecture](ProjectStructure)
 * [Software Structure / Architecture](SoftwareStructure)
 * [Coding Style and Review Checklist](ReviewChecklist)
-* [CI / CD](CICD)
+* [CI Pipeline](CI)
 * [Git / Development Workflow](Workflow)
 * [Building SEE Executables](Builds)
 * [Current Scenes](Scenes)
