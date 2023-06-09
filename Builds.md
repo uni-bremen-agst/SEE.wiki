@@ -36,4 +36,7 @@ A manual build can be triggered from the [Actions tab](https://github.com/uni-br
 For more information, see [this documentation page from GitHub](https://docs.github.com/en/actions/managing-workflow-runs/manually-running-a-workflow).
 
 ## Locally
-**TODO**
+1. Open SEE in the Unity Editor.
+2. Open "File->Build Settings".
+3. Choose your desired platform (Windows and Linux builds are supported).
+4. Click on "Build", and select the directory in which to build SEE.
