@@ -5,9 +5,8 @@ There are two main ways to create SEE executables:
 - by creating the build locally.
 
 ## Via CI (recommended)
-This is the recommended method due to its simplicity.
 Getting the latest `master` build is the easiest, since it is built automatically,
-otherwise refer to "Manual build" below.
+otherwise, refer to "Manual build" below.
 
 > _Note_: Builds will be deleted from GitHub 30 days after creation.
 
