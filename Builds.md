@@ -13,7 +13,7 @@ otherwise, refer to "Manual build" below.
 ### Latest `master`
 1. Go to the SEE [releases page](https://github.com/uni-bremen-agst/SEE/releases). The most recent release will be at the top.
    - Note that it may take 1–2 hours after merging a Pull Request for a new release to be created. 
-   - If commits are made directly on master (rather than via a PR), no release will be created. See 
+   - If commits are made directly on master (rather than via a PR), no release will be created. See "Manual build" below to find out how to create a build as an artifact in cases like that.
 2. Under the release whose build you want to retrieve, scroll down to "Assets" and download the build for your desired platform.
 
 ### Manual build
