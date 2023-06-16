@@ -1,22 +1,24 @@
 # Development Information 
 
+## Development Guidelines
 * [Initial Setup for Development](Setup)
 * [Onboarding of new Developers](Onboarding)
 * [Development Workflow](DevelopmentWorkflow)
-* [Project Structure / Architecture](ProjectStructure)
-* [Software Structure / Architecture](SoftwareStructure)
 * [Coding Style and Review Checklist](ReviewChecklist)
 * [CI Pipeline](CI)
 * [Git / Development Workflow](Workflow)
 * [Building SEE Executables](Builds)
+* [Troubleshooting Knowledge Base](Troubleshooting)
+
+## Technical Documentation
+* [Project Structure / Architecture](ProjectStructure)
+* [Software Structure / Architecture](SoftwareStructure)
 * [Current Scenes](Scenes)
 * [Creating a new scene](SceneCreation)
 * [Development Hints](DeveloperHints)
 * [Networking](Networking)
 * [Debugging](Debugging)
 * [GXL Format](GXL)
-* [Troubleshooting Knowledge Base](Troubleshooting)
-* [How to maintain this Wiki](WikiMaintenance)
 
 # Deployment Information
 
@@ -45,3 +47,4 @@
 # Miscellaneous
 
 * [Video Recording](VideoRecording)
+* [How to maintain this Wiki](WikiMaintenance)
