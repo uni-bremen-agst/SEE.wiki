@@ -16,7 +16,7 @@ This list is by no means considered complete. Feel free to expand it.
   whether or not a parameter may be null).
 * Every namespace must be documented. A namespace containing code
   developed by SEE must be under the root namespace `SEE` or one its
-  descendants. The pyhsical directory structure of code and the
+  descendants. The physical directory structure of code and the
   logical namespace structure must be the same. If there is a
   namespace `SEE.X.Y` there must be a file `Y.cs` in the directory
   `SEE.X.Y` that contains the declaration of the name space with an
