@@ -45,13 +45,16 @@ This list is by no means considered complete. Feel free to expand it.
   declared `internal`, unless, however, it is used by editor or test
   code which are in other assemblies.
 
-## Coding
+## Naming Conventions
 
 * Names must be meaningful. E.g. `tmp` is no meaningful name. An
   exception are loop-iteration variables, which may be named `i` or
   `j` etc.
 * Names must be in CamelCase.
-* Private fields must start with a lower-case letter, protected and public fields with upper-case letter.
+* Private fields must start with a lower-case letter, protected, internal and public fields with upper-case letter.
+
+## Coding
+
 * Explicit typing is always preferred. Names must not start with an
   underscore. Keyword `var` should be avoided. It may, however, be
   used to iterate on key/value pairs of dictionaries (not on keys or
