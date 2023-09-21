@@ -51,7 +51,7 @@ This list is by no means considered complete. Feel free to expand it.
   exception are loop-iteration variables, which may be named `i` or
   `j` etc.
 * Names must be in CamelCase.
-* Private fields must start with a lower-case letter, protected, internal and public fields with upper-case letter.
+* Private fields must start with a lower-case letter, protected, internal and public fields with upper-case letter. This holds for constant and readonly declarations, too.
 * The name of an interface must start with a capital I. The subsequent letter must upper case, too.
 
 ## Coding
