@@ -52,6 +52,7 @@ This list is by no means considered complete. Feel free to expand it.
   `j` etc.
 * Names must be in CamelCase.
 * Private fields must start with a lower-case letter, protected, internal and public fields with upper-case letter.
+* The name of an interface must start with a capital I. The subsequent letter must upper case, too.
 
 ## Coding
 
