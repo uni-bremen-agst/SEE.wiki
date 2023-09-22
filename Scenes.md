@@ -6,7 +6,7 @@ The scene used to start SEE from within Unity. This scene allows to select the n
 and environment (desktop/VR) settings and then will start the actual scene
 used for the "game". Normally, that would be _SEEReflexion_.
 
-## SEEReflexion
+## SEEWorld
 
 A fully furnished SEE scene including an implementation table, an architecture table, 
 an evolution table, and a dynamic execution table.
