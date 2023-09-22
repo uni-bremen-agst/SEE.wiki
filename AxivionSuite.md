@@ -2,7 +2,7 @@
 
 ## Certificate for the Axivion Dashboard Server
 
-Our Scene Axivion Dashboard Server uses an official, non-selfsigned CA certificate.
+Our Axivion Dashboard Server for SEE uses an official, non-selfsigned CA certificate.
 Hence, it should not be needed to install any CA certificate in your system's 
 certificate store (OS/browser, Java, Python) to trust the Axivion 
 Dashboard Server.
