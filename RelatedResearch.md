@@ -1,5 +1,9 @@
 # Our publications related to SEE
 
+## 2023
+* [Projektgruppe SEE, Bachelor project SEE (May 2023)](literature/SEE_Projektbericht_2023.pdf "Projektbericht Bachelorprojekt SEE
+2022/2023 (in German)")
+
 ## 2022
 * [Rainer Koschke, Marcel Steinbeck: City of Clones](literature/2022_IWSC_City_of_Clones.pdf "Rainer Koschke, Marcel Steinbeck: City of Clones")
 
