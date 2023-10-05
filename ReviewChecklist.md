@@ -47,10 +47,9 @@ This list is by no means considered complete. Feel free to expand it.
 
 ## Naming Conventions
 
-* Names must be meaningful. E.g. `tmp` is no meaningful name. An
-  exception are loop-iteration variables, which may be named `i` or
-  `j` etc.
-* Names must be in CamelCase.
+* You shall use the discard `_` for an unused parameter, if the parameter cannot be avoided (e.g., because the signature is dictated by Unity).
+* Names must be meaningful. E.g. `tmp` is no meaningful name. An exception are loop-iteration variables, which may be named `i` or `j` etc.
+* Names must be in CamelCase. Do not use `_` as a separator within an identifier.
 * Private fields must start with a lower-case letter, protected, internal and public fields with upper-case letter. This holds for constant and readonly declarations, too.
 * The name of an interface must start with a capital I. The subsequent letter must upper case, too.
 * Names of all kinds of methods (static, non-static) and properties must start with a capital letter.
