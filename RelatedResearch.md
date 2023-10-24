@@ -141,3 +141,5 @@
 
 * [Clinton Jefferey, "The City Metaphor in Software
   Visualization"](https://www.researchgate.net/publication/336310605_The_City_Metaphor_in_Software_Visualization)
+
+* [Johann Mortara, Philippe Collet, Anne-Marie Dery-Pinna. Visualization of Object-Oriented Software in a City Metaphor: Comprehending the Implemented Variability and its Technical Debt. Journal of Systems and Software](https://hal.science/hal-04247907/document)
