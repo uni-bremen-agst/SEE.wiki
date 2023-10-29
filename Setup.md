@@ -2,10 +2,25 @@
 
 ## Required Tools
 
-You need Unity version that is stated in Readme.md on our GitHub landing page and [Visual Studio Community Edition 2019](https://visualstudio.microsoft.com/de/downloads/) (Edition 2017 may work, too).
+You need Unity version that is stated in the README.md on our GitHub landing page and either [Visual Studio Community Edition 2019](https://visualstudio.microsoft.com/de/downloads/) (Edition 2017 may work, too) or [JetBrains Rider](https://www.jetbrains.com/rider/).
 We will generally use the latest minor version of Unity LTS. The exact minor version required may depend upon the branch.
 
 To be able to download Unity, you may need to [create a Unity account](https://store.unity.com/de#plans-individual) as a student or for personal use.
+
+## Cloning the repository
+
+Note that we use Git LFS to store large files and external plugins. These LFS files are stored at the University of Bremen's GitLab instance in a private repository, since we cannot host the (paid) external plugins on this public GitHub repository.
+
+To be able to clone SEE along with its LFS parts, set up your LFS Credentials for the [GitLab SEE-LFS repository](https://gitlab.informatik.uni-bremen.de/project-see/see-lfs):
+   * request access to the project if you cannot access it yet.
+   * if you have 2FA active: find your token under Preferences → Generate Access Token and save it somewhere.
+
+Then, you can clone the project:
+```bash
+git clone https://github.com/uni-bremen-agst/SEE
+```
+
+If you get asked for the GitLab LFS credentials, enter your GitLab username and password or access token.
 
 ## Developing on Windows
 
@@ -23,14 +38,7 @@ After installing Visual Studio, run `Visual Studio Installer` and press `Modify`
 
 If you are using Visual Studio as an editor, it is highly recommended to install the [RemoveTrailingWhitespaces](https://marketplace.visualstudio.com/items?itemName=Predelnik.RemoveTrailingWhitespaces2019) extension, which removes all trailing whitespace upon saving a file.
 
-
 Run `Unity Hub` and log in with your user credentials. If necessary, create a new account. Wait a few seconds until your Unity license was recognized or acquire a new one. Install the latest stable version of the Unity SDK. You'll find your installations at `Installs`. Deselect the module `Microsoft Visual Studio Community 2019` if Visual Studio is already installed (e.g. with Chocolatey as described above).
-
-Clone the repository:
-
-```bash
-git clone https://github.com/uni-bremen-agst/SEE
-```
 
 Add SEE to your projects (Unity Hub: `Projects` => `Add`). Close `Unity Hub` and run `Unity` (which again starts `Unity Hub`). Open the previously added project and wait until Unity finished its setup.
 
@@ -40,48 +48,34 @@ It's also recommended to run the `generateHook.bat` script in the root folder (s
 This will create a pre-commit hook which will warn you in case you try to commit any drawn code cities by mistake.
 
 ## Developing on Linux
-Building SEE was only tested on Kubuntu 22.04 (Ubuntu should be fine also).
 
 ### Required Tools
 
-This is largely similar to the [Required Tools](https://github.com/uni-bremen-agst/SEE/wiki/DeveloperInformation#required-tools) on Windows, with the three exceptions that:  
+This is pretty similar to the [Required Tools](https://github.com/uni-bremen-agst/SEE/wiki/DeveloperInformation#required-tools) on Windows.
+However, you also need the following dependencies:
 
-The following tools are required also:
-
-* ffmpeg codec
-This can be done by running 
+* FFMPEG
 ```
-apt install ubuntu-restricted-extras
-```
-* libssl-1.0
-Can be installed with:
-
-```bash
-  add-apt-repository ppa:rael-gc/rvm
-  apt-get update
-  apt install libssl1.0-dev
+apt install ubuntu-restricted-extras  # on Ubuntu
+pacman -S ffmpeg  # on Arch Linux
 ```
 * libvpx (technically optional, but can cause errors if missing)
 ```
-apt install libvpx
+apt install libvpx  # on Ubuntu
+pacman -S libvpx  # on Arch Linux
 ```
 
+The following exceptions to the Windows section also apply:
 1. Unity Hub must be installed as described in [this guide](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html) 
-2. The "Linux Build Support" module should be selected when installing Unity 2019.4.X LTS from Unity Hub. 
-3. Because Visual Studio Community Edition is not available, a different IDE should be used. [JetBrains Rider](https://www.jetbrains.com/rider/) is a usable alternative with many practical features (e.g. highlighting of performance critical sections) and compatability to Visual Studio projects, but it's only [free for students and faculty](https://www.jetbrains.com/community/education/#students). Another option would be to use [Visual Studio Code](https://code.visualstudio.com/), an open-source IDE which is probably closest to Visual Studio Community Edition, though it hasn't been tested for this guide.
+2. The "Linux Build Support" module should be selected when installing Unity from Unity Hub. 
+3. Because Visual Studio Community Edition is not available, a different IDE should be used. [JetBrains Rider](https://www.jetbrains.com/rider/) is a good alternative with many practical features (e.g. highlighting of performance critical sections) and compatibility to Visual Studio projects, but it's only [free for students and faculty](https://www.jetbrains.com/community/education/#students). Another option would be to use [Visual Studio Code](https://code.visualstudio.com/), an open-source IDE which is probably closest to Visual Studio Community Edition, though it hasn't been tested for this guide.
 
 #### Additional tools for Rider
-When using Rider you might need to install DotNet-Code and Mono
+When using Rider you might need to install DotNet Code and Mono
 ```bash
-apt install dotnet-sdk-6.0
+apt install dotnet-sdk-6.0 mono-devel  # On Ubuntu
+pacman -S dotnet-sdk mono  # On Arch Linux
 ```
-```
-sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 3FA7E0328081BFF6A14DA29AA6A19B38D3D831EF
-sudo echo "deb https://download.mono-project.com/repo/ubuntu stable-focal main" | sudo tee /etc/apt/sources.list.d/mono-official-stable.list
-sudo apt update
-sudo apt install mono-devel
-```
-
 
 ### Steps
 1. Install the correct Unity version as described in _Required Tools_. 
@@ -90,18 +84,24 @@ Note the path where Unity is installed by clicking on "Show in File Browser".
 2. Now it should already be possible to open and build the SEE project in Unity. 
 If the menu items appear too small, see _HiDPI scaling issues_.
 
-3. To now generate the C# project files, run the [generateCSProj.sh](https://gist.github.com/falko17/a35ebeb67d3197b9b4ce2724bcea3ef5) script while you'in the SEE root directory (This can take quite a bit of time).
+3. It's also recommended to run the `generateHook.sh` script in the root folder.
+This will create a pre-commit hook which will warn you in case you try to commit any drawn code cities by mistake.
+
+4. Finally, [Rider](https://www.jetbrains.com/rider/), [VSCode](http://code.visualstudio.com/) or a similar IDE should be installed.
+This IDE should then be registered within the Unity editor at "Edit => Preferences => External Tools => External Script Editor".
+
+If the IDE or Unity complains about missing `.csproj` files, see the section below.
+
+#### Generating C# project files
+> [!info]
+> This is only required if the normal setup steps above did not already lead to the IDE integration working correctly.
+
+To generate the C# project files, run the [generateCSProj.sh](https://gist.github.com/falko17/a35ebeb67d3197b9b4ce2724bcea3ef5) script while you'in the SEE root directory (this can take quite a bit of time).
 If Unity is not in the `PATH` (by default, it isn't), the script must be run with the environment variable `UNITY_PATH` set to its location:  
 ```bash
 UNITY_PATH=<unity> ./generateCSProj.sh
 ```
 Where `<unity>` is the path to the Unity executable, which can be found in the Unity Hub.
-
-4. It's also recommended to run the `generateHook.sh` script in the root folder.
-This will create a pre-commit hook which will warn you in case you try to commit any drawn code cities by mistake.
-
-5. Finally, [Rider](https://www.jetbrains.com/rider/), [VSCode](http://code.visualstudio.com/) or a similar IDE should be installed.
-This IDE should then be registered within the Unity editor at "Edit => Preferences => External Tools => External Script Editor".
 
 ### HiDPI scaling issues
 In case a 4K screen (or similar) is used, menu elements may be too tiny.
