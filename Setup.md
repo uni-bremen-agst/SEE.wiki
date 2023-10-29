@@ -93,7 +93,7 @@ This IDE should then be registered within the Unity editor at "Edit => Preferenc
 If the IDE or Unity complains about missing `.csproj` files, see the section below.
 
 #### Generating C# project files
-> [!info]
+> [!NOTE]
 > This is only required if the normal setup steps above did not already lead to the IDE integration working correctly.
 
 To generate the C# project files, run the [generateCSProj.sh](https://gist.github.com/falko17/a35ebeb67d3197b9b4ce2724bcea3ef5) script while you'in the SEE root directory (this can take quite a bit of time).
