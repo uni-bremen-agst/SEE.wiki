@@ -7,7 +7,7 @@
 
 ### What should my commit message be?
 
-### There are automatic changes by Unity. Which files should I commit?
+### There are automatic changes by Unity (e.g., meta files). Which files should I commit?
 
 ## Rebases
 
