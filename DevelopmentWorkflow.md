@@ -10,9 +10,9 @@ we follow the following development steps:
    branch must reflect its purpose. The number of the issue must be prepended to the name 
    of the branch separated by a dash. For instance, if the branch was named _FooBar_ 
    implementing the change request _#100_, the name should be _100-FooBar_.
-4. D makes her/his changes. Each commit on this branch must have a meaningful description 
+4. D makes her/his changes. Each commit on this branch must have a meaningful (English) commit message 
    and refer to the issue number in the syntax #N, where N is the number of the issue.
-   There are many useful hints on what constitues a good and meaningful commit message,
+   There are many useful hints on what constitutes a good and meaningful commit message,
    e.g., [here](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53)
    or [here](https://opensource.com/article/22/12/git-commit-message). In essence, a good
    commit message is a summary of the changes made (what) and the rationale for the change (why).
