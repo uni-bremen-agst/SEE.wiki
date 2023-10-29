@@ -6,7 +6,7 @@
 * [Development Workflow](DevelopmentWorkflow)
 * [Coding Style and Review Checklist](ReviewChecklist)
 * [CI Pipeline](CI)
-* [Git FAQ](GitFAQ)
+* [Git FAQ](Git-FAQ)
 * [Building SEE Executables](Builds)
 * [Troubleshooting Knowledge Base](Troubleshooting)
 
