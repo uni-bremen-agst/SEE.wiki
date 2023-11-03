@@ -19,6 +19,7 @@
 * [Networking](Networking)
 * [Debugging](Debugging)
 * [GXL Format](GXL)
+* [Using Icons](Icons)
 
 # Deployment Information
 
