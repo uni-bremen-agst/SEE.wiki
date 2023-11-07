@@ -82,7 +82,7 @@ An exception to this rule may be very small components, e.g., a single
 file. The original source and license must be made explicit in this
 file.
 
-All third-party components should be contained in folder Assets at top
+All third-party components should be contained in folder Assets/Plugins at top
 level. To ease later integrations of updates of these third-party
 components, changes to the imported code should be kept to a minimum.
 
