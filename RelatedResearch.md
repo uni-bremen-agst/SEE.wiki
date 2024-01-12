@@ -3,6 +3,7 @@
 ## 2023
 * [Projektgruppe SEE, Bachelor project SEE (May 2023)](literature/SEE_Projektbericht_2023.pdf "Projektbericht Bachelorprojekt SEE
 2022/2023 (in German)")
+* [William Behnke, Hannes Lennart Kuß: Collaborative software visualization with SEE](literature/WSRE_2023.pdf "William Behnke, Hannes Lennart Kuß: Collaborative software visualization with SEE")
 
 ## 2022
 * [Rainer Koschke, Marcel Steinbeck: City of Clones](literature/2022_IWSC_City_of_Clones.pdf "Rainer Koschke, Marcel Steinbeck: City of Clones")
