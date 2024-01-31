@@ -62,28 +62,6 @@ This action can be created, sent to the server and every client and executed by 
 new HelloWorldAction().Execute(null);
 ```
 
-## Local Programming and Testing
-
-For testing and development on Windows, it is recommended to start the server via the Unity Editor and connect a client via the built game as follows:
-
-- Open the project in the Unity Editor
-- Find ``Network``-GameObject, disable ``Use in Offline Mode`` and ``Host Server``, enter one of the local IP-Addresses of the ``Infos``-panel into ``Remote-IP-Address`` (e.g. 192.168.178.22) and enter ``Remote Server Port`` (e.g. 55555)
-- Open Build Settings (Ctrl+Shift+B)
-- Select ``Architecture`` ``x86_64`` and disable the other checkbox-options
-- Click the ``Build``-button and select folder (e.g. SEE/build)
-- Find ``Network``-GameObject, enable ``Host Server`` and enter ``Local Server Port`` (again e.g. 55555). The port must be equivalent to the previously used port.
-- Click the ``Play``-button in the editor to start the server
-- Find and execute the previously built game out of folder directly (again e.g. SEE/build/SEECity.exe), which should automatically connect to the server (check ``Console`` output in the Unity Editor)
-
-Always make sure, that the firewall allows the Unity Editor to start the server as follows:
-
-- Open ``Windows Defender Firewall mit erweiterter Sicherheit``
-- Select ``Eingehende Regeln``
-- Find the Unity Editor (e.g. Unity 2019.4.17f1 Editor) entries (there should be two)
-- Delete the entry with the red blocking symbol
-- Double-click the entry with with green tick symbol
-- Select ``Erweitert`` and enable ``Domäne``, ``Privat`` and ``Öffentlich``
-
 ## Dependencies
 
 - General networking: [NetworkComms.Net](https://www.networkcomms.net/)
