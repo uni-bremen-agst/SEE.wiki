@@ -24,6 +24,20 @@ The IPv4 address and the ports of the server can be configured under _Settings_.
    2. _Dissonance_ is a peer-to-peer voice chat system that routes the voice signal only between this server and its clients. It our recommended choice if a voice chat should be available.
    3. _Vivox_ is a voice chat system provided by Unity. The voice signal will be routed through a Unity server. To learn more about Vivox, see [here](https://unity.com/products/vivox).
 
+## Non-Local Networking
+
+If you execute SEE on different machines that are connected via Internet, you might need to configure your firewall.
+
+Always make sure, that the firewall of Windows allows the Unity Editor to start the server as follows:
+
+- Open ``Windows Defender Firewall with Advanced Security`` (German: ``Windows Defender Firewall mit erweiterter Sicherheit``).
+- Select ``Inbound Rules`` (German: ``Eingehende Regeln``).
+- Find the Unity Editor (e.g. Unity 2022.3.18f1 Editor) entries (there should be two).
+- Delete the entry with the red blocking symbol.
+- Double-click the entry with with green tick symbol.
+- Select ``Advanced`` (German: ``Erweitert``) and enable `Domain``, ``Private`` and ``Public`` (German: ``Domäne``, ``Privat`` and ``Öffentlich``).
+- Apply your settings.
+
 # Configuring a code city
 
 ## Retrieving the available node metrics of a graph
