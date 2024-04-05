@@ -22,6 +22,22 @@ git clone https://github.com/uni-bremen-agst/SEE
 
 If you get asked for the GitLab LFS credentials, enter your GitLab username and password or access token.
 
+Once you cloned the project successfully, the first thing you should do is to install our git hooks as follows:
+
+On Linux run (at the root of the cloned repository):
+
+```bash
+./generateHook.sh
+```
+
+On Windows run:
+
+```bat
+./generateHook.bat
+```
+
+Unfortunately, this can't be automated (for security reasons) and hence has to be done manually.
+
 ## Developing on Windows
 
 You can install the required tools with the Windows package manager [Chocolatey](https://chocolatey.org):
