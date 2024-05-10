@@ -38,6 +38,12 @@ On Windows run:
 
 Unfortunately, this can't be automated (for security reasons) and hence has to be done manually.
 
+If you ask git for a diff relating to files hosted on Git LFS, you will only see the LFS pointer. If you want to see the real difference, configure git as follows:
+
+```bash
+git config diff.lfs.textconv cat
+```
+
 ## Developing on Windows
 
 You can install the required tools with the Windows package manager [Chocolatey](https://chocolatey.org):
