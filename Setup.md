@@ -125,6 +125,14 @@ UNITY_PATH=<unity> ./generateCSProj.sh
 ```
 Where `<unity>` is the path to the Unity executable, which can be found in the Unity Hub.
 
+### Hot Reload Plugin
+
+The [Hot Reload Plugin](https://hotreload.net/) allows you to modify code while the game is running (except for fields and for members inside generic classes).
+
+Settings should be set to the following (the settings window opens automatically the first time):
+
+[[/images/HotReloadSettings.png|Settings for Hot Reload Plugin]]
+
 ### HiDPI scaling issues
 In case a 4K screen (or similar) is used, menu elements may be too tiny.
 In this case the scaling must be adjusted by running Unity from the console as follows (where `<unity>` is the path to the Unity executable and `<SEE>` is the path to the SEE project):  
