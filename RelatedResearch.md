@@ -1,5 +1,10 @@
 # Our publications related to SEE
 
+## 2024
+
+
+* [Thorsten Friedewold and Simon Leykum: Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus](literature/BA_Friedewold_Leykum.pdf "Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus")
+
 ## 2023
 * [Projektgruppe SEE, Bachelor project SEE (May 2023)](literature/SEE_Projektbericht_2023.pdf "Projektbericht Bachelorprojekt SEE
 2022/2023 (in German)")
