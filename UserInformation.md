@@ -35,7 +35,7 @@ Always make sure, that the firewall of Windows allows the Unity Editor to start 
 - Find the Unity Editor (e.g. Unity 2022.3.18f1 Editor) entries (there should be two).
 - Delete the entry with the red blocking symbol.
 - Double-click the entry with with green tick symbol.
-- Select ``Advanced`` (German: ``Erweitert``) and enable `Domain``, ``Private`` and ``Public`` (German: ``Domäne``, ``Privat`` and ``Öffentlich``).
+- Select ``Advanced`` (German: ``Erweitert``) and enable ``Domain``, ``Private`` and ``Public`` (German: ``Domäne``, ``Privat`` and ``Öffentlich``).
 - Apply your settings.
 
 If you start SEE from the Unity Editor, you might also need to set the toggle _Allow Remote Connections_ in the component _Unity Transport_ of the _NetworkManager_ game object in the _SEEStart_ scene and enter the server IP in the field _Override Bind IP (optional)_ below with the same server IP you provide in the _Address_ field.
