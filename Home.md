@@ -20,6 +20,7 @@
 * [Debugging](Debugging)
 * [GXL Format](GXL)
 * [Using Icons](Icons)
+* [Animations](Animations)
 
 # Deployment Information
 
