@@ -51,7 +51,7 @@ Here's a step-by-step rundown of how to do an interactive rebase (i.e., to chang
 4. Save the file and exit. The rebase will start now.
 5. The commits will be re-applied one after another. 
    - For **reworded or squashed** commits, you will be asked for a new commit message, after which the rebase will continue.
-   - For **edited** commits, you will be dropped into the terminal with a message that you can now change the commit. To actually change it, run **`git reset --soft HEAD~1`**, and all changes of that commit will be changed. Do your changes now. Once you are done, add and commit your changes like you'd usually do, entering a commit message for this newly edited commit. Then, do `git rebase --continue` to continue the rebase.
+   - For **edited** commits, you will be dropped into the terminal with a message that you can now change the commit. To actually change it, run **`git reset --soft HEAD~1`**, and you will drop into a state where all changes are added, but not yet committed. Do your modifications now, i.e., edit the changes how you want. Once you are done, add and commit your changes like you'd usually do, entering a commit message for this newly edited commit. Then, do `git rebase --continue` to continue the rebase.
    - If you get merge conflicts, resolve them with `git mergetool`, then do `git rebase --continue`.
    - To abort an active rebase at any point, do `git rebase --abort`.
 6. When the rebase is done, `git status` should yield a message at the top like "Your branch and 'origin/your-branch' have diverged,
