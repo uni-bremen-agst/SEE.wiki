@@ -68,8 +68,13 @@ The actual explanation is still a **TODO**, but to alleviate this problem, do `g
 ### What is LFS, how does it work?
 **TODO**
 
-### How do I add a large file / an external plugin to LFS?
-**TODO**
+### How do I add a large file / a directory / an external plugin to LFS?
+For the sake of this example, let's say your path you want in LFS is `Assets/Plugins/SomePlugin`.
+
+1. Make sure your path isn't yet added to LFS by checking the `.gitattributes` file for it.
+2. Do `git lfs track "Assets/Plugins/SomePlugin/**"`. Note that both the `**` and the quotes are important.
+3. Verify that `.gitattributes` has been changed and contains the new directory. (Additional changes may have happened due to `git lfs track`, such as the files having been replaced with LFS pointer files.)
+4. `git add` both `.gitattributes` and `Assets/Plugins/SomePlugin`. NOTE: If these files were already committed before now (i.e., before they were added to LFS), you will need to use `git add --renormalize` instead of the normal `git add`. Then, commit your changes.
 
 ### The git diff is unhelpful, it doesn't show the file contents. How do I fix this?
 When looking at a `git diff` (e.g., when resolving merge conflicts) of an LFS file, it may be the case that
