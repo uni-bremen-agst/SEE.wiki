@@ -76,6 +76,9 @@ For the sake of this example, let's say your path you want in LFS is `Assets/Plu
 3. Verify that `.gitattributes` has been changed and contains the new directory. (Additional changes may have happened due to `git lfs track`, such as the files having been replaced with LFS pointer files.)
 4. `git add` both `.gitattributes` and `Assets/Plugins/SomePlugin`. NOTE: If these files were already committed before now (i.e., before they were added to LFS), you will need to use `git add --renormalize` instead of the normal `git add`. Then, commit your changes.
 
+### How do I remove a file from Git LFS?
+You can use `git lfs untrack "SomePath"`, where `SomePath` is an exact path from `.gitattributes`. After that, you'll need to do `git add --renormalize "SomePath"` to remove currently tracked files from LFS and replace pointer files with actual file contents.
+
 ### The git diff is unhelpful, it doesn't show the file contents. How do I fix this?
 When looking at a `git diff` (e.g., when resolving merge conflicts) of an LFS file, it may be the case that
 rather than displaying the contents of the file, the LFS metadata file is compared
