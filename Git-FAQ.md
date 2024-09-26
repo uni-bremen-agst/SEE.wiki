@@ -74,8 +74,10 @@ and have X and Y different commits each", where X and Y are some numbers. This i
 
 And that should be it! If you did something wrong and overwrote the remote history, losing some commit/changes, there may still be hope—refer to "I lost a commit" above.
 
-### Why am I getting so many merge conflicts in a rebase?
-The actual explanation is still a **TODO**, but to alleviate this problem, do `git config --global rerere.enabled true` followed by `git config --global rerere.autoupdate true` (remove the `--global` if you only want to do this for the current repo). `rerere` is a mechanism in git that keeps track of already-resolved conflicts and how you resolved them, and then re-applies them if it encounters them again.
+### Why am I getting so many merge conflicts in a rebase (as compared to a merge)?
+The reason for this is that in a rebase, each commit is applied individually, which means that conflict resolutions applied for one commit might come up in future commits again if the same region of code has been changed once more. In a merge conflict, all of these changes would be combined and applied at once, so it does not suffer from the same problem.
+
+To alleviate this, you can do `git config --global rerere.enabled true` followed by `git config --global rerere.autoupdate true` (remove the `--global` if you only want to do this for the current repo). `rerere` is a mechanism in git that keeps track of already-resolved conflicts and how you resolved them, and then re-applies them if it encounters them again.
 
 ## LFS
 
