@@ -1,13 +1,27 @@
-> [!note]
-> Work in progress! Still very incomplete.
-
 ## General
 
 ### What should my commit message be?
-**TODO**
+We have no convention for this in SEE yet. However, there are a few rules that should be followed nonetheless:
+- The commit message should be a meaningful description of the changes. (Not something like "fix bug", "some changes".)
+- If the commit relates to a particular issue, include the issue number as a hashtag, for example, #123.
+   - If the commit completely **resolves or fixes** an issue, you should put a [closing keyword](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue#linking-a-pull-request-to-an-issue-using-a-keyword) in front of the issue number (e.g., `fix #123`). That way, the issue will automatically be closed once the commit is merged into master.
+- The first line of the commit message must not be longer than 72 characters, otherwise Git clients (including GitHub) won't display the full message.
+   - If there are additional details you wish to include, enter them in the body of the commit message, that is, leave an empty line after the title, then add the rest of the message in the lines below. The commit body is subject to the same 72 character limit.
+- The commit message should be in the imperative. For example, it should be `Implement better code windows` instead of `Implemented better code windows`.
+
+Example for a good commit message:
+```
+Fix GraphProviders freezing SEE (closes #738)
+
+The freezing was caused by the graph loading and drawing taking place on the main thread.
+To resolve this, these parts of the code have been made asynchronous, meaning that the operations
+are spread across multiple frames of the event loop, which allows the UI to keep running.
+```
 
 ### There are automatic changes by Unity (e.g., meta files). Which files should I commit?
-**TODO**
+- `.meta` files should be committed. 
+- Scenes (`.unity` files in `Assets/Scenes`) should generally only be committed if it is absolutely necessary, since merge conflicts are hard to resolve here. If you do have to commit them, make sure they do not contain rendered code cities! If you've installed the git hooks using `./generateHooks.{sh,bat}` (see [Setup](Setup)), this will be checked automatically when committing scene files.
+- In general, files that should not be committed are already in the `.gitignore`. However, if you are unsure, just ask in the Mattermost #Entwicklung channel.
 
 ### I lost a commit / I messed up during a rebase and my work is lost / how do I go back to an earlier state?
 Assuming you've accidentally overwritten/deleted a branch or commit, and can't just use a combination of `git log/branch/checkout` to get back to an earlier state, there's still one tool that can help in some cases: `git reflog`.
@@ -66,7 +80,11 @@ The actual explanation is still a **TODO**, but to alleviate this problem, do `g
 ## LFS
 
 ### What is LFS, how does it work?
-**TODO**
+Normal Git is not equipped to handle large files/directories (>10MB) very well. SEE has several large components like these, which would usually slow the Git repository down a lot. To solve this, [Git LFS](https://git-lfs.com/) exists—it puts the large files into a separate LFS repository that's made to handle large files well, and then stores *pointers* to these large files in the normal Git repository. The Git LFS client then resolves these pointers to the actual files at checkout by downloading from the LFS repo.
+ 
+In the case of SEE, this solves another big problem: We would like for SEE to be open-source (and hence, public), but due to the way Unity works, we also need to include external plugins in the repository. Some of these plugins are paid and should not be available publicly. Since most of the plugins are pretty large, we solve this by putting those external plugins in LFS as well, and then making the LFS repository private. As a result, our LFS repository lives at the [University of Bremen's GitLab](https://gitlab.informatik.uni-bremen.de/project-see/see-lfs), for which you need a University account.
+
+![image](https://git-lfs.com/images/graphic.gif)
 
 ### How do I add a large file / a directory / an external plugin to LFS?
 For the sake of this example, let's say your path you want in LFS is `Assets/Plugins/SomePlugin`.
@@ -77,7 +95,16 @@ For the sake of this example, let's say your path you want in LFS is `Assets/Plu
 4. `git add` both `.gitattributes` and `Assets/Plugins/SomePlugin`. NOTE: If these files were already committed before now (i.e., before they were added to LFS), you will need to use `git add --renormalize` instead of the normal `git add`. Then, commit your changes.
 
 ### How do I remove a file from Git LFS?
-You can use `git lfs untrack "SomePath"`, where `SomePath` is an exact path from `.gitattributes`. After that, you'll need to do `git add --renormalize "SomePath"` to remove currently tracked files from LFS and replace pointer files with actual file contents.
+You can use `git lfs untrack "Assets/Plugins/SomePlugin/**"`, where the path needs to be an exact path from `.gitattributes`. After that, you'll need to do `git add --renormalize "Assets/Plugins/SomePlugin/**"` to remove currently tracked files from LFS and replace pointer files with actual file contents. Also, don't forget to add the changed `.gitattributes`.
+
+### Which files should be added to LFS?
+As a rule of thumb, the following should be added to LFS:
+- Parts of SEE that should not be available publicly (e.g., external paid plugins)
+- Files that are bigger than 10 MB
+- Additions that are, taken together, bigger than 50 MB
+   - "Additions" here refer to the additions within a single pull request.
+
+However, these are just rough guidelines and not exact rules, so exercise your own judgement.
 
 ### The git diff is unhelpful, it doesn't show the file contents. How do I fix this?
 When looking at a `git diff` (e.g., when resolving merge conflicts) of an LFS file, it may be the case that
@@ -92,8 +119,15 @@ git config diff.lfs.textconv cat
 ## Troubleshooting
 
 ### Possible GitScripts errors / CI fails
-Refer to "I need to change the commit history" above to change offending commits.
-**TODO: Detailed explanation per kind of possible error (e.g., LFS)**
+If the CI fails, please take a look at its output. Especially in the case of a failing static check or a failing GitScripts check, there's usually a detailed error message explaining what went wrong. You can also run the GitScripts checks locally using `CI=1 ./GitScripts/run_all`.
+
+Note that for some errors, you will need to rebase your branch. For example, if you accidentally committed files belonging in LFS (i.e., very big files, or copyrighted files), it's not merely enough to move them to LFS in a new commit, you will also need to rewrite the history to completely purge them from the public repository. Refer to "I need to change the commit history" above to change offending commits.
 
 ### Possible LFS trouble
-**TODO**
+Unfortunately, LFS can sometimes be a bit brittle. LFS errors are usually mentioned in `git status`, but to go absolutely sure, you can run `git lfs fsck`—if this doesn't complain about anything, LFS works perfectly fine. Otherwise, some common errors may be smudge errors, "Encountered file(s) that should have been pointers, but weren't", etc.
+
+There's a few strategies for solving these, listed in order of ease:
+- If there are "broken" files listed (e.g., ones that should be pointers but aren't), this means that LFS expected them to be pointer files, but in reality they are either the actual file or an invalid pointer. To fix this, try running `git add --renormalize <files>`, where `<files>` is a space-separated list of all affected files.
+- If this doesn't work, make sure your changes are saved somewhere first, because this hacky fix will reset your repository to the state of the remote repository. Once you've made a backup of your changes, follow [these steps](https://stackoverflow.com/a/54804224), then reapply your changes.
+- Finally, if all else fails, clone a fresh copy of SEE. It's annoying, but it works [and is usually faster than trying ten weird hyper-specific Git commands in a row that all don't work.](https://xkcd.com/1597/)
+   - If this *still* doesn't fix your issue, there's either a problem with the GitLab server, your access to the server, or, worst of all, a Git LFS error has been merged into the master branch. In any case, please ask for help on the Mattermost's #Entwicklung channel.
