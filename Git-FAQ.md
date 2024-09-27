@@ -13,9 +13,10 @@ Example for a good commit message:
 ```
 Fix GraphProviders freezing SEE (closes #738)
 
-The freezing was caused by the graph loading and drawing taking place on the main thread.
-To resolve this, these parts of the code have been made asynchronous, meaning that the operations
-are spread across multiple frames of the event loop, which allows the UI to keep running.
+The freezing was caused by the graph loading and drawing taking place
+on the main thread. To resolve this, these parts of the code have been
+made asynchronous, meaning that the operations are spread across
+multiple frames of the event loop, which allows the UI to keep running.
 ```
 
 ### There are automatic changes by Unity (e.g., meta files). Which files should I commit?
@@ -36,6 +37,8 @@ A merge creates a special *merge commit* that combines remote changes into the l
 A rebase takes the current commits, and re-applies them (aka, rebases them) *on top of* the remote commits (advantage: clean history, disadvantage: needs a force push).
 In addition to the points mentioned above, a rebase has one more advantage in that it can, as opposed to a merge commit, *rewrite* the history. This means that commits can be dropped, squashed, changed, and so on—in a merge, all changes would still be present in the history and could not be removed, which is bad if you committed something you didn't want to commit.
 
+However, an important caveat to rebases is that (unless you've just rebased local, unpushed commits) they need a force push (`git push --force-with-lease`), which is a dangerous operation, as it forcefully overwrites the remote branch—you should only do this if 1) it is absolutely necessary, and 2) you are the only person working on this branch!
+
 Read this article for some nice diagrams and a more detailed explanation: https://www.atlassian.com/git/tutorials/merging-vs-rebasing
 
 ### I've pushed something I didn't want to / I need to change the commit history / I need to edit older commits.
@@ -44,9 +47,9 @@ To do any of these, you need to do an *interactive rebase*. This can be a bit da
 ### How do I rebase a branch?
 
 > [!CAUTION]
-> A rebase can mess up unpushed changes, so push your changes first. Even more important, a rebase *followed by a force push* can even mess up remote/pushed changes! Please only do a force push if you are 1) certain that your local state is right and complete, and 2) nobody else works on this branch right now.
+> A rebase can mess up unpushed changes, so push your changes first. Even more important, a rebase *followed by a force push* can even mess up remote/pushed changes! Please only do a force push if you are 1) certain that your local state is right and complete, and 2) nobody else works on this branch right now. Additionally, if you do need to force push, **never** use `git push --force` to do it, only ever `git push --force-with-lease` (the latter command stops the rewrite if someone else pushed new changes to the branch)!
 
-Warnings like the above probably don't help with the trepidation around rebases, but it is important to keep this in mind—only do a force push if you are sure you want to overwrite the remote branch.
+Warnings like the above probably don't help with the trepidation around rebases, but it is important to keep this in mind—only do a force push if you are sure you want to overwrite the remote branch. Additionally, if you only need to rewrite *local* (i.e., unpushed) commits, you can do a rebase without needing to force push at all.
 
 By the way, to get a more detailed explanation around how to do rebases, there's a [short introduction here](https://git-scm.com/docs/git-rebase#_interactive_mode) and a [more detailed one here](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History).
 
@@ -97,7 +100,11 @@ For the sake of this example, let's say your path you want in LFS is `Assets/Plu
 4. `git add` both `.gitattributes` and `Assets/Plugins/SomePlugin`. NOTE: If these files were already committed before now (i.e., before they were added to LFS), you will need to use `git add --renormalize` instead of the normal `git add`. Then, commit your changes.
 
 ### How do I remove a file from Git LFS?
-You can use `git lfs untrack "Assets/Plugins/SomePlugin/**"`, where the path needs to be an exact path from `.gitattributes`. After that, you'll need to do `git add --renormalize "Assets/Plugins/SomePlugin/**"` to remove currently tracked files from LFS and replace pointer files with actual file contents. Also, don't forget to add the changed `.gitattributes`.
+We need to distinguish two cases here:
+- You want to move an element from Git LFS into the normal Git repository.
+   - To do this, you can use `git lfs untrack "Assets/Plugins/SomePlugin/**"`, where the path needs to be an exact path from `.gitattributes`. After that, you'll need to do `git add --renormalize "Assets/Plugins/SomePlugin/**"` to remove currently tracked files from LFS and replace pointer files with actual file contents. Also, don't forget to add the changed `.gitattributes`.
+- You want to completely remove an element that's currently tracked in LFS from the repository.
+   - You should be able to do this just like you'd remove a normal Git file/directory: Just do `git rm -r "Assets/Plugin/SomePlugin"`.
 
 ### Which files should be added to LFS?
 As a rule of thumb, the following should be added to LFS:
