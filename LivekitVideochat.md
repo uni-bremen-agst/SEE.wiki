@@ -1,4 +1,4 @@
-# Setting up servers for the Livekit video chat
+# How to set up servers for the Livekit video chat
 
 This guide covers how to set up two servers needed for the new video chat system:
 
