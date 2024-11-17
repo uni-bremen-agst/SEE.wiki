@@ -1,8 +1,6 @@
 # Our publications related to SEE
 
 ## 2023
-* [Projektgruppe SEE, Bachelor project SEE (May 2023)](literature/SEE_Projektbericht_2023.pdf "Projektbericht Bachelorprojekt SEE
-2022/2023 (in German)")
 * [William Behnke, Hannes Lennart Kuß: Collaborative software visualization with SEE](literature/WSRE_2023.pdf "William Behnke, Hannes Lennart Kuß: Collaborative software visualization with SEE")
 
 ## 2022
@@ -23,6 +21,11 @@
 
 * [Michel Krause: Integration eines interaktiven Whiteboards (Drawable) für SEE](literature/MA_Michel_Krause.pdf "Integration eines interaktiven
 Whiteboards (Drawable) für SEE")
+
+
+## 2023
+* [Projektgruppe SEE, Bachelor project SEE (May 2023)](literature/SEE_Projektbericht_2023.pdf "Projektbericht Bachelorprojekt SEE
+2022/2023 (in German)")
 
 ## 2022
 
