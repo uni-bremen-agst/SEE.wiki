@@ -33,11 +33,25 @@ docker compose up
 
 To set up a Livekit server on your local machine, follow the official guide provided here: [Livekit Server Setup Guide](https://docs.livekit.io/home/self-hosting/server-setup/).
 
-1. Install Livekit Server on Linux with:
+### Install Livekit Server
+
+#### Linux
+
+You can download the LiveKit Server on Linux as follows:
 ```
 curl -sSL https://get.livekit.io | bash
 ```
-2. You can start LiveKit in development mode by running:
+
+#### Windows
+
+You can download the LiveKit Server [here](https://github.com/livekit/livekit/releases/latest),
+choosing between the ARM or AMD. Your system architecture can be found in Windows under _Settings => System => About => Device Specification => System type_.
+
+Unpack the downloaded ZIP archive and copy the exectuable `livekit-server` contained therein wherever you want.
+
+### Start LiveKit Server
+
+You can start LiveKit in development mode by running:
 ```
 livekit-server --dev
 ```
