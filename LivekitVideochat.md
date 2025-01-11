@@ -62,7 +62,7 @@ You’ll need a Node.js server to generate tokens for clients to join rooms on t
 
 > **Note:** For more detailed information, you can refer to the official documentation on generating tokens here: [Livekit Token Generation Guide](https://docs.livekit.io/home/server/generating-tokens/).
 
-1. Install Node.js and npm
+1. [Install Node.js and npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 2. Create a new directory for the Node.js server:
 ```
 mkdir livekit-token-server
@@ -106,14 +106,23 @@ app.listen(port, () => {
   console.log(`Server listening on port ${port}`);
 });
 ```
-6. Create the .env file:
+6. Set the necessary environment variables:
+
+On Linux:
 ```shell=
-LIVEKIT_API_KEY=devkey
-LIVEKIT_API_SECRET=secret
+export LIVEKIT_API_KEY=devkey
+export LIVEKIT_API_SECRET=secret
 ```
+
+On Windows:
+
+```bat=
+set "LIVEKIT_API_KEY=devkey"
+set "LIVEKIT_API_SECRET=secret"
+```
+
 7. Run the Node.js server:
 ```shell
-source .env
 node server.js
 ```
 
