@@ -77,8 +77,8 @@ npm init -y
 npm install express dotenv
 npm install livekit-server-sdk --save
 ```
-5. Create the server.js file:
-In the root directory, create a server.js file with the following content:
+5. Create the server.mjs file:
+In the root directory, create a server.mjs file with the following content (mind the file extension `.mjs`; if you are using `.js` you might get a complain about a syntax error when you execute this file as described in the section below):
 ```javascript=
 import express from 'express';
 import { AccessToken } from 'livekit-server-sdk';
@@ -123,7 +123,7 @@ set "LIVEKIT_API_SECRET=secret"
 
 7. Run the Node.js server:
 ```shell
-node server.js
+node server.mjs
 ```
 
 ## Test your servers
