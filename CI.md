@@ -33,8 +33,21 @@ The following jobs are run when the pipeline is started (in parallel, if possibl
 * run the editmode tests (no Unity UI needed) (`test`)
 * setup build targets for the next step (`setup_build_targets`)
 * create builds (`build`)
+   * This step can also be [triggered manually](Builds).
 
 For all of these, the cloning step is kept in a separate repository to be reusable across jobs: https://github.com/uni-bremen-agst/clone-see-action.
+
+## `/.github/workflow/activation.yml`
+We shouldn't need to run this task, its purpose is to retrieve an activation file for Unity so we can actually run it, but this only needed to be done once.
+
+## `/.github/workflow/axivion.yml`
+This runs the Axivion CI to update the data about SEE in the Axivion Dashboard. It is only run on merges into master.
+
+## `/.github/workflow/remove-artifacts.yml`
+This workflow is triggered every Monday on 4 AM.
+It does two things:
+1. It cleans up older artifacts that are stored on GitHub. This is to avoid SEE builds (which are quite large) taking up too much space as CI artifacts.
+2. It cleans old caches (see "Local Cache") if there are more than four entries.
 
 ## Runner setup
 There are some tasks for which we use GitHub-provided runners (such as the static checks), since they don't need to fully clone SEE. For every task that does need to fully clone SEE, we use `sts5`, since the LFS clone is much faster due to it being in the same network as the GitLab server.
@@ -46,3 +59,4 @@ As mentioned above, the CI pipeline currently only works if everything is run on
 One reason for this is that we've configured a local cache—after Unity has generated the `Library` folder, it is copied to a cache on sts5.
 If that cache exists at the start of a job (the cache is keyed per Unity version), it will be copied over first, which greatly speeds up the runtime.
 The cache is kept under `/local/users/falko1/.actions-cache`, and the oldest cache entry will be cleared every Monday if there are more than four entries.
+As of now (2025-01-15), each cache entry (and also each runner directory) takes up about 50 GB.
