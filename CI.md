@@ -59,4 +59,4 @@ As mentioned above, the CI pipeline currently only works if everything is run on
 One reason for this is that we've configured a local cache—after Unity has generated the `Library` folder, it is copied to a cache on sts5.
 If that cache exists at the start of a job (the cache is keyed per Unity version), it will be copied over first, which greatly speeds up the runtime.
 The cache is kept under `/local/users/falko1/.actions-cache`, and the oldest cache entry will be cleared every Monday if there are more than four entries.
-As of now (2025-01-15), each cache entry (and also each runner directory) takes up about 50 GB.
+As of now (2025-01-15), each cache entry takes up about 25 GB.
