@@ -52,7 +52,7 @@ This list is by no means considered complete. Feel free to expand it.
 * Names must be in CamelCase. Do not use `_` as a separator within an identifier.
 * Private fields must start with a lower-case letter, protected, internal and public fields with upper-case letter. This holds for constant and readonly declarations, too.
 * The name of an interface must start with a capital I. The subsequent letter must upper case, too.
-* Names of all kinds of methods (static, non-static) and properties must start with a capital letter.
+* Names of all kinds of methods (static, non-static, including local functions) and properties must start with a capital letter (i.e., must conform to PascalCase).
 
 ## Coding
 
