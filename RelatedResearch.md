@@ -15,10 +15,9 @@
 
 # Bachelor and Master Theses in the Context of SEE
 
-
 ## 2024
+* [Lysander Gawenda: Virtuelle-Realität-Interaktion in SEE](literature/BA_Lysander_Gawenda.pdf "Virtuelle-Realität-Interaktion in SEE")
 * [Thorsten Friedewold and Simon Leykum: Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus](literature/BA_Friedewold_Leykum.pdf "Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus")
-
 * [Michel Krause: Integration eines interaktiven Whiteboards (Drawable) für SEE](literature/MA_Michel_Krause.pdf "Integration eines interaktiven
 Whiteboards (Drawable) für SEE")
 
