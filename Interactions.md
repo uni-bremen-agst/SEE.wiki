@@ -65,6 +65,10 @@ To leave the metric mode, press key M again. It works as toggle. If you re-enter
 
 Composite objects consist of children which in turn may have children, too, and so on. Thus, composite object form a tree hierarchy of objects, for instance, directories may contain subdirectories, subdirectories may contain files, files may contain classes, classes may contain methods, etc. These composite objects can be zoomed into to see the details at the lower level. You can zoom into a selected object in a hierarchy by pressing key I (for "into") on the keyboard. To zoom out to the object that was shown just before you zoomed into one of its descendants, you press key O (for "out") by selecting any object in the hierarchy you want to zoom out again. To zoom back to the top-most level of the hierarchy, you press key R (for "reset"). Note that zooming uses animation. Until an animation is finished, all user input is ignored.
 
+### Open Help System
+
+Press 'H' to open the Help System. Then choose a category.
+
 ## VR controllers
 
 The binding of controls on VR controllers can be changed by the user via Steam. Here we describe the default settings valid only if the user has not re-mapped the controls. [Here](VRControllerBindings) you find a description on how to bind actions to the VR controllers yourself.

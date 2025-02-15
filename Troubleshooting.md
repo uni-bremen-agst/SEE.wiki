@@ -30,4 +30,4 @@ script after cloning.
 
 **Solution:** 
 
-You will have to do a manual rebase to resolve this.
+You will have to do a manual rebase to resolve this. Refer to the [Git-FAQ](Git-FAQ).

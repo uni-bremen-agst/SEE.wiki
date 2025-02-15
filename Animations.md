@@ -1,0 +1,1 @@
+You can import animations from [Mixamo](https://www.mixamo.com) into Unity. [This video](https://www.youtube.com/watch?v=2T0hDIoQKNc) shows how.

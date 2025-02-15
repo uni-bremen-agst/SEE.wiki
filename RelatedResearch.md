@@ -1,13 +1,6 @@
 # Our publications related to SEE
 
-## 2024
-
-
-* [Thorsten Friedewold and Simon Leykum: Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus](literature/BA_Friedewold_Leykum.pdf "Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus")
-
 ## 2023
-* [Projektgruppe SEE, Bachelor project SEE (May 2023)](literature/SEE_Projektbericht_2023.pdf "Projektbericht Bachelorprojekt SEE
-2022/2023 (in German)")
 * [William Behnke, Hannes Lennart Kuß: Collaborative software visualization with SEE](literature/WSRE_2023.pdf "William Behnke, Hannes Lennart Kuß: Collaborative software visualization with SEE")
 
 ## 2022
@@ -21,6 +14,17 @@
 * [Rainer Koschke: Auge in Auge mit Ihrer Softwarearchitektur](literature/ESE2020_Auge_in_Auge_mit_Ihrer_Softwarearchitektur_Koschke.pdf "Rainer Koschke, Auge in Auge mit Ihrer Softwarearchitektur")
 
 # Bachelor and Master Theses in the Context of SEE
+
+## 2024
+* [Lysander Gawenda: Virtuelle-Realität-Interaktion in SEE](literature/BA_Lysander_Gawenda.pdf "Virtuelle-Realität-Interaktion in SEE")
+* [Thorsten Friedewold and Simon Leykum: Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus](literature/BA_Friedewold_Leykum.pdf "Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus")
+* [Michel Krause: Integration eines interaktiven Whiteboards (Drawable) für SEE](literature/MA_Michel_Krause.pdf "Integration eines interaktiven
+Whiteboards (Drawable) für SEE")
+
+
+## 2023
+* [Projektgruppe SEE, Bachelor project SEE (May 2023)](literature/SEE_Projektbericht_2023.pdf "Projektbericht Bachelorprojekt SEE
+2022/2023 (in German)")
 
 ## 2022
 

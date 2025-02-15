@@ -20,6 +20,7 @@
 * [Debugging](Debugging)
 * [GXL Format](GXL)
 * [Using Icons](Icons)
+* [Animations](Animations)
 
 # Deployment Information
 
@@ -30,6 +31,7 @@
 * [Evolution Animations](EvolutionAnimation)
 * [Metric Charts](Charts)
 * [How to enable speech recognition](SpeechRecognition)
+* [How to set up servers for the Livekit video chat](LivekitVideochat)
 * [Integration with Axivion Suite](AxivionSuite)
 * [VR Controller Bindings](VRControllerBindings)
 * [VR Support](VRSupport)

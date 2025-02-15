@@ -44,6 +44,8 @@ If you ask git for a diff relating to files hosted on Git LFS, you will only see
 git config diff.lfs.textconv cat
 ```
 
+Also, take a look at the [Git-FAQ](Git-FAQ) for additional information about Git (e.g., LFS or rebases).
+
 ## Developing on Windows
 
 You can install the required tools with the Windows package manager [Chocolatey](https://chocolatey.org):
