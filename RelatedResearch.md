@@ -1,5 +1,9 @@
 # Our publications related to SEE
 
+## 2024
+* [Leon Erhardt, Rainer Koschke: Comparing Attract Functions for the Reflexion Analysis Regarding the Usage of Dependencies and Words](literature/SAerCon_2025_Reflexion_Mapping.pdf "Leon Erhardt, Rainer Koschke: Comparing Attract Functions for the Reflexion Analysis Regarding the Usage of Dependencies and Words")
+* [Leon Erhardt, Rainer Koschke: A Controlled Experiment on the Usability of Automated Reflexion Mapping Suggestions Integrated in Code Cities](literature/SAerCon_2025_Reflexion_Usability.pdf "Leon Erhardt, Rainer Koschke: A Controlled Experiment on the Usability of Automated Reflexion Mapping Suggestions Integrated in Code Cities")
+
 ## 2023
 * [William Behnke, Hannes Lennart Kuß: Collaborative software visualization with SEE](literature/WSRE_2023.pdf "William Behnke, Hannes Lennart Kuß: Collaborative software visualization with SEE")
 
