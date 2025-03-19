@@ -11,16 +11,23 @@ Additional ressources:
 * [Auto Setup for Unity](https://www.reallusion.com/auto-setup/unity/default.html) provided by Reallusion
 * [Video on how to export to Unity and Auto Setup](https://www.youtube.com/watch?v=EwdMSC8UjSY)
 
-## Import and configure the avatar in SEE/Unity
+# Import the avatar in SEE/Unity
 
-The Unity plugin is already installed in SEE.
+The Unity Reallusion plugin for importing CC4 characters is already installed in SEE.
 
 When Unity detects the newly added FBX data, it will open a dialog notifying you that it must mark textures as a normal map. Press button _Fix now_.
 
-1. Import the character via menu _Reallusion>Import Characters_. The new character will then appear in grey in window _CC/iC Importer 3D".
-1. Select the new grey icon for the newly imported character. Then select the different quality features: _High Quality Materials_, _Parallel Eyes_, _Two Pass Hair_, and _WrinkleMaps_, _Enable Cloth Physics_, and _Enable Hair Physics_ in _Features_ as shown in the screenshot below. Use _Bake Custom Shaders_ and _Bake Separate Prefab_. Then press _Build Materials_. This will create the following new subfolders in `Assets/Resources/Prefabs/Players/CC4/FBX/<Name>`: `Baked`, `<Name>.fbm`, `Materials`, `Meshes`, `Prefabs`, and `Settings`. A new prefab should appear in `Assets/Resources/Prefabs/Players/CC4/FBX/<Name>/Prefabs/<Name>.prefab` where `<Name>` is the name of your character. 
-1. Right-click `Assets/Resources/Prefabs/CC4/BaseAvatar.prefab` and select _Create>Prefab Variant_ from the mouse menu. Give this new prefab variant the name `<Name>`.
-1. Move this newly created prefab to `Assets/Resources/Prefabs/Players/CC4`.
-
+1. Import the character via menu _Reallusion>Import Characters_. The new character will then appear in grey in window _CC/iC Importer 3D_.
+1. Select the new grey icon for the newly imported character. Then select the different quality features: _High Quality Materials_, _Parallel Eyes_, _Two Pass Hair_, and _WrinkleMaps_, _Enable Cloth Physics_, and _Enable Hair Physics_ in _Features_ as shown in the screenshot below. Use _Bake Custom Shaders_ and _Bake Separate Prefab_. Then press _Build Materials_. This will create the following new subfolders in `Assets/Resources/Prefabs/Players/CC4/FBX/<Name>`: `Baked`, `<Name>.fbm`, `Materials`, `Meshes`, `Prefabs`, and `Settings`. A new prefab should appear in `Assets/Resources/Prefabs/Players/CC4/FBX/<Name>/Prefabs/<Name>.prefab` where `<Name>` is the name of your character.
 
 ![CC/iC Importer 3D in Unity](images/CC4-Import.png)
+
+# Create prefab variant for player
+
+1. Right-click `Assets/Resources/Prefabs/CC4/BaseAvatar.prefab` and select _Create>Prefab Variant_ from the mouse menu. Give this new prefab variant the name `<Name>`.
+1. In the window _CC/iC Importer 3D_, press button _Preview_, which is the top-most button on the right-hand side with an eye enclosed in a kind of box. Then a new scene will be opened with the new character. In the corresponding game-object hierarchy, copy all children of the top-most game object representing the character altogether (named `<Name>`).
+1. Then open the newly created prefab variant `Assets/Resources/Prefabs/CC4/<Name>.prefab` and paste the copied game objects as direct children of the top-most game object in the hierarchy using menu _Edit>Paste Special/Paste As Child (Keep Local Transform)_ (or use key shortcut Ctrl-Shift-V). The prefab variant will inherit all necessary game objects and their components from the base avatar (the behaviour). The newly created and added game objects define the avatar's appearance.
+
+
+![CC4 prefab](images/CC4-Prefab.png)
+![Player prefab variant](images/Player-prefab-variant.png)
