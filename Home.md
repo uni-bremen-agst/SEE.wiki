@@ -21,6 +21,7 @@
 * [GXL Format](GXL)
 * [Using Icons](Icons)
 * [Animations](Animations)
+* [Avatars](Avatars)
 
 # Deployment Information
 
