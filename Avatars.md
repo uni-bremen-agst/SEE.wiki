@@ -55,3 +55,31 @@ Open the prefab variant for the new player avatar and select the top-most game o
 ![Settings for Aim IK component](images/AimIK.png)
 ![Settings of the Bones for Aim IK component](images/Bones.png)
 
+# Configure the scenes
+
+## Scene _SEEStart_
+
+1. Open scene _SEEStart_.
+1. Select game object _NetworkManager_ in the hierarchy.
+1. Double click attribute _Network Prefabs List_ in the component _Network Manager_.
+1. Add a new entry _NetworkPrefabs_ for the new player prefab variant `Assets/Resources/Prefabs/CC4/<Name>.prefab`. We order the characters by gender. First males, then females.
+
+![Settings for the Network Prefabs List](images/NetworkPrefabsList.png)
+
+## Scene _SEENewWorld_
+
+1. Open scene _SEENewWorld_.
+1. Select game object _Server_ in the hierarchy.
+1. Add a new element for _Player Spawns_ in component _Player Spawner_ for the new player prefab variant `Assets/Resources/Prefabs/CC4/<Name>.prefab`. Adjust _Position_ and _Rotation_ as needed. We order the characters by gender. First males, then females.
+
+Important note: The order of the player prefabs in the _Network Prefabs List_ of scene _SEEStart_ and the _Player Spawns_ in scene _SEENewWorld_ must be identical.
+
+![Settings for the Player Spawner in the scene](images/PlayerSpawnerSettings.png)
+
+# Adjust the source code
+
+Add the name of the prefab `<Name>` to list `Prefabs` in script `PlayerSpawner.cs`. These settings become effective only if component _Player Spawner_ of game object _Server_ in scene _SEENewWorld_ gets reset.
+
+Important note: The order of the player prefabs in this list and the _Network Prefabs List_ of scene _SEEStart_ must be identical.
+
+![Settings for the PlayerSpawner source code](images/PlayerSpawnerCode.png)
