@@ -37,14 +37,21 @@ Open the prefab variant for the new player avatar and select the top-most game o
 
 * The _Avatar_ in _Animator_ component must be `<Name>Avatar`, which is contained in `Assets/Resources/Materials/CC4/<Name>/Prefabs/<Name>.Fbx`
 
+![Settings for Animator component](images/Animator.png)
+
 * Configure component _Look At IK_ by adding game object `<Name>/CC_Base_BoneRoot/CC_Base_Hip/CC_Base_Waist/CC_Base_Spine01/CC_Base_Spine02/CC_Base_NeckTwist01/CC_Base_NeckTwist02/CC_Base_Head` to attribute _Head_.
 
 ![Settings for Look at IK component](images/LookAtIK.png)
 
 * Add a new empty game object `AimTransform` to the game-object hierarchy for the avatar under the path `<Name>/CC_Base_BoneRoot/CC_Base_Hip/CC_Base_Waist/CC_Base_Spine01/CC_Base_Spine02/CC_Base_R_Clavicle/CC_Base_R_Upperarm/CC_Base_R_Forearm/CC_Base_R_Hand/AimTransform` with local position = (0.0153701, 0.1400991, 0.03830782), local scale = (0.008820007, 0.008820003, 0.008820006), local rotation = (-86.34, 51.421, -51.463)`. This game object will be the _Aim Transform_ in component _Aim IK_. You could simply copy and paste it from an existing avatar prefab.
-* Configure component _Aim IK_ by adding game object `AimTransform` create above to attribute _Aim Transform_. 
+* Configure component _Aim IK_ by adding game object `AimTransform` create above to attribute _Aim Transform_. The _Bones_ are set as follows:
+
+1. CC_Base_Spine01
+1. CC_Base_Spine02
+1. CC_Base_R_Clavicle
+1. CC_Base_R_Upperarm
+1. CC_Base_R_Forearm
 
 ![Settings for Aim IK component](images/AimIK.png)
-
-
+![Settings of the Bones for Aim IK component](images/Bones.png)
 
