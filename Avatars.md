@@ -55,6 +55,28 @@ Open the prefab variant for the new player avatar and select the top-most game o
 ![Settings for Aim IK component](images/AimIK.png)
 ![Settings of the Bones for Aim IK component](images/Bones.png)
 
+* Turn off the toggle _Is Head_ in material _Std_Skin_Head_ of the game object _CC_Base_Body_. Otherwise the face skin will not be rendered in the Unity editor play mode under Linux.
+
+# Configure SALSA Lipsync
+
+[SALSA LipSync](https://crazyminnowstudio.com/docs/salsa-lip-sync/modules/overview/) provides facial animation features for our avatars. In particular, it integrates with our voice chat Dissonance such that the avatar's lips are synchronized with the spoken words. The following SALSA components are attached to the avatar:
+
+* SALSA (Simple Automated LipSync Aproximation) is a realtime system for creating lip synchronization from audio input.
+* EmoteR is an emote randomizer utility.
+* Eyes is an eye and head tracking and random generation system.
+* SilenceAnalyzer aims to increase the perceived accuracy of SALSA's automated lipsync processing. 
+* QueueProcessor coordinates the SALSA LipSync suite. It will keep track of the activating and deactivating animations and resolve any conflicts to prevent jittery fighting over what an animation should be doing.
+* SalsaDissonanceLink connects the Dissonance audio system to the lip sync system of SALSA to provide real-time lip synchronisation for other speakers in the VoIP session.
+
+There are [video tutorials](https://www.youtube.com/user/CrazyMinnowStudio/videos) on SALSA.
+
+Luckily, there is a one-click configuration of all settings. 
+
+* Select the root game object of the avatar.
+* Then select the menu _GameObject>Grazy Minnow Studio>SALSA LipSync>One-Clicks>Reallusion>CC4_.
+
+![One-click configuration of SALSA](images/one-click-salsa.png)
+
 # Configure the scenes
 
 ## Scene _SEEStart_
