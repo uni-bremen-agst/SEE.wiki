@@ -57,6 +57,8 @@ Open the prefab variant for the new player avatar and select the top-most game o
 
 * Turn off the toggle _Is Head_ in material _Std_Skin_Head_ of the game object _CC_Base_Body_. Otherwise the face skin will not be rendered in the Unity editor play mode under Linux.
 
+![Turning off Is Head](images/IsHead.png)
+
 # Configure SALSA Lipsync
 
 [SALSA LipSync](https://crazyminnowstudio.com/docs/salsa-lip-sync/modules/overview/) provides facial animation features for our avatars. In particular, it integrates with our voice chat Dissonance such that the avatar's lips are synchronized with the spoken words. The following SALSA components are attached to the avatar:
