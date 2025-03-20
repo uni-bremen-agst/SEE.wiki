@@ -79,6 +79,14 @@ Luckily, there is a one-click configuration of all settings.
 
 ![One-click configuration of SALSA](images/one-click-salsa.png)
 
+After the one-click setup of SALSA, you need to make the following further adjustments:
+
+* In component SALSA under _References_, set _Audio Source_ to _None_.
+* In component SALSA under _References_, toggle on _Use External Analysis_.
+* Remove component _Audio Source_ from the avatar.
+
+![Adjustments to component SALSA](images/Salsa.png)
+
 # Configure the scenes
 
 ## Scene _SEEStart_
