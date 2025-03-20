@@ -112,7 +112,10 @@ Important note: The order of the player prefabs in the _Network Prefabs List_ of
 
 # Adjust the source code
 
-Add the name of the prefab `<Name>` to list `Prefabs` in script `PlayerSpawner.cs`. These settings become effective only if component _Player Spawner_ of game object _Server_ in scene _SEENewWorld_ gets reset.
+* Add the name of the prefab `<Name>` to list `Prefabs` in script `PlayerSpawner.cs`. 
+* Add an entry to the assignment to `playerSpawns` in `Awake()` must be added. The number of elements in `Prefabs` must be identical to the number of elements on the right-hand side of the assignment to `playerSpawns` in `Awake()`.
+
+These settings become effective only if component _Player Spawner_ of game object _Server_ in scene _SEENewWorld_ gets reset.
 
 Important note: The order of the player prefabs in this list and the _Network Prefabs List_ of scene _SEEStart_ must be identical.
 
