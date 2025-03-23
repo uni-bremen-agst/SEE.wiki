@@ -7,6 +7,8 @@
 
 ![CC4 Export FBX dialog](images/CC4-Export.png)
 
+You should add your Reallusion Character Creator (CC4) project file to the top-level directory `Reallusion` of our Git repository. This allows us to make changes later if necessary. These files will be stored in our Git LFS.
+
 Additional ressources:
 * [Auto Setup for Unity](https://www.reallusion.com/auto-setup/unity/default.html) provided by Reallusion
 * [Video on how to export to Unity and Auto Setup](https://www.youtube.com/watch?v=EwdMSC8UjSY)
