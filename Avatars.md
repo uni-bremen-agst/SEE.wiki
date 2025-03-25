@@ -98,7 +98,7 @@ After the one-click setup of SALSA, you need to make the following further adjus
 1. Open scene _SEEStart_.
 1. Select game object _NetworkManager_ in the hierarchy.
 1. Double click attribute _Network Prefabs List_ in the component _Network Manager_.
-1. Add a new entry _NetworkPrefabs_ for the new player prefab variant `Assets/Resources/Prefabs/CC4/<Name>.prefab`. We order the characters by gender. First males, then females.
+1. Add a new entry _NetworkPrefabs_ for the new player prefab variant `Assets/Resources/Prefabs/CC4/<Name>.prefab`. We order the characters first by gender: first males, then females. At the second level (within a gender group), we order by name.
 
 ![Settings for the Network Prefabs List](images/NetworkPrefabsList.png)
 
@@ -106,7 +106,7 @@ After the one-click setup of SALSA, you need to make the following further adjus
 
 1. Open scene _SEENewWorld_.
 1. Select game object _Server_ in the hierarchy.
-1. Add a new element for _Player Spawns_ in component _Player Spawner_ for the new player prefab variant `Assets/Resources/Prefabs/CC4/<Name>.prefab`. Adjust _Position_ and _Rotation_ as needed. We order the characters by gender. First males, then females.
+1. Add a new element for _Player Spawns_ in component _Player Spawner_ for the new player prefab variant `Assets/Resources/Prefabs/CC4/<Name>.prefab`. Adjust _Position_ and _Rotation_ as needed. We order the characters first by gender: first males, then females. At the second level (within a gender group), we order by name.
 
 Important note: The order of the player prefabs in the _Network Prefabs List_ of scene _SEEStart_ and the _Player Spawns_ in scene _SEENewWorld_ must be identical.
 
