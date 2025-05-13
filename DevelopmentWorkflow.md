@@ -3,7 +3,7 @@
 When any change is to be made (be they corrections, improvements, or enhancements), 
 we follow the following development steps:
 
-1. An issue is created for each requested change with a meaningful title and description.
+1. An issue is created for each requested change with a meaningful title and detailed English description.
 2. A developer, D, is assigned to the issue either by the person who submitted the issue, 
    by self selection, or by any other team member.
 3. D creates a new branch forking - in general - from the master branch. The name of the 
@@ -16,11 +16,12 @@ we follow the following development steps:
    e.g., [here](https://gist.github.com/robertpainsi/b632364184e70900af4ab688decf6f53)
    or [here](https://opensource.com/article/22/12/git-commit-message). In essence, a good
    commit message is a summary of the changes made (what) and the rationale for the change (why).
-5. When D thinks she/he is ready, D checks whether D's changes conform to our coding-style 
-   guides and then runs all unit and play-mode tests and verifies that none of these reports
+5. When D thinks she/he is ready, D checks whether D's changes conform to our [coding-style guides](https://github.com/uni-bremen-agst/SEE/wiki/ReviewChecklist) and then runs all unit and play-mode tests and verifies that none of these reports
    any problem).
-6. D creates a pull request, provides a summary of the changes made in the description of the
-   pull request, and assigns a suitable reviewer, R, to the pull request. 
+6. D creates a pull request and provides a summary of the changes made in the description of the
+   pull request. Then D inspects the diff resulting from his/her changes once more carefully. 
+   It is then recommended to ask Copilot for an automated review (select _Copilot_ from the list of reviewers).
+6. After the comments of reviewer _Copilot_ have been addressed, D assigns a suitable human reviewer, R, to the pull request. 
    D links the original issue to this pull request. 
    D also puts comments into the form of the pull request explaining how she/he has verified 
    the changes (e.g., created a unit test, ran a system test, did a manual test).
@@ -38,7 +39,7 @@ we follow the following development steps:
    why D believes the review comment to be addressed sufficiently).
 8. R goes once more through all changes after the review and the replies
    by D. If R thinks the changes address the issue, she/he approves them at GitHub. 
-9. Either Rainer or Marcel merge the pull request into the master.
+9. Either Rainer or anyone else with the required permissions merge the pull request into the master.
    The closing comment should contain the phrase "This closes #N" where 
    N is the number of the issue, so that the issue is automatically closed
    in case the pull request was connected to the issue. Automated closing works 
