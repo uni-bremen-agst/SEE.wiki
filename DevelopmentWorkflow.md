@@ -8,7 +8,7 @@ we follow the following development steps:
    by self selection, or by any other team member.
 3. D creates a new branch forking - in general - from the master branch. The name of the 
    branch must reflect its purpose. The number of the issue must be prepended to the name 
-   of the branch separated by a dash. For instance, if the branch was named _FooBar_ 
+   of the branch separated by a dash. For instance, if the branch were to be named _FooBar_ 
    implementing the change request _#100_, the name should be _100-FooBar_.
 4. D makes her/his changes. Each commit on this branch must have a meaningful (English) commit message 
    and refer to the issue number in the syntax #N, where N is the number of the issue.
