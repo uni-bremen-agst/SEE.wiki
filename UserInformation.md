@@ -74,3 +74,9 @@ You need to specify at least three metrics for each node type. Some kinds of sha
 3. Toggle on/off _By Level_. If _By Level_ is set, the _Type Color_ will be varied by the level of the node in the node hierarchy of the underlying graph. This way, two nested nodes of the same node type can be distinguished visually. The color range for this variation starts at a lightened variant of _Type Color_ and ends at _Type Color_. That is, the node with the lowest level has _Type Color_ as its color. If _By Level_ is not set, all nodes of the same type have the same _Type Color_.
 
 ![Configuring the color of a node to depict its type in the inspector of a code city](images/CodeCityInspectorTypeColor.png)
+
+# Configuring the node layout
+
+Under _Nodes_/_Node Layout Settings_, you can configure the layout to determine the positions of the objects in a code city. Choose any available layout from the list _Kind_. If you select _From File_ as a layout kind, the positions will be read from a layout file. In that case, you need to specify the location of the _Layout Path_. If you choose _Balloon_ or _Circle Mapping_, the shape of node types expected to be inner nodes - should be cylinders. For the layout kinds _Evo Streets_ and _Rectangle Packing_, the shape of node types for inner nodes should be blocks. In case of the layout kind _Reflexion_, which is reserved for code citites serving the use case of architecture verification, you can specify the sublayouts: one for the architecture and one for the implementation code city. The parameter _Architecture Layout Proportion_ specific to the _Reflexion_ layout, determines how much of the available space should be reserved for the architecture code city.
+
+![Configuring the node layout](images/NodeLayout.png)
