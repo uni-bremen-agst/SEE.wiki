@@ -2,7 +2,7 @@
 
 ## Required Tools
 
-You need Unity version that is stated in the README.md on our GitHub landing page and either [Visual Studio Community Edition 2019](https://visualstudio.microsoft.com/de/downloads/) (Edition 2017 may work, too) or [JetBrains Rider](https://www.jetbrains.com/rider/).
+You need Unity version that is stated in the README.md on our GitHub landing page and either [Visual Studio Community Edition 2022](https://visualstudio.microsoft.com/de/downloads/) (Edition 2019 may work, too) or [JetBrains Rider](https://www.jetbrains.com/rider/).
 We will generally use the latest minor version of Unity LTS. The exact minor version required may depend upon the branch.
 
 To be able to download Unity, you may need to [create a Unity account](https://store.unity.com/de#plans-individual) as a student or for personal use.
