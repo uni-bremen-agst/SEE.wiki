@@ -19,6 +19,9 @@
 
 # Bachelor and Master Theses in the Context of SEE
 
+## 2025
+* [William Behnke: Entwicklung eines Frameworks zur Erfassung und Übertragung von Nutzungsdaten von SEE](literature/WSRE_2023.pdf "William Behnke: Entwicklung eines Frameworks zur Erfassung und Übertragung von Nutzungsdaten von SEE")
+
 ## 2024
 * [Peter Veitz: Leistungsoptimierung der Webcam-Funktionalität im SEE-Projekt](literature/BA_Peter_Veitz.pdf "Leistungsoptimierung der Webcam-Funktionalität im SEE-Projekt")
 * [Lysander Gawenda: Virtuelle-Realität-Interaktion in SEE](literature/BA_Lysander_Gawenda.pdf "Virtuelle-Realität-Interaktion in SEE")
