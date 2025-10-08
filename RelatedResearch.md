@@ -8,7 +8,7 @@
 * [William Behnke, Hannes Lennart Kuß: Collaborative software visualization with SEE](literature/WSRE_2023.pdf "William Behnke, Hannes Lennart Kuß: Collaborative software visualization with SEE")
 
 ## 2022
-* [Rainer Koschke, Marcel Steinbeck: City of Clones](literature/BA_William_Behnke.pdf "Rainer Koschke, Marcel Steinbeck: City of Clones")
+* [Rainer Koschke, Marcel Steinbeck: City of Clones](literature/WSRE_2023.pdf "Rainer Koschke, Marcel Steinbeck: City of Clones")
 
 ## 2021
 * [Rainer Koschke, Marcel Steinbeck: Modeling, Visualizing, and Checking Software Architectures Collaboratively in Shared Virtual Worlds](literature/Saerocon_2021_Reflexion_Analysis.pdf "Rainer Koschke, Marcel Steinbeck: Modeling, Visualizing, and Checking Software Architectures Collaboratively in Shared Virtual Worlds") 
@@ -20,7 +20,7 @@
 # Bachelor and Master Theses in the Context of SEE
 
 ## 2025
-* [William Behnke: Entwicklung eines Frameworks zur Erfassung und Übertragung von Nutzungsdaten von SEE](literature/WSRE_2023.pdf "William Behnke: Entwicklung eines Frameworks zur Erfassung und Übertragung von Nutzungsdaten von SEE")
+* [William Behnke: Entwicklung eines Frameworks zur Erfassung und Übertragung von Nutzungsdaten von SEE](literature/BA_William_Behnke.pdf "William Behnke: Entwicklung eines Frameworks zur Erfassung und Übertragung von Nutzungsdaten von SEE")
 
 ## 2024
 * [Peter Veitz: Leistungsoptimierung der Webcam-Funktionalität im SEE-Projekt](literature/BA_Peter_Veitz.pdf "Leistungsoptimierung der Webcam-Funktionalität im SEE-Projekt")
