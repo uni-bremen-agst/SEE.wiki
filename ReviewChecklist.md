@@ -12,7 +12,7 @@ This list is by no means considered complete. Feel free to expand it.
   documented in the [C# documentation comments
   style](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/documentation-comments).
 * All parameters and the return type of a method must be
-  documented. The summary must state preconditions explicitly (e.g.,
+  documented. Parameter documentations start with a capital letter and must end with a period. The summary must state preconditions explicitly (e.g.,
   whether or not a parameter may be null).
 * Every namespace must be documented. A namespace containing code
   developed by SEE must be under the root namespace `SEE` or one its
