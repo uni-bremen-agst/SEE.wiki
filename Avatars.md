@@ -104,9 +104,9 @@ The Head Rotator Bone script must be added to the avatar. The script is located 
 
 It should be attached to `CC_Base_BoneRoot`.
 
-The following bones must be referenced:
-* `CC_Base_Head` for `Joint Obj_head`
-* `CC_Base_NeckTwist02` for `Joint Obj_neck`
+The following GameObjects must be referenced:
+* Joint Obj_head: `CC_Base_Head`
+* Joint Obj_neck: `CC_Base_NeckTwist02`
 
 # Configure the scenes
 
