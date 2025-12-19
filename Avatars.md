@@ -97,12 +97,12 @@ For [FACSvatar](https://facsvatar.readthedocs.io/en/latest/getting_started/how_t
 ## FACSnimator Script
 The FACSnimator script must be added to the avatar. The script is located under `Assets/Plugins/FACSvatar/FACSnimator.cs`.
 
-It should be attached to the `CC_BaseBody` object.
+It should be attached to the `CC_BaseBody` GameObject of the avatar.
 
 ## Head Rotator Bone Script
 The Head Rotator Bone script must be added to the avatar. The script is located under `Assets/Plugins/FACSvatar/HeadRotatorBone.cs`.
 
-It should be attached to `CC_Base_BoneRoot`.
+It should be attached to `CC_Base_BoneRoot` GameObject of the avatar.
 
 The following GameObjects must be referenced:
 * Joint Obj_head: `CC_Base_Head`
