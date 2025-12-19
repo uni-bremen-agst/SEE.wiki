@@ -91,6 +91,23 @@ After the one-click setup of SALSA, you need to make the following further adjus
 
 ![Adjustments to component SALSA](images/Salsa.png)
 
+# Configure FACSvatar
+For [FACSvatar](https://facsvatar.readthedocs.io/en/latest/getting_started/how_to_use.html) to work correctly, specific components must be added to the avatar.
+
+## FACSnimator Script
+The FACSnimator script must be added to the avatar. The script is located under `Assets/Plugins/FACSvatar/FACSnimator.cs`.
+
+It should be attached to the `CC_BaseBody` object.
+
+## Head Rotator Bone Script
+The Head Rotator Bone script must be added to the avatar. The script is located under `Assets/Plugins/FACSvatar/HeadRotatorBone.cs`.
+
+It should be attached to `CC_Base_BoneRoot`.
+
+The following bones must be referenced:
+* `CC_Base_Head` for `Joint Obj_head`
+* `CC_Base_NeckTwist02` for `Joint Obj_neck`
+
 # Configure the scenes
 
 ## Scene _SEEStart_
