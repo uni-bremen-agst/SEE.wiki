@@ -17,7 +17,7 @@ This list is by no means considered complete. Feel free to expand it.
   - Documentation **must end with a period**.
   
 * **Summary:**  
-  - Each method, property, field,class must have a `<summary>` that clearly describes its behavior.  
+  - Each method, property, field, class must have a `<summary>` that clearly describes its behavior.  
   - Preconditions should be explicitly stated (e.g., whether a parameter may be null).
 
 * **Remarks:**  
