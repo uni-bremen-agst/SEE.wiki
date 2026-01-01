@@ -15,3 +15,5 @@ The [MediaPipe Plugin](https://github.com/homuler/MediaPipeUnityPlugin) gives us
 The plugin can be found [here](https://github.com/homuler/MediaPipeUnityPlugin/releases). Download and install the Unity plugin (e.g., [ MediaPipeUnity.0.16.3.unitypackage](https://github.com/homuler/MediaPipeUnityPlugin/releases/download/v0.16.3/MediaPipeUnity.0.16.3.unitypackage).
 
 The Unity plugin originally installs its files in the top-level `Packages` folder. We moved the assets of this plugin to folder `Assets/Plugins/MediaPipeUnity`.
+
+To make the samples in `Assets/Plugins/MediaPipeUnity/Samples` work, it is necessary to adjust the value of the field `_AssetPathRoot` in `Assets/Plugins/MediaPipeUnity/Runtime/Scripts/Unity/ResourceManager/LocalResourceManager.cs` from `"Packages/com.github.homuler.mediapipe/PackageResources/MediaPipe"` to `"Assets/Plugins/MediaPipeUnity/PackageResources/MediaPipe"`.
