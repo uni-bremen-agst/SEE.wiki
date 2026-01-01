@@ -22,6 +22,7 @@
 * [Using Icons](Icons)
 * [Animations](Animations)
 * [Avatars](Avatars)
+* [Third Party Components](ThirdPartyComponents)
 
 # Deployment Information
 
