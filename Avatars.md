@@ -68,6 +68,10 @@ Open the prefab variant for the new player avatar and select the top-most game o
 ![Settings for Aim IK component](images/AimIK.png)
 ![Settings of the Bones for Aim IK component](images/Bones.png)
 
+Fix the References of the _FullBodyBipedIK_ component as follows (the bones must be in line of bones for the feet and hands). You can also remove _Element 2_ in the _Spine_ list removing the last entry _CC_Base_Spine02 (Transform)_.
+
+![Settings for Full Body Biped IK component](images/FullBodyBipedIK.png)
+
 * Turn off the toggle _Is Head_ in material _Std_Skin_Head_ of the game object _CC_Base_Body_. Otherwise the face skin will not be rendered in the Unity editor play mode under Linux.
 
 ![Turning off Is Head](images/IsHead.png)
