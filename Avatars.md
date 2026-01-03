@@ -3,9 +3,7 @@
 ## Create and export the avatar in Reallusion Character Creator CC4
 
 1. Create and configure your character in CC4. CC is installed on stvr1.informatik.uni-bremen.de. You need to add _Expression Wrinkles_. For the latter, select any of the available _Actor>Expression Wrinkles_ from the _Template_ item hierarchy in _Content_ on the left-hand side of the CC4 editor and drag and drop it onto your character.
-1. Export your character as FBX. 
-
-1. Select _Export>FBX>Clothed Character_ from the menu. 
+1. Export your character as FBX via menu _File>Export>FBX>Clothed Character_. 
 1. In the export dialog, select _Unity 3D_ as the _Target Tool Preset_. 
 1. Choose _Mesh_ from _FBX Options_. 
 1. Select _Delete Hidden Faces_ and (in CC4 also: _Use Subdivided Mesh_) from _Other Settings_. Deleting hidden faces improves rendering time as the hidden faces will not be seen anyway. According to Reallusion: "The subdivision feature with Character Creator 4 allows you to enhance the topology of your characters for smoother and more detailed final renders." (Note: This feature is no longer available in CC5.)
