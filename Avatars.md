@@ -38,7 +38,7 @@ The imported files should be checked into our Git repository.
 # Create prefab variant for player
 
 1. Right-click `Assets/Resources/Prefabs/CC4/BaseAvatar.prefab` and select _Create>Prefab Variant_ from the mouse menu. Give this new prefab variant the name `<Name>`.
-1. In the window _CC/iC Importer 3D_, press button _Preview_, which is the top-most button on the right-hand side with an eye enclosed in a kind of box. Then a new scene will be opened with the new character. In the corresponding game-object hierarchy, copy all children of the top-most game object representing the character altogether (named `<Name>`).
+1. In the window _CC/iC Importer 3D_, press button _Preview_, which is the top-most button on the right-hand side with an eye enclosed in a kind of box. Then a new scene will be opened with the new character. In the corresponding game-object hierarchy, copy all children of the top-most game object representing the character altogether (named `<Name>`). The avatar game object should be located in `RL_PreviewScenePrefab(Clone)/Preview Scene Container/Scene/Character Container/<Name>`.
 1. Then open the newly created prefab variant `Assets/Resources/Prefabs/CC4/<Name>.prefab` and paste the copied game objects as direct children of the top-most game object in the hierarchy using menu _Edit>Paste Special/Paste As Child (Keep Local Transform)_ (or use key shortcut Ctrl-Shift-V). The prefab variant will inherit all necessary game objects and their components from the base avatar (the behaviour). The newly created and added game objects define the avatar's appearance.
 
 ![CC4 prefab](images/CC4-Prefab.png)
