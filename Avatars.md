@@ -3,11 +3,20 @@
 ## Create and export the avatar in Reallusion Character Creator CC4
 
 1. Create and configure your character in CC4. CC is installed on stvr1.informatik.uni-bremen.de. You need to add _Expression Wrinkles_. For the latter, select any of the available _Actor>Expression Wrinkles_ from the _Template_ item hierarchy in _Content_ on the left-hand side of the CC4 editor and drag and drop it onto your character.
-1. Export your character as FBX. Select _Export>FBX>Clothed Character_ from the menu. In the export dialog, select _Unity 3D_ as the _Target Tool Preset_. Choose _Mesh_ from _FBX Options_. Select _Delete Hidden Faces_ and _Use Subdivided Mesh_ from _Other Settings_. Deleting hidden faces improves rendering time as the hidden faces will not be seen anyway. According to Reallusion: "The subdivision feature with Character Creator 4 allows you to enhance the topology of your characters for smoother and more detailed final renders." Press button _Export_ when done. Another dialog will show up, informing you that an exported character cannot be imported back. Press button _OK_. Save the exported data in the SEE/Unity in a newly created folder `Assets/Resources/Materials/CC4/<Name>` where `<Name>` is the name of your character. You will have the following new items in the `Assets/Resources/Materials/CC4/<Name>`: `<Name>.Fbx`, `<Name>.json`, `<Name>_Importinfo.txt`, and a subfolder `textures` containing the textures of the character.
+1. Export your character as FBX via menu _File>Export>FBX>Clothed Character_. 
+1. In the export dialog, select _Unity 3D_ as the _Target Tool Preset_. 
+1. Choose _Mesh_ from _FBX Options_. 
+1. Select _Delete Hidden Faces_ and (in CC4 also: _Use Subdivided Mesh_) from _Other Settings_. Deleting hidden faces improves rendering time as the hidden faces will not be seen anyway. According to Reallusion: "The subdivision feature with Character Creator 4 allows you to enhance the topology of your characters for smoother and more detailed final renders." (Note: This feature is no longer available in CC5.)
+1. Click on the sun-like button at the top beside _Target Tool_Preset_ (the tooltip shows_Advanced Settings_). Another window with settings will appear on the right. There, you must activate the checkbox for _Mouth Open as Morph_. This will add the `Merged_Open_Mouth` blendshape, which is used for facial animation and allows you to open your mouth properly.
+1. Press button _Export_ when done. 
+1. Another dialog will show up, informing you that an exported character cannot be imported back. Press button _OK_. 
+1. Save the exported data in the SEE/Unity in a newly created folder `Assets/Resources/Materials/CC4/<Name>` where `<Name>` is the name of your character.
+
+You will have the following new items in the `Assets/Resources/Materials/CC4/<Name>`: `<Name>.Fbx`, `<Name>.json`, `<Name>_Importinfo.txt`, and a subfolder `textures` containing the textures of the character. These files should be checked in. 
 
 ![CC4 Export FBX dialog](images/CC4-Export.png)
 
-You should add your Reallusion Character Creator (CC4) project file to the top-level directory `Reallusion` of our Git repository. This allows us to make changes later if necessary. These files will be stored in our Git LFS.
+You should add your Reallusion Character Creator (CC4/CC5) project file to the top-level directory `Reallusion` of our Git repository. This allows us to make changes later if necessary. These files will be stored in our Git LFS.
 
 Additional ressources:
 * [Auto Setup for Unity](https://www.reallusion.com/auto-setup/unity/default.html) provided by Reallusion
@@ -29,7 +38,7 @@ The imported files should be checked into our Git repository.
 # Create prefab variant for player
 
 1. Right-click `Assets/Resources/Prefabs/CC4/BaseAvatar.prefab` and select _Create>Prefab Variant_ from the mouse menu. Give this new prefab variant the name `<Name>`.
-1. In the window _CC/iC Importer 3D_, press button _Preview_, which is the top-most button on the right-hand side with an eye enclosed in a kind of box. Then a new scene will be opened with the new character. In the corresponding game-object hierarchy, copy all children of the top-most game object representing the character altogether (named `<Name>`).
+1. In the window _CC/iC Importer 3D_, press button _Preview_, which is the top-most button on the right-hand side with an eye enclosed in a kind of box. Then a new scene will be opened with the new character. In the corresponding game-object hierarchy, copy all children of the top-most game object representing the character altogether (named `<Name>`). The avatar game object should be located in `RL_PreviewScenePrefab(Clone)/Preview Scene Container/Scene/Character Container/<Name>`.
 1. Then open the newly created prefab variant `Assets/Resources/Prefabs/CC4/<Name>.prefab` and paste the copied game objects as direct children of the top-most game object in the hierarchy using menu _Edit>Paste Special/Paste As Child (Keep Local Transform)_ (or use key shortcut Ctrl-Shift-V). The prefab variant will inherit all necessary game objects and their components from the base avatar (the behaviour). The newly created and added game objects define the avatar's appearance.
 
 ![CC4 prefab](images/CC4-Prefab.png)
@@ -58,6 +67,10 @@ Open the prefab variant for the new player avatar and select the top-most game o
 
 ![Settings for Aim IK component](images/AimIK.png)
 ![Settings of the Bones for Aim IK component](images/Bones.png)
+
+Fix the References of the _FullBodyBipedIK_ component as follows (the bones must be in line of bones for the feet and hands). You can also remove _Element 2_ in the _Spine_ list removing the last entry _CC_Base_Spine02 (Transform)_.
+
+![Settings for Full Body Biped IK component](images/FullBodyBipedIK.png)
 
 * Turn off the toggle _Is Head_ in material _Std_Skin_Head_ of the game object _CC_Base_Body_. Otherwise the face skin will not be rendered in the Unity editor play mode under Linux.
 
@@ -90,6 +103,23 @@ After the one-click setup of SALSA, you need to make the following further adjus
 * Remove component _Audio Source_ from the avatar.
 
 ![Adjustments to component SALSA](images/Salsa.png)
+
+# Configure FACSvatar
+For [FACSvatar](https://facsvatar.readthedocs.io/en/latest/getting_started/how_to_use.html) to work correctly, specific components must be added to the avatar.
+
+## FACSnimator Script
+The FACSnimator script must be added to the avatar. The script is located under `Assets/Plugins/FACSvatar/FACSnimator.cs`.
+
+It should be attached to the `CC_BaseBody` GameObject of the avatar.
+
+## Head Rotator Bone Script
+The Head Rotator Bone script must be added to the avatar. The script is located under `Assets/Plugins/FACSvatar/HeadRotatorBone.cs`.
+
+It should be attached to `CC_Base_BoneRoot` GameObject of the avatar.
+
+The following GameObjects must be referenced:
+* Joint Obj_head: `CC_Base_Head`
+* Joint Obj_neck: `CC_Base_NeckTwist02`
 
 # Configure the scenes
 
