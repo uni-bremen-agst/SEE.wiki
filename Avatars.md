@@ -7,7 +7,7 @@
 1. In the export dialog, select _Unity 3D_ as the _Target Tool Preset_. 
 1. Choose _Mesh_ from _FBX Options_. 
 1. Select _Delete Hidden Faces_ and (in CC4 also: _Use Subdivided Mesh_) from _Other Settings_. Deleting hidden faces improves rendering time as the hidden faces will not be seen anyway. According to Reallusion: "The subdivision feature with Character Creator 4 allows you to enhance the topology of your characters for smoother and more detailed final renders." (Note: This feature is no longer available in CC5.)
-1. Click on the sun-like button at the top beside _Target Tool_Preset_ (the tooltip shows_Advanced Settings_). Another window with settings will appear on the right. There, you must activate the checkbox for _Mouth Open as Morph_. This will add the `Merged_Open_Mouth` blendshape, which is used for facial animation and allows you to open your mouth properly.
+1. Click on the sun-like button at the top beside _Target Tool_Preset_ (the tooltip shows _Advanced Settings_). Another window with settings will appear on the right. There, you must activate the checkbox for _Mouth Open as Morph_. This will add the `Merged_Open_Mouth` blendshape, which is used for facial animation and allows you to open your mouth properly.
 1. Press button _Export_ when done. 
 1. Another dialog will show up, informing you that an exported character cannot be imported back. Press button _OK_. 
 1. Save the exported data in the SEE/Unity in a newly created folder `Assets/Resources/Materials/CC4/<Name>` where `<Name>` is the name of your character.
