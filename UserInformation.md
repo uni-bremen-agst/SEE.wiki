@@ -52,9 +52,22 @@ To specify which metric determines a particular length of a shape drawn for a no
 
 Alternative to a metric name, you can enter a constant float number, in which case that value will be used as a fixed length.
 
-Note: a metric value as well as a constant float will be clamped into the value range defined by _Minimal Block Length_ and _Maximal Block Length_. 
+Note: A metric value as well as a constant will be clamped into the value range defined by _Minimal Block Length_ and _Maximal Block Length_. See below.
 
 You need to specify at least three metrics for each node type. Some kinds of shapes (e.g., polygons and spiders) accept more metrics. If a node leverages fewer metrics than specified, the surplus metrics will be ignored.
+
+The metric values of a node selected for the dimensions are transformed into Unity coordinates in a multi-step approach as follow:
+
+1. The metrics are normalized. Currently, there are two normalizations. Given the range of values _R_ of a metric _M_ (if there is only a single graph _G_ rendered as a code city, _R_ is the set of values of _M_ for all nodes in _G_; if there is a series of graphs _G1_, _G2_, ... _Gn_ rendered as an evolution city, _R_ is the union of all values of _M_ of all nodes in any of the graphs _G1_, _G2_, ... _Gn_). Let _N_ be a node of _G_ or _G1_, _G2_, ... _Gn_, respectively. _M(N)_ denotes the value of metric _M_ for node _N_.
+
+    a. Linear scale: _M(N) / max(R)_
+    b. [Z-score](https://en.wikipedia.org/wiki/Standard_score): _(M(N) - m)/sd_ where _m_ is the mean of _R_ and _sd_ is the [standard deviation](https://en.wikipedia.org/wiki/Standard_deviation) of _R_. The Z-score allows a more meaningful comparison among different metrics.
+
+2. The normalized value will be clamped into the value range defined by _Minimal Block Length_ and _Maximal Block Length_
+
+3. An automated layout algorithm will compute the node layout. All but the treemap layout will maintain the width and depth of the nodes. The treemap layout, which uses all available space, will make changes to the width and depth to best allocate the available space. Thus, in can render only a single metric. The meaning of a treemap layout lies in the area, rather than the width and depth. For this reason, the two metrics determining the width and depth are multiplied and then the square root is given to the treemap layout as the single metric. Whatever the kind of layout, the resulting layout will be eventually scaled to fit into the available space defined by the table size on which the code city is rendered.
+
+In summary, one has to interpret the size of an object representing a node (e.g., a block or cylinder) proportionally to the original metrics and not as absolute metric values.
 
 ![Mapping node metrics onto the lengths of a shape](images/CodeCityInspectorLengths.png)
 
