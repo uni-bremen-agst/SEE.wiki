@@ -1,5 +1,8 @@
 # Our publications related to SEE
 
+## 2025
+* [Falko Galperin, Michel Krause, Rainer Koschke: Evaluation of the Language Server Protocol for Static Dependency Analysis](https://ieeexplore.ieee.org/document/11186051 "Falko Galperin, Michel Krause, Rainer Koschke: Evaluation of the Language Server Protocol for Static Dependency Analysis")
+
 ## 2024
 * [Leon Erhardt, Rainer Koschke: Comparing Attract Functions for the Reflexion Analysis Regarding the Usage of Dependencies and Words](literature/SAerCon_2025_Reflexion_Mapping.pdf "Leon Erhardt, Rainer Koschke: Comparing Attract Functions for the Reflexion Analysis Regarding the Usage of Dependencies and Words")
 * [Leon Erhardt, Rainer Koschke: A Controlled Experiment on the Usability of Automated Reflexion Mapping Suggestions Integrated in Code Cities](literature/SAerCon_2025_Reflexion_Usability.pdf "Leon Erhardt, Rainer Koschke: A Controlled Experiment on the Usability of Automated Reflexion Mapping Suggestions Integrated in Code Cities")
