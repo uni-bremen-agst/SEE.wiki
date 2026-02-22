@@ -42,11 +42,15 @@
 * [Thorsten Friedewold and Simon Leykum: Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus](literature/BA_Friedewold_Leykum.pdf "Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus")
 * [Michel Krause: Integration eines interaktiven Whiteboards (Drawable) für SEE](literature/MA_Michel_Krause.pdf "Integration eines interaktiven
 Whiteboards (Drawable) für SEE")
-
+* Hannes Lennart Kuß: Visualisierung von Git-Repositories mit SEE
+* Leon Erhardt: Ein Vergleich von Attract-Funktionen für die Reflexionsanalyse hinsichtlich Struktur, Code-Termen und interaktive Nutzung
 
 ## 2023
 * [Projektgruppe SEE, Bachelor project SEE (May 2023)](literature/SEE_Projektbericht_2023.pdf "Projektbericht Bachelorprojekt SEE
 2022/2023 (in German)")
+* Mirko Garlich: Visualisierung der CPU-Auslastung und des Speicherverbrauchs von Software mit Hilfe von Code-Cities
+* Matz Hannek Habermann: Statische Bestimmung von Einstiegspunkten in Aufrufgraphen für Unity-Programme
+* Amir Safarha: Animation der Mimik und Gestik von Unity Charakteren auf Basis von Emotionen
 
 ## 2022
 
