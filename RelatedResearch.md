@@ -25,11 +25,19 @@
 
 # Bachelor and Master Theses in the Context of SEE
 
+## 2026
+* Ferris El-Armouche: Entwicklung einer erweiterbaren Parser-Architektur zur Integration statischer Analysemetriken in Code Cities
+
 ## 2025
+* Sarah Augustinowski: Entwicklung eines Conversational Interface zur Steuerung von SEE und Abfrage von Graphdatenbanken
 * [William Behnke: Entwicklung eines Frameworks zur Erfassung und Übertragung von Nutzungsdaten von SEE](literature/BA_William_Behnke.pdf "William Behnke: Entwicklung eines Frameworks zur Erfassung und Übertragung von Nutzungsdaten von SEE")
+* Yvo Muskulus: Ein Vergleich von neun Facial Action Units (AUs) und vier Avatartypen für biosignalbasierte Mimikdarstellung
+* [Peter Veitz: Leistungsoptimierung der Webcam-Funktionalität im SEE-Projekt](literature/BA_Peter_Veitz.pdf "Leistungsoptimierung der Webcam-Funktionalität im SEE-Projekt")
+* Anna Zinner: Handbewegungserkennung und 3D-Avatar-Animation für die Desktop-Umgebung von SEE
+* Falko Galperin: Building Code Cities using the Language Server Protocol
+* Matthis Würdemann: Implementierung und Evaluation graphdatenbank-basierter Code Cities
 
 ## 2024
-* [Peter Veitz: Leistungsoptimierung der Webcam-Funktionalität im SEE-Projekt](literature/BA_Peter_Veitz.pdf "Leistungsoptimierung der Webcam-Funktionalität im SEE-Projekt")
 * [Lysander Gawenda: Virtuelle-Realität-Interaktion in SEE](literature/BA_Lysander_Gawenda.pdf "Virtuelle-Realität-Interaktion in SEE")
 * [Thorsten Friedewold and Simon Leykum: Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus](literature/BA_Friedewold_Leykum.pdf "Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus")
 * [Michel Krause: Integration eines interaktiven Whiteboards (Drawable) für SEE](literature/MA_Michel_Krause.pdf "Integration eines interaktiven
