@@ -52,7 +52,9 @@ To specify which metric determines a particular length of a shape drawn for a no
 
 Alternative to a metric name, you can enter a constant float number, in which case that value will be used as a fixed length.
 
-Note: A metric value as well as a constant will be clamped into the value range defined by _Minimal Block Length_ and _Maximal Block Length_. See below.
+Note: There is also a special _Level_ metric computed on the fly, that is, not imported from any graph provider. This metric is the nesting level of a node in the node hierarchy. The level of a root node is 0. For all other nodes, the level is the level of its parent plus 1. This metric is not modified by the multi-step transformation described below. It is updated whenever the node hierarchy changes.
+
+Note: An imported metric value as well as a constant will be clamped into the value range defined by _Minimal Block Length_ and _Maximal Block Length_. See below.
 
 You need to specify at least three metrics for each node type. Some kinds of shapes (e.g., polygons and spiders) accept more metrics. If a node leverages fewer metrics than specified, the surplus metrics will be ignored.
 
