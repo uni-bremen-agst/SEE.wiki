@@ -2,6 +2,7 @@
 
 ## 2025
 * [Falko Galperin, Michel Krause, Rainer Koschke: Evaluation of the Language Server Protocol for Static Dependency Analysis](https://ieeexplore.ieee.org/document/11186051 "Falko Galperin, Michel Krause, Rainer Koschke: Evaluation of the Language Server Protocol for Static Dependency Analysis")
+* [Hui Liu, Abhinav Veldanda, Rainer Koschke, Tanja Schultz and Dennis Küster: EMG-Based Action Unit Recognition: Feature Engineering, Machine Learning, and Real-Time Classification](https://doi.org/10.1007/978-3-031-96899-0_3 "Hui Liu, Abhinav Veldanda, Rainer Koschke, Tanja Schultz and Dennis Küster: EMG-Based Action Unit Recognition: Feature Engineering, Machine Learning, and Real-Time Classification")
 
 ## 2024
 * [Leon Erhardt, Rainer Koschke: Comparing Attract Functions for the Reflexion Analysis Regarding the Usage of Dependencies and Words](literature/SAerCon_2025_Reflexion_Mapping.pdf "Leon Erhardt, Rainer Koschke: Comparing Attract Functions for the Reflexion Analysis Regarding the Usage of Dependencies and Words")
