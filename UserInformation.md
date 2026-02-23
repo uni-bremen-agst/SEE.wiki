@@ -52,8 +52,6 @@ To specify which metric determines a particular length of a shape drawn for a no
 
 Alternative to a metric name, you can enter a constant float number, in which case that value will be used as a fixed length.
 
-Note: There is also a special _Level_ metric computed on the fly, that is, not imported from any graph provider. This metric is the nesting level of a node in the node hierarchy. The level of a root node is 0. For all other nodes, the level is the level of its parent plus 1. This metric is not modified by the multi-step transformation described below. It is updated whenever the node hierarchy changes.
-
 Note: An imported metric value as well as a constant will be clamped into the value range defined by _Minimal Block Length_ and _Maximal Block Length_. See below.
 
 You need to specify at least three metrics for each node type. Some kinds of shapes (e.g., polygons and spiders) accept more metrics. If a node leverages fewer metrics than specified, the surplus metrics will be ignored.
@@ -87,6 +85,8 @@ In summary, one has to interpret the size of an object representing a node (e.g.
 1. Go to section _Node Types_/_Node Type_ for the respective node type and select the property toggle _Type_ in the subsection _Color Property_.
 2. Pick the _Type Color_ for the node type.
 3. Toggle on/off _By Level_. If _By Level_ is set, the _Type Color_ will be varied by the level of the node in the node hierarchy of the underlying graph. This way, two nested nodes of the same node type can be distinguished visually. The color range for this variation starts at a lightened variant of _Type Color_ and ends at _Type Color_. That is, the node with the lowest level has _Type Color_ as its color. If _By Level_ is not set, all nodes of the same type have the same _Type Color_.
+
+Note: _Level_ is not an ordinary metric. It is computed on the fly, that is, not imported from any graph provider. Neither will it be exported. This metric is the nesting level of a node in the node hierarchy. The level of a root node is 0. For all other nodes, the level is the level of its parent plus 1. This metric is not modified by the multi-step transformation described above. It is updated whenever the node hierarchy changes.
 
 ![Configuring the color of a node to depict its type in the inspector of a code city](images/CodeCityInspectorTypeColor.png)
 
