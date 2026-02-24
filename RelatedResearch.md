@@ -31,7 +31,7 @@
 ## 2025
 * [Sarah Augustinowski: Entwicklung eines Conversational Interface zur Steuerung von SEE und Abfrage von Graphdatenbanken](literature/BA_Sarah_Augustinowski.pdf "Sarah Augustinowski: Entwicklung eines Conversational Interface zur Steuerung von SEE und Abfrage von Graphdatenbanken")
 * [William Behnke: Entwicklung eines Frameworks zur Erfassung und Übertragung von Nutzungsdaten von SEE](literature/BA_William_Behnke.pdf "William Behnke: Entwicklung eines Frameworks zur Erfassung und Übertragung von Nutzungsdaten von SEE")
-* Yvo Muskulus: Ein Vergleich von neun Facial Action Units (AUs) und vier Avatartypen für biosignalbasierte Mimikdarstellung
+* [Yvo Muskulus: Ein Vergleich von neun Facial Action Units (AUs) und vier Avatartypen für biosignalbasierte Mimikdarstellung](literature/BA_Yvo_Muskulus.pdf "Yvo Muskulus: Ein Vergleich von neun Facial Action Units (AUs) und vier Avatartypen für biosignalbasierte Mimikdarstellung")
 * [Peter Veitz: Leistungsoptimierung der Webcam-Funktionalität im SEE-Projekt](literature/BA_Peter_Veitz.pdf "Leistungsoptimierung der Webcam-Funktionalität im SEE-Projekt")
 * Anna Zinner: Handbewegungserkennung und 3D-Avatar-Animation für die Desktop-Umgebung von SEE
 * Falko Galperin: Building Code Cities using the Language Server Protocol
