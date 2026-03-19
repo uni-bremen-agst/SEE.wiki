@@ -46,7 +46,9 @@ The imported files should be checked into our Git repository.
 
 # Configure the prefab variant for player
 
-Open the prefab variant for the new player avatar and select the top-most game object in the hierarchy. Then configure the avatar using the Inspector window as follows:
+Open the prefab variant for the new player avatar and select the top-most game object in the hierarchy. Then select the menu entry _SEE/Configure CC5 Avatar_. This will automate the following steps, which are described below only for documenation purposes. You should not need to apply them manually.
+
+## Configure the animator
 
 * The _Avatar_ in _Animator_ component must be `<Name>Avatar`, which is contained in `Assets/Resources/Materials/CC4/<Name>/Prefabs/<Name>.Fbx`
 
@@ -76,7 +78,7 @@ Fix the References of the _FullBodyBipedIK_ component as follows (the bones must
 
 ![Turning off Is Head](images/IsHead.png)
 
-# Configure SALSA Lipsync
+## Configure SALSA Lipsync
 
 [SALSA LipSync](https://crazyminnowstudio.com/docs/salsa-lip-sync/modules/overview/) provides facial animation features for our avatars. In particular, it integrates with our voice chat Dissonance such that the avatar's lips are synchronized with the spoken words. The following SALSA components are attached to the avatar:
 
@@ -104,15 +106,16 @@ After the one-click setup of SALSA, you need to make the following further adjus
 
 ![Adjustments to component SALSA](images/Salsa.png)
 
-# Configure FACSvatar
+## Configure FACSvatar
+
 For [FACSvatar](https://facsvatar.readthedocs.io/en/latest/getting_started/how_to_use.html) to work correctly, specific components must be added to the avatar.
 
-## FACSnimator Script
+### FACSnimator Script
 The FACSnimator script must be added to the avatar. The script is located under `Assets/Plugins/FACSvatar/FACSnimator.cs`.
 
 It should be attached to the `CC_BaseBody` GameObject of the avatar.
 
-## Head Rotator Bone Script
+### Head Rotator Bone Script
 The Head Rotator Bone script must be added to the avatar. The script is located under `Assets/Plugins/FACSvatar/HeadRotatorBone.cs`.
 
 It should be attached to `CC_Base_BoneRoot` GameObject of the avatar.
