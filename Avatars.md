@@ -46,7 +46,7 @@ The imported files should be checked into our Git repository.
 
 # Configure the prefab variant for player
 
-Open the prefab variant for the new player avatar and select the top-most game object in the hierarchy. Then select the menu entry _SEE/Configure CC5 Avatar_. This will automate the following steps, which are described below only for documenation purposes. You should not need to apply them manually.
+Open the prefab variant for the new player avatar and select the top-most game object in the hierarchy. Then select the menu entry _SEE/Configure CC5 Avatar_. This will automate the following steps, which are described below only for documentation purposes. You should not need to apply them manually.
 
 ## Configure the animator
 
