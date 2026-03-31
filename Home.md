@@ -11,6 +11,7 @@
 * [Troubleshooting Knowledge Base](Troubleshooting)
 
 ## Technical Documentation
+* [Terminology](Terminology)
 * [Project Structure / Architecture](ProjectStructure)
 * [Software Structure / Architecture](SoftwareStructure)
 * [Current Scenes](Scenes)
