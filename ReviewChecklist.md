@@ -72,7 +72,7 @@ This list is by no means considered complete. Feel free to expand it.
 * Curly brackets must always be used in conditional statements (`if`
   and all sorts of loops) even if they are optional when there is only
   one nested statement.
-* Make sure that there is a \n at the end of every Log.Debug* message. Otherwise the console message prints ugly.
+* Make sure that there is a \n at the end of every `Log.Debug*` message. Otherwise the console message prints ugly.
 * Whenever possible use the simpler `new()` instead of `new T()`.
 
 ## Third-Party Components
