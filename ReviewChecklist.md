@@ -11,25 +11,25 @@ This list is by no means considered complete. Feel free to expand it.
   documented in the [C# documentation comments
   style](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/documentation-comments).
 
-* **Parameters, return values, and exceptions:**  
-  - All parameters (`<param>`), the return value (`<returns>`), and all exceptions (`<exception>`) of a method must be documented.  
-  - Documentation **must start with a capital letter**, unless the first element is an inline tag (`<see>` or `<paramref>`).  
+* **Parameters, return values, and exceptions:**
+  - All parameters (`<param>`), the return value (`<returns>`), and all exceptions (`<exception>`) of a method must be documented.
+  - Documentation **must start with a capital letter**, unless the first element is an inline tag (`<see>` or `<paramref>`).
   - Documentation **must end with a period**.
-  
-* **Summary:**  
-  - Each method, property, field, class must have a `<summary>` that clearly describes its behavior.  
+
+* **Summary:**
+  - Each method, property, field, class must have a `<summary>` that clearly describes its behavior.
   - Preconditions should be explicitly stated (e.g., whether a parameter may be null).
 
-* **Remarks:**  
-  - Use `<remarks>` to provide additional context that does not fit into the `<summary>`.  
-  - Examples include details about MonoBehaviours attached to prefabs, specific side effects, or implementation notes for derived classes.  
+* **Remarks:**
+  - Use `<remarks>` to provide additional context that does not fit into the `<summary>`.
+  - Examples include details about MonoBehaviours attached to prefabs, specific side effects, or implementation notes for derived classes.
   - `<remarks>` content should be clear, concise, and informative, ending with a period.
 
-* **Namespaces:**  
-  - Every namespace must be documented.  
-  - A namespace containing code developed by SEE must be under the root namespace `SEE` or one of its descendants.  
-  - The physical directory structure of the code must match the logical namespace structure.  
-    - Example: If there is a namespace `SEE.X.Y`, there must be a file `Y.cs` in the directory `SEE/X/Y/` containing the namespace declaration with an empty body.  
+* **Namespaces:**
+  - Every namespace must be documented.
+  - A namespace containing code developed by SEE must be under the root namespace `SEE` or one of its descendants.
+  - The physical directory structure of the code must match the logical namespace structure.
+    - Example: If there is a namespace `SEE.X.Y`, there must be a file `Y.cs` in the directory `SEE/X/Y/` containing the namespace declaration with an empty body.
   - A `<summary>` comment explaining the purpose of the namespace must appear immediately before the `namespace` keyword.
 
 ## Code Formatting
@@ -37,8 +37,8 @@ This list is by no means considered complete. Feel free to expand it.
 * The code is formatted using Visual studio's style. Use Ctrl-K F to
   format your code.
 
-* Do not use trailing whitespace at the end of a line. Trailing whitespace 
-  is unnecessary and is a source of potential merge conflicts and superflous 
+* Do not use trailing whitespace at the end of a line. Trailing whitespace
+  is unnecessary and is a source of potential merge conflicts and superflous
   code differences. There is a plug-in for visual studio named [RemoveTrailingWhitespaces](https://marketplace.visualstudio.com/items?itemName=Predelnik.RemoveTrailingWhitespaces2019) that removes
   trailing whitespace when a file is saved.
 
