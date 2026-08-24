@@ -84,6 +84,13 @@ This list is by no means considered complete. Feel free to expand it.
 * Make sure that there is a \n at the end of every `Log.Debug*` message. Otherwise the console message prints ugly.
 * Whenever possible use the simpler `new()` instead of `new T()`.
 
+## Tests
+
+* Use NUnit constraints instead of the classical `Assert.That*`.
+* There should be one testing class for each class. The name of the testing class is the name of the class with the prefix `Test`. For instance, if you have a class `Foo`, its corresponding testing class must be named `TestFoo.
+* The testing class must be in the same namespace as the class it tests.
+* All editor tests muss reside in folder `Assets/SEETests`; all play-mode tests must be contained in folder `Assets/SEEPlayModeTests`.
+
 ## Third-Party Components
 
 All third-party components must have licenses compatible with the MIT
