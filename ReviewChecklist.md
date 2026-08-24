@@ -44,6 +44,15 @@ This list is by no means considered complete. Feel free to expand it.
 
 * Use only `\n` for line endings.
 
+* Order the `using` directives so that all external namespaces come first,
+  followed by the `SEE` namespaces. Sort each of the two groups
+  alphabetically in ascending order.
+
+  Note that Visual Studio's *Remove and Sort Usings* cannot produce this
+  order, because it sorts all directives together: `SEE.X` would be placed
+  before `System.X` and `UnityEngine`. The two groups must be ordered
+  manually.
+
 ## Visibility modifiers `public`, `internal`, `protected`, `private`
 
 * Whenever possible, declarations should be made `private`.
