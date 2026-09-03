@@ -121,7 +121,7 @@ touched it, it stays disabled.
 
 The animation engine, attached to the avatar prefab itself.
 
-<img width="652" height="458" alt="EchoFace Inspector Component" src="https://github.com/user-attachments/assets/46d11827-314a-4371-8163-4d809a95b833" />
+<img width="652" height="458" alt="EchoFace Inspector" src="https://github.com/user-attachments/assets/46d11827-314a-4371-8163-4d809a95b833" />
 
 | Group | Field | Effect |
 |---|---|---|
@@ -144,7 +144,7 @@ The animation engine, attached to the avatar prefab itself.
 
 The tracking source, driving MediaPipe's Face Landmarker against the active webcam.
 
-<img width="651" height="91" alt="grafik" src="https://github.com/user-attachments/assets/4f4ad365-b19a-4df5-9c6d-209c986ab74f" />
+<img width="651" height="427" alt="MediaPipeFaceTracker Inspector" src="https://github.com/user-attachments/assets/68f72602-ec68-4eda-a7a4-45cf0000bbc5" />
 
 | Group | Field | Effect |
 |---|---|---|
@@ -155,7 +155,7 @@ The tracking source, driving MediaPipe's Face Landmarker against the active webc
 The network layer that connects a `MediaPipeFaceTracker` to an `EchoFace`
 across the network.
 
-<img width="652" height="117" alt="EchoFaceNetworkBridge Inspector Component" src="https://github.com/user-attachments/assets/1b2171e5-abde-4949-ac8e-e3d5b5250e43" />
+<img width="652" height="117" alt="EchoFaceNetworkBridge Inspector" src="https://github.com/user-attachments/assets/1b2171e5-abde-4949-ac8e-e3d5b5250e43" />
 
 | Group | Field | Effect |
 |---|---|---|
@@ -166,7 +166,7 @@ across the network.
 
 The control layer that binds the hotkey and manages conflicting components.
 
-<img width="653" height="426" alt="EchoFaceController Inspector Component" src="https://github.com/user-attachments/assets/69a5fe3e-9b07-49b9-87fe-6c3b6e4cee21" />
+<img width="653" height="426" alt="EchoFaceController Inspector" src="https://github.com/user-attachments/assets/69a5fe3e-9b07-49b9-87fe-6c3b6e4cee21" />
 
 | Group | Field | Effect |
 |---|---|---|
