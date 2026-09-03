@@ -50,12 +50,12 @@ a single responsibility:
 
 ```
 Webcam
-  └─▶ MediaPipeFaceTracker            (owning client: local detection)
-        └─▶ EchoFaceNetworkBridge     (owning client: packs + sends)
+  └─▶ MediaPipeFaceTracker                            (owner: detects locally)
+        └─▶ EchoFaceNetworkBridge                     (owner: packs + sends)
               └─▶ ServerRpc ─▶ Server
-                    └─▶ ClientRpc ─▶ every client, including the owner
-                          └─▶ EchoFaceNetworkBridge (each client: unpacks)
-                                └─▶ EchoFace         (each client: animates)
+                    └─▶ ClientRpc ─▶ everyone, including the owner
+                          └─▶ EchoFaceNetworkBridge   (everyone: unpacks)
+                                └─▶ EchoFace          (everyone: animates)
 ```
 
 Only the webcam of the owning client is ever read.
