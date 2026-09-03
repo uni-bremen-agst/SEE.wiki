@@ -44,6 +44,8 @@ This list is by no means considered complete. Feel free to expand it.
 
 * Use only `\n` for line endings.
 
+* Two or more blank lines in a row are not allowed. Blank lines are used to separate units of meaning. A single blank line is sufficient for this purpose.
+
 * Order the `using` directives so that all external namespaces come first,
   followed by the `SEE` namespaces. Sort each of the two groups
   alphabetically in ascending order.
