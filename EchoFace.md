@@ -88,7 +88,7 @@ What happens on toggle:
 Whether EchoFace starts enabled or disabled can be configured in the Inspector (see `Start Enabled` below).
 By default, it starts disabled.
 
-> **Note**: Animation for facial hair, such as beards or moustaches, is currently not supported. Because they are typically attached as separate child objects with their own independent blendshapes, EchoFace's target `CC_Base_Body` does not deform them. Consider using avatars without facial hair until a solution is implemented.
+> **Note**: Animation for facial hair, such as beards or moustaches, is currently not supported. Because they are typically attached as separate child objects with their own independent blendshapes, EchoFace's target `CC_Base_Body` does not deform them. Consider using avatars without facial hair (e.g., Eddy) until a solution is implemented.
 
 ## Handling of Conflicting Components
 
