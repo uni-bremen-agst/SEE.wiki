@@ -168,7 +168,7 @@ across the network.
 
 The control layer that binds the hotkey and manages conflicting components.
 
-<img width="653" height="426" alt="EchoFaceController Inspector" src="https://github.com/user-attachments/assets/69a5fe3e-9b07-49b9-87fe-6c3b6e4cee21" />
+<img width="653" height="427" alt="EchoFaceController Inspector" src="https://github.com/user-attachments/assets/3b1329e9-9720-4d20-98a3-a06a50b6148b" />
 
 | Group | Field | Effect |
 |---|---|---|
