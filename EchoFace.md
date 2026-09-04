@@ -123,21 +123,21 @@ touched it, it stays disabled.
 
 The animation engine, attached to the avatar prefab itself.
 
-<img width="652" height="458" alt="EchoFace Inspector" src="https://github.com/user-attachments/assets/46d11827-314a-4371-8163-4d809a95b833" />
+<img width="651" height="453" alt="EchoFace Inspector" src="https://github.com/user-attachments/assets/765665e4-11eb-4aea-a0f7-b0bd9e3b3588" />
 
 | Group | Field | Effect |
 |---|---|---|
-| **Avatar Settings** | `Skinned Mesh Renderer` | The renderer whose blendshapes are driven. Auto-detected from the avatar skeleton's configured body part if left empty. |
-| **Face Animation Settings** | `Enable Face Animation` | Master switch for all blendshape-driven facial animation. |
+| **Avatar** | `Skinned Mesh Renderer` | The renderer whose blendshapes are driven. Auto-detected from the avatar skeleton's configured body part if left empty. |
+| **Face Animation** | `Enable Face Animation` | Master switch for all blendshape-driven facial animation. |
 | | `Enable Viseme Synthesis` | Turns on synthesized mouth-shape ("viseme") blendshapes for speech, computed from tracked mouth blendshapes rather than tracked directly. |
 | | `Smoothing Rate` | Exponential smoothing applied to general blendshapes. Lower values are smoother but slower to react. |
 | | `Viseme Smoothing Rate` | Separate smoothing rate for viseme blendshapes, typically faster than general smoothing. |
 | | `Eye Squint Power` | Exponent applied to eye-squint blendshapes to make stronger squints more pronounced. Higher values exaggerate the effect further.|
-| **Head Rotation Settings** | `Enable Head Rotation` | Toggles head-bone rotation driven by tracked landmarks. |
+| **Head Rotation** | `Enable Head Rotation` | Toggles head-bone rotation driven by tracked landmarks. |
 | | `Head Transform` | The bone to rotate. Auto-detected from the avatar skeleton if left empty. Head rotation is disabled if it cannot be found. |
 | | `Rotation Smoothing Rate` | Exponential smoothing applied to head rotation. |
 | | `Tilt Correction` | Manual pitch offset (degrees) to compensate for the webcam's viewing angle. Also offsets vertical eye-look rotation. |
-| **Eye Rotation Settings** | `Enable Eye Rotation` | Toggles eye-bone rotation driven by eye-look blendshapes. |
+| **Eye Rotation** | `Enable Eye Rotation` | Toggles eye-bone rotation driven by eye-look blendshapes. |
 | | `Left/Right Eye Transform` | The eye bones to rotate. Auto-detected from the avatar skeleton if left empty. |
 | | `Eye Rotation Smoothing Rate` | Exponential smoothing applied to eye rotation. |
 | | `Eye Look Scale` | Scaling factor (degrees) converting eye-look blendshape intensity into an actual rotation angle. |
@@ -146,7 +146,7 @@ The animation engine, attached to the avatar prefab itself.
 
 The tracking source, driving MediaPipe's Face Landmarker against the active webcam.
 
-<img width="651" height="427" alt="MediaPipeFaceTracker Inspector" src="https://github.com/user-attachments/assets/68f72602-ec68-4eda-a7a4-45cf0000bbc5" />
+<img width="654" height="89" alt="MediaPipeFaceTracker Inspector" src="https://github.com/user-attachments/assets/6040b0c0-de99-46bf-a688-45a02b1bff41" />
 
 | Group | Field | Effect |
 |---|---|---|
@@ -157,7 +157,7 @@ The tracking source, driving MediaPipe's Face Landmarker against the active webc
 The network layer that connects a `MediaPipeFaceTracker` to an `EchoFace`
 across the network.
 
-<img width="652" height="117" alt="EchoFaceNetworkBridge Inspector" src="https://github.com/user-attachments/assets/1b2171e5-abde-4949-ac8e-e3d5b5250e43" />
+<img width="653" height="117" alt="EchoFaceNetworkBridge Inspector" src="https://github.com/user-attachments/assets/9281ba59-5f90-415e-a687-a412a4d88008" />
 
 | Group | Field | Effect |
 |---|---|---|
@@ -168,13 +168,13 @@ across the network.
 
 The control layer that binds the hotkey and manages conflicting components.
 
-<img width="653" height="427" alt="EchoFaceController Inspector" src="https://github.com/user-attachments/assets/3b1329e9-9720-4d20-98a3-a06a50b6148b" />
+<img width="652" height="427" alt="EchoFaceController Inspector" src="https://github.com/user-attachments/assets/f848df38-aa41-48a8-a848-b0977e03bb86" />
 
 | Group | Field | Effect |
 |---|---|---|
 | **Target** | `Echo Face` | The `EchoFace` to toggle. Auto-resolved from the same GameObject if left empty. |
 | | `Face Tracker` | The `MediaPipeFaceTracker` whose enabled state is kept in sync with `EchoFace`. Auto-resolved via `GetComponent` if left empty. |
-| **Conflicting Components** | `Conflicting Component Names` | Class names of components disabled while EchoFace is active and restored afterward. |
 | **Initial State** | `Start Enabled` | Whether `EchoFace` and its linked tracker should be enabled automatically upon scene start, rather than starting disabled. |
 | **Popup UI** | `Popup Duration` | How long, in seconds, the on-screen confirmation popup stays visible. |
 | | `Background Color` | Background color of the popup panel. |
+| **Conflict Resolution** | `Conflicting Component Names` | Class names of components disabled while EchoFace is active and restored afterward. |
