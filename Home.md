@@ -46,7 +46,6 @@
 
 # Bachelor Project (organizational information)
 
-* [Projekttagsinformationen](Projekttag)
 * [Plenum Beispielsablauf](Plenum)
 * [New Feature Ideas](NewIdeas)
 
