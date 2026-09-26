@@ -16,32 +16,18 @@ Splines are not only for cameras. Anything can be made to ride one — see [Movi
 
 ## Drawing a spline
 
-The Splines package offers, under *GameObject* → *Spline*, a number of preset shapes that can be used and reshaped for a Cinemachines scene. A free-form spline takes a few steps more.
+The Splines package offers, under *GameObject* → *Spline*, a number of preset shapes that can be taken and reshaped for a Cinemachines scene. A free-form spline is drawn instead with the **Create Spline** tool, the last in the palette down the left-hand side of the scene view.
 
-The spline tool is the last of the tools in the palette down the left-hand side of the scene view. It is offered only while a game object carrying a `SplineContainer` is selected — one of those **Add Spline** creates under the *Splines* group of your Cinemachines scene:
+![The Create Spline tool, marked in red, in the tool palette of the scene view](./images/cinemachines/cinemachines_splinetool.jpg)
 
-![The spline tool, marked in red, at the foot of the tool palette of the scene view](./images/cinemachines/cinemachines_splinetool.jpg)
+The tool is always offered. What it does depends on what is selected when you start clicking:
 
-It draws a spline directly into the scene. Its knots — the individual points of a spline — are placed on whatever surface you click, a wall or a floor say; clicking into empty space places them where the cardinal planes intersect. Press <kbd>Esc</kbd> to leave the tool when the spline is finished.
+* With a game object carrying a `SplineContainer` selected, the knots go into that spline. This is the case you want: **Add Spline** makes such an object under the *Splines* group of your Cinemachines scene, so select that one and keep it selected. See [Creating and managing a Cinemachines scene](CinemachinesScene).
+* With anything else selected, the tool makes a game object of its own, named *Spline*, at the root of the Unity scene rather than inside your Cinemachines scene. The spline works, but it is in the wrong place and has to be moved where it belongs by hand.
 
-A spline meant for a Cinemachines scene needs a game object carrying a *SplineContainer* component, which the *CinemachinesScene* component creates for you; see [Creating and managing a Cinemachines scene](CinemachinesScene).
+Knots — the individual points of a spline — are placed on whatever surface you click, a wall or a floor say; clicking into empty space places them where the cardinal planes intersect. They form the path in the order you place them. Clicking the first knot again closes the spline into a loop, and <kbd>Esc</kbd> leaves the tool when the spline is finished.
 
-Splines let a camera, or any other object, move along a path fixed in advance. For that to work, the scene must hold a properly defined spline.
-
-Select the spline game object you created, and make sure it stays selected for the steps below.
-
-The *SplineContainer* component lets you define points in space. They form a path in the order you create them.
-
-To edit the selected container you must be in the *spline context*, which appears in the toolbar at the top left of the scene view. It is offered only while a game object with a *SplineContainer* component is selected.
-
-With the spline game object selected, choose the **Create Spline** tool from that toolbar, the last of the tools down its left-hand side, and click in the scene to place knots, which form the spline. Clicking the first knot again closes the spline into a loop.
-
-![The Create Spline tool, marked in red, in the spline context toolbar](./images/cinemachines/cinemachines_insplinecontext.png)
-
-A spline can also be drawn straight from the scene view: choose **Create Spline** at the top left of the viewport and click where the camera or object is to travel.
-
-> [!NOTE]
-> A spline created that way appears as a game object named *Spline* at the root of the Unity scene, not inside the Cinemachines scene, so you will have to move it there yourself.
+Selecting a spline game object also brings up the *spline context* in the same toolbar, which is where the knots of a finished spline are moved, rotated and scaled. Those tools, unlike **Create Spline**, appear only while such an object is selected.
 
 <!-- navigation -->
 
