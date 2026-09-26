@@ -15,6 +15,8 @@ The pages below describe our own framework, which sets up the Cinemachine compon
 
 # Sources and further reading
 
+To be able to apply our framework, you should first make yourself familiar with the following concepts:
+
 * [Unity Cinemachine](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/index.html)
 * [Unity Splines](https://docs.unity3d.com/Packages/com.unity.splines@2.8/manual/index.html)
 * [Unity Timeline](https://docs.unity3d.com/Packages/com.unity.timeline@1.8/manual/index.html)
