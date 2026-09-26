@@ -1,7 +1,7 @@
 # Camera- and Object-Pathing with Splines
 
 The Cinemachine- and Splines-Extension allow for Cinemachine-Cameras and other GameObjects to move on a Spline.  
-For Spline Creation, refer to [Spline Creation](./cinemachines_create_spline.md) Chapter.
+For Spline Creation, refer to [Spline Creation](CinemachinesCreateSpline) Chapter.
 
 On a Single Spline you can have multiple Objects move a Spline, since no Collision should be used when moving Objects on a Spline.
 

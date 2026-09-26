@@ -12,7 +12,7 @@ Once the user determines, that the spline is complete, the Tool can be exited by
 
 ![Preview of Scene-View, with Spline-Context active and Spline-Tool available](./images/cinemachines/cinemachines_scene_draw_spline_tool.jpg)
 
-If the Spline is being created for use inside a Cinemachines-Scene, then a GameObject with a Spline-Container Component need to be created, utilizing the Cinemachines-Scene Component (refer [Creating and Managing a Cinemachines-Scene](./scene.md) for creating such Object).
+If the Spline is being created for use inside a Cinemachines-Scene, then a GameObject with a Spline-Container Component need to be created, utilizing the Cinemachines-Scene Component (refer [Creating and Managing a Cinemachines-Scene](CinemachinesScene) for creating such Object).
 
 Using Splines inside a Unity-Scene for Cinemachines enables a Camera and other Objects to move along a pre-defined Path inside a Unity-Scene.
 In order to have these Objects move along said Pathing, there needs to be a validly defined Spline Object inside the Scene.
