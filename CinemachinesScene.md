@@ -84,7 +84,7 @@ The copy also owns no folder of its own until it is set up, so its timeline and 
 
 ## Deleting a scene
 
-**Delete selected scene** removes the scene from the hierarchy **and deletes its folder from the project**, timeline, signals and all. This cannot be undone, so it asks first, and the inspector names the folder that will go before you press anything.
+**Delete Scene** removes the scene from the hierarchy **and deletes its folder from the project**, timeline, signals and all. This cannot be undone, so it asks first, and the inspector names the folder that will go before you press anything.
 
 A backup made beforehand is the only way back. See above.
 
