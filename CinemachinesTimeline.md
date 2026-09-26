@@ -34,7 +34,14 @@ The timeline of a newly created scene is empty. Every track on it is one you add
 
 This is the spine of a Cinemachines video, and the one track every scene needs.
 
-Add a `Cinemachine Track` and bind it to *CMC_MainPicture*, the main Cinemachine brain, which the framework put under *CinemachinesRoot* → *CinemachinesBrains*. Onto that track go `Cinemachine Shot` clips, each naming one of the scene's Cinemachine cameras. Whichever clip is under the playhead, its camera is the live one.
+Add a `Cinemachine Track` and bind it to *CMC_MainPicture*, the main Cinemachine brain, which the framework put under *CinemachinesRoot* → *CinemachinesBrains*. Onto that track go `Cinemachine Shot` clips, one per shot.
+
+A clip arrives empty, and an empty clip is an empty shot: it names no camera, so there is nothing for the brain to cut to. Select the clip and assign one of the scene's Cinemachine cameras to its **Virtual Camera** field in the inspector. That assignment is the entire content of a shot — where it begins, how long it lasts and what it gives way to are all decided by where the clip lies on the track.
+
+Whichever clip is under the playhead, its camera is the live one.
+
+> [!NOTE]
+> A clip is labelled on the track with the name of the camera assigned to it, which is what the suffix typed into **Suffix for Object** before pressing **Add Camera** is worth. Where the camera's name is not what you want to read there, the clip's **Display Name** overrides it: the two shots in the picture above are called *Intro: Zoom-In* and *Focus on City* that way, though their cameras are not.
 
 How two clips are laid out decides what happens between them:
 
