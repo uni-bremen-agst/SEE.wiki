@@ -6,8 +6,8 @@ See [Our own Cinemachines framework](CinemachinesIndex).
 
 # Unity Recorder package
 
-The Recorder package can be installed with the Unity package manager once
-preview packages are enabled through its "Advanced" menu.
+The Recorder package can be installed with the Unity package manager, under
+*Window* → *Package Manager* → *Unity Registry*.
 
 ## Normal videos
 * Open Recorder window through menu "Window=>General=>Recorder".
