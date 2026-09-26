@@ -1,42 +1,47 @@
-# Procedural Positioning of Cameras
+# Positioning a camera procedurally
 
 ![Cinemachine Camera with Options for Position](./images/cinemachines/cinemachines_camera-component_position-menu.png)
 
-The Position Control under the Procedural Components allows for positioning of the Camera during Runtime, based on conditions, mostly aligning with the **Tracking Target** or a different Object.
+**Position Control**, under **Procedural Components**, positions the camera at runtime according to some condition, usually its relation to the **Tracking Target** or to another object.
 
-There are multiple Options available from the Cinemachine-Extension, with each having a different purpose.
+Cinemachine offers several methods, each for a different purpose.
 
-## Methods for Positioning
+## Methods
 
 ### None
-This Option disables procedural positioning, thus making the camera stay still in the Scene.
+
+Procedural positioning is switched off and the camera stays where it is.
 
 ### Follow
-This Method and Component copies the Position of the ```Tracking Target``` set by the ```Cinemachine Camera```, while also maintaining an Offset. 
 
-For a detailed explanation, read [its Manual Page](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineFollow.html) for more information.
+The camera copies the position of the `Tracking Target` named in the `Cinemachine Camera` component, keeping a fixed offset from it.
+
+See [the manual page](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineFollow.html) for details.
 
 ### Spline Dolly
-The Spline Dolly gets its Position for an assigned GameObject, that contain a ```Spline Container```-Component with a defined Spline.
-This allows the Camera to move along a fixed Path, being positioned statically or dynamically with the **Automatic Dolly**-Option.
 
-More Information about this Method can be read in the [Cinemachine Manual about this Option](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineSplineDolly.html) or in the [Chapter about using the Spline](CinemachinesSplineUsage) inside this Wiki.
+The camera takes its position from a game object carrying a `Spline Container` component with a spline defined in it, and so moves along a fixed path. It can sit at one place on that path or be moved along it by the **Automatic Dolly** option.
+
+See the [Cinemachine manual](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineSplineDolly.html), or [Moving cameras and objects along splines](CinemachinesSplineUsage) in this wiki.
+
 ### Hard Lock to Target
-The [Hard Lock to Target](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineHardLockToTarget.html)-Option simply copies the Position of the ```Tracking Target```, defined inside ```Cinemachine Camera``` Component, and applies it to the Camera.
 
-The **Damping**-Field applies a delay to the responsiveness to the Camera, measured in Seconds.
+[Hard Lock to Target](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineHardLockToTarget.html) copies the position of the `Tracking Target` named in the `Cinemachine Camera` component and gives it to the camera unchanged.
+
+**Damping** delays how quickly the camera answers a movement of the target, in seconds.
 
 ### Third Person Follow
-The [Third Person Follow](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineThirdPersonFollow.html)-Option allows for a Camera to be kept in Place relative to the **Tracking Target**.  
-The Camera can be Set-Up to watch ''over the Shoulder'' of the **Tracking Target**, with the additional Options inside the Component.
+
+[Third Person Follow](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineThirdPersonFollow.html) holds the camera in place relative to the **Tracking Target**. With the further options of the component it can be set up to look over the target's shoulder.
 
 ### Orbital Follow
-This Option allows for Rotation in a variable relationship to the **Tracking Target**.
-Including a ```Cinemachine Input Axis Controller``` to the Camera enables the control of the position of the camera.
 
-For more Information, read the [Manual Page about the Orbital Follow](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineOrbitalFollow.html)-Option inside the Cinemachine Manual.
+The camera may rotate about the **Tracking Target** at a varying distance. Adding a `Cinemachine Input Axis Controller` to the camera puts that movement under the user's control.
+
+See the manual page on [Orbital Follow](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineOrbitalFollow.html).
 
 ### Position Composer
-The Position Composer moves the Camera to ensure a desired Screen-Space Position relative to the **Tracking Target**.
 
-The [Manual Page about the Position Composer](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachinePositionComposer.html) includes more Information about this Option and the associated Component.
+The camera is moved so as to keep the **Tracking Target** at a chosen place on the screen.
+
+See the manual page on the [Position Composer](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachinePositionComposer.html).
