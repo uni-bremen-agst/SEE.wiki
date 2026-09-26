@@ -21,14 +21,16 @@ When a new Cinemachines scene is created, its timeline opens this way of its own
 
 A timeline is a set of **tracks** drawn one above the other against a common ruler of time. A track carries either **clips**, which have a start and an end, or **markers**, which are single instants. The **playhead** is the vertical line saying which moment the scene is showing; dragging it moves the whole scene to that moment, cameras included, without the game running.
 
-The length of the timeline is the length of the video. By default it ends with the last clip on it.
+The length of the timeline is the length of the video. By default it ends with the last clip on it. Selecting the timeline asset shows **Duration Mode** in the inspector, where *Fixed Length* and the **Duration** beside it set an end of your own instead — for a video that is to run on past the last shot, or to stop before it. **Frame Rate** sits in the same place, and is worth settling before anything is recorded.
 
-Every track drives one object, named in the column on the left. The track's type says *what kind* of thing it drives; binding it says *which one*. A `Cinemachine Track` drives a Cinemachine brain, an `Animation Track` drives an `Animator`.
+Every track drives one object, named in the column on the left. The track's type says *what kind* of thing it drives; binding it says *which one*. A `Cinemachine Track` drives a `Cinemachine Brain`, a `Signal Track` a `Signal Receiver`, an `Activation Track` a game object, an `Animation Track` an `Animator`.
+
+To bind a track, drag the object from the hierarchy into the field beneath the track's name in the left-hand column, or click that field and choose from the list it drops down. Only what the track drives is accepted, so a `Cinemachine Track` will take a brain and nothing else.
 
 > [!NOTE]
 > Bindings are not kept in the timeline asset. They live on the `Playable Director` component of the scene game object, which is why the same timeline can be pointed at different objects in different Unity scenes — and why a track whose binding has been emptied does nothing at all, without complaining.
 
-The timeline of a newly created scene is empty. Every track on it is one you add, from the **+** button at the top left of the window or by right-clicking the empty track area.
+The timeline of a newly created scene is empty. Every track on it is one you add, from the **+** button at the top left of the window or by right-clicking the empty track area; each kind appears in that menu under its own name.
 
 ## Cutting between cameras
 
@@ -79,14 +81,14 @@ Markers can be dragged along the track afterwards, so the timing of a cue is som
 
 Cameras aside, two track types cover most of what a shot asks of the objects in *OtherObjects*:
 
-* An `Activation Track` bound to a game object switches it on for the length of its clip and off again after — a light, a label, a prop wanted for one shot only.
-* An `Animation Track` bound to an `Animator` moves the object itself, for anything that has to move without being a camera.
+* An `Activation Track` bound to a game object switches it on for the length of its clip and off again after — a light, a label, a prop wanted for one shot only. Right-click the track for **Add Activation Clip**, then drag the clip's ends to the moments the object is to come and go.
+* An `Animation Track` bound to an `Animator` moves the object itself, for anything that has to move without being a camera. Its clips cannot be made from the menu: either drag an existing `AnimationClip` from the project onto the track, or press the record button in the track's header and move the object in the scene view, which keys it where the playhead stands.
 
 ## Keeping a long timeline readable
 
-Tracks can be gathered into **track groups**, which fold away. One group per shot, as in the picture above, keeps a video of a dozen shots legible where the alternative is thirty tracks in a single column.
+Tracks can be gathered into **track groups**, which fold away. One group per shot, as in the picture above, keeps a video of a dozen shots legible where the alternative is thirty tracks in a single column. The **+** menu that adds tracks offers **Track Group** as well; drag tracks onto the group to move them inside it, and use **Track Sub-Group** to nest a group within a group.
 
-Tracks can also be locked and muted one by one, which is what you want while working on one shot among many.
+A track can also be silenced or frozen from its own context menu: **Mute** leaves it in place but stops it having any effect, which is how a shot is set aside without being deleted, and **Lock** protects it from being edited by accident while you work on its neighbours. Both have a *selected track only* variant for acting on one track of a selection.
 
 ## Watching it
 
