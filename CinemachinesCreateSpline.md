@@ -20,14 +20,21 @@ The Splines package offers, under *GameObject* → *Spline*, a number of preset 
 
 ![The Create Spline tool, marked in red, in the tool palette of the scene view](./images/cinemachines/cinemachines_splinetool.jpg)
 
-The tool is always offered. What it does depends on what is selected when you start clicking:
+The tool is always offered, but on its own it does not know which spline you mean. That is decided by the **tool context**, the button at the very top of the same palette — a cube for the default *GameObject* context, as in the picture above:
 
-* With a game object carrying a `SplineContainer` selected, the knots go into that spline. This is the case you want: **Add Spline** makes such an object under the *Splines* group of your Cinemachines scene, so select that one and keep it selected. See [Creating and managing a Cinemachines scene](CinemachinesScene).
-* With anything else selected, the tool makes a game object of its own, named *Spline*, at the root of the Unity scene rather than inside your Cinemachines scene. The spline works, but it is in the wrong place and has to be moved where it belongs by hand.
+* In the *Spline* context, the knots go into the spline you have selected. This is the case you want.
+* In the *GameObject* context, they do not. Each time you start drawing, the tool makes a game object of its own, named *Spline*, at the root of the Unity scene, and puts the knots in that — leaving the spline you meant to extend untouched.
+
+> [!IMPORTANT]
+> Selecting the spline is not enough, and this is the mistake that costs an afternoon. Selecting a game object carrying a `SplineContainer` only makes the *Spline* context **available**; you must then switch to it. Until you do, the context is still *GameObject*, and every attempt to draw produces another stray *Spline* at the top of the hierarchy while the spline you selected never changes.
+
+So, in order: select the spline that **Add Spline** made under the *Splines* group of your Cinemachines scene, click the context button and choose *Spline*, then take **Create Spline** and click in the scene. See [Creating and managing a Cinemachines scene](CinemachinesScene).
 
 Knots — the individual points of a spline — are placed on whatever surface you click, a wall or a floor say; clicking into empty space places them where the cardinal planes intersect. They form the path in the order you place them. Clicking the first knot again closes the spline into a loop, and <kbd>Esc</kbd> leaves the tool when the spline is finished.
 
-Selecting a spline game object also brings up the *spline context* in the same toolbar, which is where the knots of a finished spline are moved, rotated and scaled. Those tools, unlike **Create Spline**, appear only while such an object is selected.
+The *Spline* context also carries the tools for moving, rotating and scaling the knots of a finished spline. Those, unlike **Create Spline**, exist only inside it.
+
+Any stray *Spline* objects left at the root of the Unity scene by drawing in the wrong context can simply be deleted; nothing of your Cinemachines scene refers to them.
 
 <!-- navigation -->
 
