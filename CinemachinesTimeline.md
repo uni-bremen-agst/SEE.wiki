@@ -73,9 +73,23 @@ To place a signal, right-click the track at the moment it is to fire — the mar
 
 Select the marker, and its inspector shows **Emit Signal**, naming the signal it emits: one of those made with **Add Signal**, or a new one through **Create Signal…**. Two options sit below it. **Retroactive** fires the signal even when playback starts past the marker, and **Emit Once** fires it only on the first pass of a looping timeline.
 
-That same inspector tells you whether anything is listening. Where the bound receiver has no entry for this signal it says so plainly, and **Add Reaction** adds one there and then, without going to the receiver itself. The reaction is a method on any component of any object in the Unity scene, chosen as on any UnityEvent.
+That same inspector tells you whether anything is listening. Where the bound receiver has no entry for this signal it says so plainly, and **Add Reaction** adds one there and then, without going to the receiver itself. The reaction is a method on any component of any object in the Unity scene, chosen as on any UnityEvent: drag the object in, then pick the method from the list.
 
 Markers can be dragged along the track afterwards, so the timing of a cue is something you watch against the shot rather than a number you guess at in a script. See [Creating a signal](CinemachinesScene#creating-a-signal).
+
+### An example: starting the evolution
+
+The use that comes up first in SEE is setting a code city evolving at a chosen moment of the video.
+
+A `SEECityEvolution` game object carries an `AnimationInteraction` component, which is what the buttons of the evolution player press. Its `PressPlay()` starts and pauses the evolution, and `PressReverse()`, `PressFastForward()` and `PressFastBackward()` sit beside it. All four take no argument, so all four appear in the reaction list.
+
+A signal calling `PressPlay` therefore starts the city evolving on the frame you chose. The alternative is clicking the play button by hand while the recording runs, which is the thing the cue exists to avoid: the camera move and the evolution begin together, the same way on every take.
+
+> [!NOTE]
+> `AnimationInteraction` is put on the city object by **Start Evolution**, and not before. Until that has been pressed there is no such component for the reaction to point at, so start the evolution once before wiring the signal up.
+
+> [!WARNING]
+> A reaction aimed at a code city refers to an object outside the Cinemachines root, and those references do not survive a play-mode restore. After restoring a root, check that the reactions still name what they used to; see [Backing up and restoring](CinemachinesBackupRestore).
 
 ## Driving the rest of the scene
 
