@@ -53,6 +53,8 @@ A spline is the route a camera travels; see [Creating and modifying a spline](Ci
 
 Select the scene game object and press **Add Spline**. A new game object is created with a *SplineContainer* component attached.
 
+As for all other game objects created by the buttons of the scene game object, you may give a spline a name if you wish.
+
 ## Creating a signal
 
 A signal is a cue on the timeline: *at this moment, do that*.
@@ -61,7 +63,7 @@ The timeline moves cameras by itself, but it cannot know what else a shot needs 
 
 [Signals](https://docs.unity3d.com/Packages/com.unity.timeline@1.8/api/UnityEngine.Timeline.SignalAsset.html) are therefore how a video stops being only camerawork and starts driving the scene it films.
 
-Press **Add Signal** in the *CinemachinesScene* component to create one; it is stored in the folder of the scene. Here too a suffix may be given, in the **Suffix for Object** field, which makes the signal easier to find in a drop-down menu.
+Press **Add Signal** in the *CinemachinesScene* component to create one; it is stored in the folder of the scene. Here too a suffix may be given, in the **Suffix for Object** field, which makes the signal easier to find in a drop-down menu. You may provide a name for the signal if you wish.
 
 A signal can then be placed on the signal track of a timeline, where it invokes the function assigned to it as the timeline reaches it.
 
@@ -73,7 +75,7 @@ A camera aims at whatever its **Tracking Target** or **Look At Target** names, a
 
 Two things follow from its being an ordinary object. You can move it, and the subject of the shot moves with it — which is easier to judge than editing the camera's offsets. And you can animate it on the timeline, so that the camera's attention travels independently of the camera itself: a shot can hold still while what it watches moves, or move while what it watches holds still.
 
-Press **Add Focus Object** in the *CinemachinesScene* component. The new object appears under *FocusObjects* in the scene. Unlike the other things created here it is not selected afterwards, so that you can create several in a row and place them at your leisure.
+Press **Add Focus Object** in the *CinemachinesScene* component. The new object appears under *FocusObjects* in the scene. Unlike the other things created here it is not selected afterwards, so that you can create several in a row and place them at your leisure. You may provide a name for the focus object if you wish.
 
 ## Backing a scene up
 
