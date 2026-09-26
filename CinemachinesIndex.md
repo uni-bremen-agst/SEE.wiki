@@ -2,14 +2,14 @@
 
 This Project utilizes the ```Cinemachines``` Unity-Extension, along with others, to produce Camera- and Object-Pathings, that get used to demonstrate or explain the capabilities of SEE.
 
- * [Setting up Cinemachines](./CinemachinesInitialSetup.md)
- * [Creating and Managing a Cinemachines-Scene](./CinemachinesScene.md)
- * [Utilizing the Timeline-Window](./CinemachinesTimeline.md)
- * [Creating Splines](./CinemachinesCreateSpline.md)
- * [Configure and utilization of Splines](./CinemachinesSplineUsage.md)
- * [Cinemachine-Camera Position Options](./CinemachinesCameraPosition.md)
- * [Cinemachine-Camera Rotation Options](./CinemachinesCameraRotation.md)
- * [Integrate ```Recorder```-Extension for recording Scenes](./CinemachinesExportRecorderClips.md)
+ * [Setting up Cinemachines](CinemachinesInitialSetup)
+ * [Creating and Managing a Cinemachines-Scene](CinemachinesScene)
+ * [Utilizing the Timeline-Window](CinemachinesTimeline)
+ * [Creating Splines](CinemachinesCreateSpline)
+ * [Configure and utilization of Splines](CinemachinesSplineUsage)
+ * [Cinemachine-Camera Position Options](CinemachinesCameraPosition)
+ * [Cinemachine-Camera Rotation Options](CinemachinesCameraRotation)
+ * [Integrate ```Recorder```-Extension for recording Scenes](CinemachinesExportRecorderClips)
 
 # Used Sources and further references
 

@@ -20,7 +20,7 @@ For a detailed explanation, read [its Manual Page](https://docs.unity3d.com/Pack
 The Spline Dolly gets its Position for an assigned GameObject, that contain a ```Spline Container```-Component with a defined Spline.
 This allows the Camera to move along a fixed Path, being positioned statically or dynamically with the **Automatic Dolly**-Option.
 
-More Information about this Method can be read in the [Cinemachine Manual about this Option](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineSplineDolly.html) or in the [Chapter about using the Spline](./CinemachinesSplineUsage.md) inside this Wiki.
+More Information about this Method can be read in the [Cinemachine Manual about this Option](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineSplineDolly.html) or in the [Chapter about using the Spline](CinemachinesSplineUsage) inside this Wiki.
 ### Hard Lock to Target
 The [Hard Lock to Target](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineHardLockToTarget.html)-Option simply copies the Position of the ```Tracking Target```, defined inside ```Cinemachine Camera``` Component, and applies it to the Camera.
 
