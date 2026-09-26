@@ -12,7 +12,7 @@ The Unity scene holds the subject — the code city and whatever else is being s
 
 Each scene also owns a folder in the project, where its timeline and its signals are kept. Deleting the scene deletes that folder, which is why deletion asks first.
 
-![Inspector View of the CinemachinesScenes](./images/cinemachines/cinemachines_scenes_root.jpg)
+![A Cinemachines scene in the inspector](./images/cinemachines/cinemachines_scenes_root.jpg)
 
 ## How a scene is arranged
 

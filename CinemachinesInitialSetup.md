@@ -8,11 +8,11 @@ To set them up, use any one of the following:
  * Choose *GameObject* → *SEE* → *Cinemachines* → *Add Cinemachines Root* from the menu bar.
  * Choose *SEE* → *Cinemachines* → *Add Cinemachines Root* from the menu bar.
 
-![Preferred way of creating a Cinemachines-Root](./images/cinemachines/cinemachines_root_creation.jpg)
+![Adding a Cinemachines root from the SEE menu](./images/cinemachines/cinemachines_root_creation.jpg)
 
 The editor may freeze for a moment while the asset database is updated.
 
-![Inspector View of Cinemachines-Root](./images/cinemachines/cinemachines_root.png)
+![A Cinemachines root in the inspector](./images/cinemachines/cinemachines_root.png)
 
 Name every component and game object that exists only for Cinemachine clearly, so that a camera rendering the player's viewport is not mistaken for one belonging to a Cinemachines scene.
 

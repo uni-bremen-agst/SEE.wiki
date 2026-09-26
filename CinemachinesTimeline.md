@@ -1,10 +1,10 @@
 # Using the Unity timeline
 
-![Example Timeline of a Scene](./images/cinemachines/cinemachines_timeline_example.png)
+![An example timeline of a Cinemachines scene](./images/cinemachines/cinemachines_timeline_example.png)
 
 The Unity timeline and its window are the tools for building sequences in Unity.
 
-![Inspector View of the Cinemachines-Scene](./images/cinemachines/cinemachines_timeline_button.jpg)
+![The Open Timeline button in the inspector of a Cinemachines scene](./images/cinemachines/cinemachines_timeline_button.jpg)
 
 The timeline window opens from the menu bar under *Window* → *Sequencing* → *Timeline*.
 

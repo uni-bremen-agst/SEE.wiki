@@ -10,7 +10,7 @@ Several objects may share one spline, since objects moving along a spline should
 
 Once a spline exists, set up a `Cinemachine Camera` to follow it. In the `Cinemachine Camera` component, choose `Spline Dolly` under **Procedural Components** → **Position Control**. The component this needs is added for you.
 
-![Options available inside the Cinemachine Spline Dolly Component](./images/cinemachines/cinemachine_camera-component_pathing.png)
+![Options of the Cinemachine Spline Dolly component](./images/cinemachines/cinemachine_camera-component_pathing.png)
 
 In the `Cinemachine Spline Dolly` component, name the spline to follow under its `Spline` property.
 

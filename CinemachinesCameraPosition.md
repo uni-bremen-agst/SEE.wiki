@@ -1,6 +1,6 @@
 # Positioning a camera procedurally
 
-![Cinemachine Camera with Options for Position](./images/cinemachines/cinemachines_camera-component_position-menu.png)
+![The Cinemachine Camera component with its position options](./images/cinemachines/cinemachines_camera-component_position-menu.png)
 
 **Position Control**, under **Procedural Components**, positions the camera at runtime according to some condition, usually its relation to the **Tracking Target** or to another object.
 

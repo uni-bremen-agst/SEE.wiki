@@ -12,7 +12,7 @@ For the Recorder to capture those textures, the timeline needs a `Recorder Track
 
 Every clip should carry at least the settings below, `Clip Timings` aside, so that it records from the primary output.
 
-![Preferred Settings for the Recorder Clip](./images/cinemachines/cinemachines_recorder_clip.jpg)
+![Preferred settings for a Recorder clip](./images/cinemachines/cinemachines_recorder_clip.jpg)
 
 Where the file is written is set under `Output File` → `Path` and `File Name`.
 

@@ -1,6 +1,6 @@
 # Rotating a camera procedurally
 
-![Cinemachine Camera with Options for Rotation](./images/cinemachines/cinemachines_camera-component_rotation-menu.png)
+![The Cinemachine Camera component with its rotation options](./images/cinemachines/cinemachines_camera-component_rotation-menu.png)
 
 For some shots the director wants a particular object, or group of them — *the target* below — kept in view, or wants the camera to turn in a particular way. The `Rotation Control` property of the `Cinemachine Camera` component governs this.
 
