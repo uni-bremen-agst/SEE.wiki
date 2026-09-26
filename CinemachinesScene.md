@@ -12,6 +12,14 @@ The Unity scene holds the subject — the code city and whatever else is being s
 
 Each scene also owns a folder in the project, where its timeline and its signals are kept. Deleting the scene deletes that folder, which is why deletion asks first.
 
+## Creating a Cinemachines scene
+
+Select the game object carrying the *Cinemachines Root* component and press **Add Scene**. This also creates the folder structure the scene needs in the project.
+
+You may append a suffix to the name of the scene by typing it into the **Scene Name** field first.
+
+The newly created scene GameObject will show up as a child of `CinemachinesRoot/Scenes`.
+
 ![A Cinemachines scene in the inspector](./images/cinemachines/cinemachines_scenes_root.jpg)
 
 ## How a scene is arranged
@@ -24,12 +32,6 @@ A scene sorts what it holds into four groups, which are created along with it:
 * *OtherObjects* — anything else the shot needs that is none of the above: a light to be switched on, a prop to be revealed, an object whose only part in the video is to be animated on the timeline.
 
 The buttons described below fill the first three. Nothing fills *OtherObjects* for you; it is a place to put things yourself, so that everything belonging to one piece of filming stays together and disappears with it.
-
-## Creating a Cinemachines scene
-
-Select the game object carrying the *Cinemachines Root* component and press **Add Scene**. This also creates the folder structure the scene needs in the project.
-
-You may append a suffix to the name of the scene by typing it into the **Scene Name** field first.
 
 ## Opening the timeline
 

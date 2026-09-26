@@ -9,14 +9,14 @@ To set them up, use any one of the following:
 
 ![Adding a Cinemachines root from the SEE menu](./images/cinemachines/cinemachines_root_creation.jpg)
 
-The editor may freeze for a moment while the asset database is updated.
+It may take a moment until the asset database is updated. In the GameObject hierarchy a new GameObject named `CinemachinesRoot` should show up. Select it and you should see the following components in the Unity Inspector.
 
 ![A Cinemachines root in the inspector](./images/cinemachines/cinemachines_root.png)
 
 Name every component and game object that exists only for Cinemachine clearly, so that a camera rendering the player's viewport is not mistaken for one belonging to a Cinemachines scene.
 
 > [!NOTE]
-> Only one game object carrying a `Cinemachines Root` component can be active at a time.
+> Only one game object carrying a `CinemachinesRoot` component can be active at a time.
 > Where a scene holds more than one, all but the first are disabled.
 
 > [!WARNING]
