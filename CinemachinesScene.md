@@ -35,6 +35,10 @@ The buttons described below fill the first three. Nothing fills *OtherObjects* f
 
 ## Opening the timeline
 
+Every scene owns one timeline, and the timeline is where the video is actually composed. Everything else the scene holds — the cameras, the routes they travel, the points they look at — stands ready without saying when it is wanted. The timeline says: which camera is live from which moment to which, how one gives way to the next, and at what instant a signal fires. It sets the length of the finished video as well, and it is what the Recorder reads when the video is written to a file.
+
+A scene is built once; its timeline is revised until the shot is right. See [Using the Timeline window](CinemachinesTimeline) for how to work in it.
+
 Select the newly created scene object in the hierarchy and press **Open Timeline** to open the timeline of the selected scene. A window opens with the scene's [TimelineAsset](https://docs.unity3d.com/Packages/com.unity.timeline@1.8/api/UnityEngine.Timeline.TimelineAsset.html) selected and locked.
 
 ## Creating a Cinemachine camera
