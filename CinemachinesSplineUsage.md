@@ -40,6 +40,14 @@ The position is not altered at all. Use this where something else updates it, a 
 
 The position advances at a constant speed, which is set in the `Speed` property and can be changed either while editing or at runtime from a script.
 
+There is no one unit for it. Cinemachine defines the property as a speed "in current position units per second", and those are the units chosen beside `Spline Position` on the same component. The same number therefore means three different things:
+
+* With `Distance`, it is Unity world units per second. `Speed` 2 covers two units of spline each second, whatever the spline's length.
+* With `Normalized`, it is whole splines per second. `Speed` 1 travels the entire spline in one second and `Speed` 0.1 takes ten, whatever its length.
+* With `Knot`, it is knot indices per second. `Speed` 1 passes one knot per second, so the pace over the ground rises and falls with the spacing of the knots.
+
+`Distance` is usually the one to want. It is the only one of the three in which the camera's speed through the city does not depend on how the spline happened to be drawn: lengthening a route in `Normalized` makes the camera faster, and adding a knot in `Knot` makes it slower, where in `Distance` neither changes anything.
+
 ### Nearest Point to Target
 
 Where the camera or object is to follow its view target closely, set the method to `Nearest Point to Target`. The target is the one named by the `Tracking Target` property of the `Cinemachine Camera` component.
