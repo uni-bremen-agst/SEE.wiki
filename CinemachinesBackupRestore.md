@@ -16,7 +16,7 @@ Only the Cinemachines root is saved. Anything you changed elsewhere in the scene
 
 ## Seeing what can be restored
 
-*SEE* → *Cinemachines* → *Show Restorable Cinemachines Roots* lists the Unity scenes that have a backup waiting. It is the same list the dialog shows on leaving play mode, available whenever you want it.
+*SEE* → *Cinemachines* → *Show Restorable Cinemachines Roots* lists the Unity scenes that have a backup waiting, and says plainly when none has. It is the same list the dialog shows on leaving play mode, available whenever you want it.
 
 ## Restoring
 
