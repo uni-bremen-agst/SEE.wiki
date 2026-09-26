@@ -10,7 +10,7 @@ The Recorder package can be installed with the Unity package manager, under
 *Window* → *Package Manager* → *Unity Registry*.
 
 ## Normal videos
-* Open Recorder window through menu "Window=>General=>Recorder".
+* Open Recorder window through menu *Window* → *General* → *Recorder*.
 * Add new recorder through button "Add New Recorders" in Recorder
   window selecting "Movie".
 * Select "GameView" for "Source".
@@ -25,7 +25,7 @@ The Recorder package can be installed with the Unity package manager, under
   scene. Enter path of camera through the Inspector window as
   parameters of this script. Enable this script and disable the
   FlyCamera.cs script attached to the camera, too.
-* Open Recorder window through menu "Window=>General=>Recorder".
+* Open Recorder window through menu *Window* → *General* → *Recorder*.
 * Add new recorder through button "Add New Recorders" in Recorder
   window selecting "Movie".
 * Select "360 View" for "Source".
