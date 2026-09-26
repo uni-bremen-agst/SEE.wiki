@@ -24,4 +24,4 @@ Where the file is written is set under `Output File` → `Path` and `File Name`.
 
 ---
 
-← [Camera rotation options](CinemachinesCameraRotation) | [Overview](CinemachinesIndex)
+← [Camera rotation options](CinemachinesCameraRotation) | [Overview](CinemachinesIndex) | [Backing up and restoring](CinemachinesBackupRestore) →

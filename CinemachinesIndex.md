@@ -12,6 +12,7 @@ The pages below describe our own framework, which sets up the Cinemachine compon
  * [Camera position options](CinemachinesCameraPosition)
  * [Camera rotation options](CinemachinesCameraRotation)
  * [Recording a scene with the Recorder package](CinemachinesExportRecorderClips)
+ * [Backing up and restoring](CinemachinesBackupRestore)
 
 # Sources and further reading
 
