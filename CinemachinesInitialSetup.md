@@ -20,6 +20,15 @@ Name every component and game object that exists only for Cinemachine clearly, s
 > Only one game object carrying a `Cinemachines Root` component can be active at a time.
 > Where a scene holds more than one, all but the first are disabled.
 
+> [!WARNING]
+> **What you make with this framework does not belong in git.**
+>
+> The Cinemachines root, the scenes beneath it, the folders they own under `Assets/Cinemachines/Scenes` with their timelines and signals, and any backup prefabs are the working material of one video and one person. They are of no use to anyone else and would only be in the way.
+>
+> Git does not ignore any of it, so keeping it out of a commit is yours to do. Read what `git status` reports before you stage anything, and never stage a whole directory without looking.
+>
+> The framework itself is a different matter and is in git already: the scripts, the prefabs under `Assets/Resources/Prefabs/Cinemachines`, the user-interface assets and the two shared render textures. Those you neither add nor remove.
+
 <!-- navigation -->
 
 ---

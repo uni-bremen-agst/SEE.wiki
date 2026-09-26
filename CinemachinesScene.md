@@ -79,6 +79,9 @@ What does **not** survive the journey is anything naming an object outside the s
 
 The copy also owns no folder of its own until it is set up, so its timeline and signals are not those of the scene it was copied from. That is deliberate: two scenes sharing one folder would have either of them able to delete the other's assets.
 
+> [!WARNING]
+> A backup lands under `Assets/Resources/Prefabs/Cinemachines/Scenes`, and the folders above it are in git. The backup itself is not to be: it is working material of yours, like the scene it was made from. Mind `git status` after backing one up, and see [Setting up a Unity scene for Cinemachine](CinemachinesInitialSetup) on what does and does not belong in the repository.
+
 ## Deleting a scene
 
 **Delete selected scene** removes the scene from the hierarchy **and deletes its folder from the project**, timeline, signals and all. This cannot be undone, so it asks first, and the inspector names the folder that will go before you press anything.
