@@ -18,7 +18,7 @@ Select the game object carrying the *Cinemachines Root* component and press **Ad
 
 You may append a suffix to the name of the scene by typing it into the **Scene Name** field first.
 
-The newly create scene GameObject will show up as a child of `CinemachinesRoot/Scenes`.
+The newly created scene GameObject will show up as a child of `CinemachinesRoot/Scenes`.
 
 ![A Cinemachines scene in the inspector](./images/cinemachines/cinemachines_scenes_root.jpg)
 
