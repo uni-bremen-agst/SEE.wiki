@@ -62,11 +62,18 @@ The two brains render into two separate render textures, *CinemachinesMainOutput
 
 ## Firing signals
 
-A signal track carries markers rather than clips. Add a `Signal Track` and bind it to the Cinemachines scene game object itself, which carries the `Signal Receiver` the framework placed there when the scene was created.
+A signal track carries markers rather than clips. Add a `Signal Track`; what it binds to is a `Signal Receiver`, and the framework put one on the Cinemachines scene game object when the scene was created, so drag that object into the binding field.
 
-Drop a marker on the track at the moment something is to happen and name the signal it stands for — one of those made with **Add Signal**. The receiver lists each signal beside the reaction it provokes, which may be a method on any component of any object in the Unity scene.
+To place a signal, right-click the track at the moment it is to fire — the marker lands where you click — and take one of two entries:
 
-Because the marker sits on the ruler, its timing is something you drag and watch against the shot rather than a number you guess at in a script. See [Creating a signal](CinemachinesScene#creating-a-signal).
+* **Add Signal Emitter** makes the marker with no signal chosen yet.
+* **Add Signal Emitter From Signal Asset** asks which signal first, which is the shorter way round when the signal already exists.
+
+Select the marker, and its inspector shows **Emit Signal**, naming the signal it emits: one of those made with **Add Signal**, or a new one through **Create Signal…**. Two options sit below it. **Retroactive** fires the signal even when playback starts past the marker, and **Emit Once** fires it only on the first pass of a looping timeline.
+
+That same inspector tells you whether anything is listening. Where the bound receiver has no entry for this signal it says so plainly, and **Add Reaction** adds one there and then, without going to the receiver itself. The reaction is a method on any component of any object in the Unity scene, chosen as on any UnityEvent.
+
+Markers can be dragged along the track afterwards, so the timing of a cue is something you watch against the shot rather than a number you guess at in a script. See [Creating a signal](CinemachinesScene#creating-a-signal).
 
 ## Driving the rest of the scene
 
