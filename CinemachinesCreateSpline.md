@@ -1,5 +1,21 @@
 # Creating and modifying a spline
 
+## What a spline is for
+
+A spline is the route a camera travels through the city.
+
+Without one, a moving shot has to be described moment by moment: the camera is here at this second and there at that one, and every change of mind means moving the key frames again. A spline turns that around. You draw the route once — along a street, around a building, up and away from the roofs — and then say separately how fast to travel along it. Where the camera is at any instant follows from the two.
+
+That separation of *where* from *when* is the point of the thing, and it is what makes a shot worth revising:
+
+* The route stays as it is while you change the speed, so a fly-through that feels hurried is slowed without being drawn again.
+* The camera can look wherever you like while it travels the route; what it points at is not tied to which way it is going. A camera may run down a street while holding its gaze on one building.
+* Several objects can share one spline, since nothing on a spline collides with anything else.
+
+Splines are not only for cameras. Anything can be made to ride one — see [Moving cameras and objects along splines](CinemachinesSplineUsage).
+
+## Drawing a spline
+
 The Splines package offers, under *GameObject* → *Spline*, a number of preset shapes that can be used and reshaped for a Cinemachines scene. A free-form spline takes a few steps more.
 
 ![Inactive Spline-Tool in Unity-Scene](./images/cinemachines/cinemachines_splinetool_inactive.jpg)

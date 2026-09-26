@@ -6,6 +6,8 @@ For some shots the director wants a particular object, or group of them — *the
 
 Most shots are served by either `Rotation Composer` or `Hard Look At`, together with a `Tracking Target` or `Look At Target` naming the object to be kept in frame.
 
+Where no object in the scene is the right thing to name — the gap between two buildings, say, or a point that drifts as the shot proceeds — name a focus object instead. See [Creating a focus object](CinemachinesScene#creating-a-focus-object).
+
 ## Methods
 
 Cinemachine offers several ways for a camera to keep the target in view.
