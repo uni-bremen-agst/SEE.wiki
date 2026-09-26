@@ -18,7 +18,7 @@ Splines are not only for cameras. Anything can be made to ride one — see [Movi
 
 The Splines package offers, under *GameObject* → *Spline*, a number of preset shapes that can be used and reshaped for a Cinemachines scene. A free-form spline takes a few steps more.
 
-The spline tool, which is always available, is the last of the tools in the palette down the left-hand side of the scene view (it is available only if you select a game object holding a `SplineContainer`; such game objects are created under your Cinemachines scene's `Splines` game objects as created when you pressed button **Add Spline**):
+The spline tool is the last of the tools in the palette down the left-hand side of the scene view. It is offered only while a game object carrying a `SplineContainer` is selected — one of those **Add Spline** creates under the *Splines* group of your Cinemachines scene:
 
 ![The spline tool, marked in red, at the foot of the tool palette of the scene view](./images/cinemachines/cinemachines_splinetool.jpg)
 
@@ -34,11 +34,9 @@ The *SplineContainer* component lets you define points in space. They form a pat
 
 To edit the selected container you must be in the *spline context*, which appears in the toolbar at the top left of the scene view. It is offered only while a game object with a *SplineContainer* component is selected.
 
-![The spline context in the scene view toolbar](./images/cinemachines/cinemachines_insplinecontext.png)
+With the spline game object selected, choose the **Create Spline** tool from that toolbar, the last of the tools down its left-hand side, and click in the scene to place knots, which form the spline. Clicking the first knot again closes the spline into a loop.
 
-With the spline game object selected and the **Create Spline** tool chosen from that toolbar, click in the scene to place knots, and they form the spline. Clicking the first knot again closes the spline into a loop.
-
-![The spline context with the Create Spline tool selected](./images/cinemachines/cinemachines_insplinecontext_edit.png)
+![The Create Spline tool, marked in red, in the spline context toolbar](./images/cinemachines/cinemachines_insplinecontext.png)
 
 A spline can also be drawn straight from the scene view: choose **Create Spline** at the top left of the viewport and click where the camera or object is to travel.
 
