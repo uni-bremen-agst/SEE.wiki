@@ -18,10 +18,11 @@ Splines are not only for cameras. Anything can be made to ride one — see [Movi
 
 The Splines package offers, under *GameObject* → *Spline*, a number of preset shapes that can be used and reshaped for a Cinemachines scene. A free-form spline takes a few steps more.
 
-![The spline tool unselected in the scene view toolbar](./images/cinemachines/cinemachines_splinetool_inactive.jpg)
-![The spline tool selected in the scene view toolbar](./images/cinemachines/cinemachines_splinetool_active.jpg)
+The spline tool, which is always available, is the last of the tools in the palette down the left-hand side of the scene view:
 
-The spline tool, which is always available, draws a spline directly into the scene. Its knots — the individual points of a spline — are placed on whatever surface you click, a wall or a floor say; clicking into empty space places them where the cardinal planes intersect. Press <kbd>Esc</kbd> to leave the tool when the spline is finished.
+![The spline tool, marked in red, at the foot of the tool palette of the scene view](./images/cinemachines/cinemachines_splinetool.jpg)
+
+It draws a spline directly into the scene. Its knots — the individual points of a spline — are placed on whatever surface you click, a wall or a floor say; clicking into empty space places them where the cardinal planes intersect. Press <kbd>Esc</kbd> to leave the tool when the spline is finished.
 
 A spline meant for a Cinemachines scene needs a game object carrying a *SplineContainer* component, which the *CinemachinesScene* component creates for you; see [Creating and managing a Cinemachines scene](CinemachinesScene).
 
