@@ -16,25 +16,25 @@ Splines are not only for cameras. Anything can be made to ride one — see [Movi
 
 ## Drawing a spline
 
-The Splines package offers, under *GameObject* → *Spline*, a number of preset shapes that can be taken and reshaped for a Cinemachines scene. A free-form spline is drawn instead with the **Create Spline** tool, the last in the palette down the left-hand side of the scene view.
+The Splines package offers, under *GameObject* → *Spline*, a number of preset shapes that can be taken and reshaped for a Cinemachines scene. A free-form spline is drawn instead, with the **Create Spline** tool and the tool context set to *Spline*.
 
-![The Create Spline tool, marked in red, in the tool palette of the scene view](./images/cinemachines/cinemachines_splinetool.jpg)
+![The Unity editor drawing a spline of a Cinemachines scene, with the tool context and the Create Spline tool marked in the Tools overlay](./images/cinemachines/cinemachines_splinetool.jpg)
 
-The tool is always offered, but on its own it does not know which spline you mean. That is decided by the **tool context**, the button at the very top of the same palette — a cube for the default *GameObject* context, as in the picture above:
+Both live in the **Tools overlay**, the narrow column of buttons floating over the left of the scene view. Its last button is **Create Spline**; its first is the **tool context**, and that one decides what the tool does:
 
-* In the *Spline* context, the knots go into the spline you have selected. This is the case you want.
-* In the *GameObject* context, they do not. Each time you start drawing, the tool makes a game object of its own, named *Spline*, at the root of the Unity scene, and puts the knots in that — leaving the spline you meant to extend untouched.
+* In the *Spline* context — the button shows a spline curve, as in the picture — clicking in the scene adds knots to the spline you have selected.
+* In the *GameObject* context, where the button shows a cube, the selection is ignored. Every drawing makes a game object of its own, named *Spline*, at the root of the Unity scene, and the spline you meant to extend is left exactly as it was.
+
+The ordinary way round asks nothing of you: **Add Spline** switches the context to *Spline* and picks up the drawing tool itself, so after pressing it you can click straight into the scene and the knots go into the spline just made.
+
+To go back to a spline made earlier, select it under the *Splines* group of your Cinemachines scene and press **Create Spline**. The context is usually still *Spline* from before, and then that is all it takes. See [Creating and managing a Cinemachines scene](CinemachinesScene).
 
 > [!IMPORTANT]
-> Selecting the spline is not enough, and this is the mistake that costs an afternoon. Selecting a game object carrying a `SplineContainer` only makes the *Spline* context **available**; you must then switch to it. Until you do, the context is still *GameObject*, and every attempt to draw produces another stray *Spline* at the top of the hierarchy while the spline you selected never changes.
-
-So, in order: select the spline that **Add Spline** made under the *Splines* group of your Cinemachines scene, click the context button and choose *Spline*, then take **Create Spline** and click in the scene. See [Creating and managing a Cinemachines scene](CinemachinesScene).
+> If drawing produces a new *Spline* at the top of the hierarchy while the spline you selected stays unchanged, the context has gone back to *GameObject*. Switch it with the first button of the overlay and draw again. The strays can be deleted; nothing in your Cinemachines scene refers to them.
 
 Knots — the individual points of a spline — are placed on whatever surface you click, a wall or a floor say; clicking into empty space places them where the cardinal planes intersect. They form the path in the order you place them. Clicking the first knot again closes the spline into a loop, and <kbd>Esc</kbd> leaves the tool when the spline is finished.
 
 The *Spline* context also carries the tools for moving, rotating and scaling the knots of a finished spline. Those, unlike **Create Spline**, exist only inside it.
-
-Any stray *Spline* objects left at the root of the Unity scene by drawing in the wrong context can simply be deleted; nothing of your Cinemachines scene refers to them.
 
 <!-- navigation -->
 
