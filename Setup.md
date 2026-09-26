@@ -64,9 +64,9 @@ If you are using Visual Studio as an editor, it is highly recommended to install
 
 Run `Unity Hub` and log in with your user credentials. If necessary, create a new account. Wait a few seconds until your Unity license was recognized or acquire a new one. Install the latest stable version of the Unity SDK. You'll find your installations at `Installs`. Deselect the module `Microsoft Visual Studio Community 2019` if Visual Studio is already installed (e.g. with Chocolatey as described above).
 
-Add SEE to your projects (Unity Hub: `Projects` => `Add`). Close `Unity Hub` and run `Unity` (which again starts `Unity Hub`). Open the previously added project and wait until Unity finished its setup.
+Add SEE to your projects (Unity Hub: *Projects* → *Add*). Close `Unity Hub` and run `Unity` (which again starts `Unity Hub`). Open the previously added project and wait until Unity finished its setup.
 
-In order to connect Unity with your Visual Studio installation, go to `Edit` => `Preferences` => `External Tools` and select `Visual Studio 2019 (Community)` at `External Script Editor`. Test your configuration by opening a `.cs` file.
+In order to connect Unity with your Visual Studio installation, go to *Edit* → *Preferences* → *External Tools* and select `Visual Studio 2019 (Community)` at `External Script Editor`. Test your configuration by opening a `.cs` file.
 
 It's also recommended to run the `generateHook.bat` script in the root folder (simply double-click it).
 This will create a pre-commit hook which will warn you in case you try to commit any drawn code cities by mistake.
@@ -112,7 +112,7 @@ If the menu items appear too small, see _HiDPI scaling issues_.
 This will create a pre-commit hook which will warn you in case you try to commit any drawn code cities by mistake.
 
 4. Finally, [Rider](https://www.jetbrains.com/rider/), [VSCode](http://code.visualstudio.com/) or a similar IDE should be installed.
-This IDE should then be registered within the Unity editor at "Edit => Preferences => External Tools => External Script Editor".
+This IDE should then be registered within the Unity editor at *Edit* → *Preferences* → *External Tools* → *External Script Editor*.
 
 If the IDE or Unity complains about missing `.csproj` files, see the section below.
 

@@ -45,7 +45,7 @@ curl -sSL https://get.livekit.io | bash
 #### Windows
 
 You can download the LiveKit Server [here](https://github.com/livekit/livekit/releases/latest),
-choosing between the ARM or AMD. Your system architecture can be found in Windows under _Settings => System => About => Device Specification => System type_.
+choosing between the ARM or AMD. Your system architecture can be found in Windows under *Settings* → *System* → *About* → *Device Specification* → *System type*.
 
 Unpack the downloaded ZIP archive and copy the exectuable `livekit-server` contained therein wherever you want.
 

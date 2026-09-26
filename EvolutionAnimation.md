@@ -12,7 +12,7 @@ Take the [steps that are required for non-animated code cities](NonAnimatedScene
 
 In addition to the game objects described in the following, your scene must contain - as usual - a main camera with an instance of FlyCamera attached to it (see next subsection) and all other kind of game objects generally added to a SEE scene (e.g., CScapeCity, Directional Light, EventTystem).
 
-If you want to (optional, purely for the aesthetics), you can select "Window=>Rendering=>Lighting Settings" to open the lighting settings. Click on the right dotted circle next to the field "Skybox Material" to select WispySkyboxMat.
+If you want to (optional, purely for the aesthetics), you can select *Window* → *Rendering* → *Lighting Settings* to open the lighting settings. Click on the right dotted circle next to the field "Skybox Material" to select WispySkyboxMat.
 
 ## Prepare Main Camera
 
