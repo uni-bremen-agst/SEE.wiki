@@ -2,7 +2,7 @@
 
 ## Required Tools
 
-You need Unity version that is stated in the README.md on our GitHub landing page and either [Visual Studio Community Edition 2022](https://visualstudio.microsoft.com/de/downloads/) (Edition 2019 may work, too) or [JetBrains Rider](https://www.jetbrains.com/rider/).
+You need Unity version that is stated in the README.md on our GitHub landing page and either [Visual Studio Community Edition 2022](https://visualstudio.microsoft.com/de/downloads/) or [JetBrains Rider](https://www.jetbrains.com/rider/).
 We will generally use the latest minor version of Unity LTS. The exact minor version required may depend upon the branch.
 
 To be able to download Unity, you may need to [create a Unity account](https://store.unity.com/de#plans-individual) as a student or for personal use.
@@ -53,20 +53,20 @@ You can install the required tools with the Windows package manager [Chocolatey]
 ```bash
 choco install unity --yes
 choco install unity-hub --yes
-choco install visualstudio2019community --yes
+choco install visualstudio2022community --yes
 ```
 
-If you have a professional license, you may want to replace `visualstudio2019community` with `visualstudio2019professional`. The installation of Visual Studio may take quite some time. Be patient.
+If you have a professional license, you may want to replace `visualstudio2022community` with `visualstudio2022professional`. The installation of Visual Studio may take quite some time. Be patient.
 
 After installing Visual Studio, run `Visual Studio Installer` and press `Modify`. Select the package `Game development with Unity` and apply the changes with `Modify`. Run Visual Studio by pressing the `Launch` button at the main menu of `Visual Studio Installer`. Log in with your user credentials (your Microsoft account). If necessary, create a new account.
 
 If you are using Visual Studio as an editor, it is highly recommended to install the [RemoveTrailingWhitespaces](https://marketplace.visualstudio.com/items?itemName=Predelnik.RemoveTrailingWhitespaces2019) extension, which removes all trailing whitespace upon saving a file.
 
-Run `Unity Hub` and log in with your user credentials. If necessary, create a new account. Wait a few seconds until your Unity license was recognized or acquire a new one. Install the latest stable version of the Unity SDK. You'll find your installations at `Installs`. Deselect the module `Microsoft Visual Studio Community 2019` if Visual Studio is already installed (e.g. with Chocolatey as described above).
+Run `Unity Hub` and log in with your user credentials. If necessary, create a new account. Wait a few seconds until your Unity license was recognized or acquire a new one. Install the latest stable version of the Unity SDK. You'll find your installations at `Installs`. Deselect the module `Microsoft Visual Studio Community 2022` if Visual Studio is already installed (e.g. with Chocolatey as described above).
 
 Add SEE to your projects (Unity Hub: *Projects* → *Add*). Close `Unity Hub` and run `Unity` (which again starts `Unity Hub`). Open the previously added project and wait until Unity finished its setup.
 
-In order to connect Unity with your Visual Studio installation, go to *Edit* → *Preferences* → *External Tools* and select `Visual Studio 2019 (Community)` at `External Script Editor`. Test your configuration by opening a `.cs` file.
+In order to connect Unity with your Visual Studio installation, go to *Edit* → *Preferences* → *External Tools* and select `Visual Studio 2022 (Community)` at `External Script Editor`. Test your configuration by opening a `.cs` file.
 
 It's also recommended to run the `generateHook.bat` script in the root folder (simply double-click it).
 This will create a pre-commit hook which will warn you in case you try to commit any drawn code cities by mistake.
