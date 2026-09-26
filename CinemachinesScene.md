@@ -14,6 +14,17 @@ Each scene also owns a folder in the project, where its timeline and its signals
 
 ![Inspector View of the CinemachinesScenes](./images/cinemachines/cinemachines_scenes_root.jpg)
 
+## How a scene is arranged
+
+A scene sorts what it holds into four groups, which are created along with it:
+
+* *Cameras* — the Cinemachine cameras of this scene.
+* *Splines* — the routes they travel.
+* *FocusObjects* — the markers they look at.
+* *OtherObjects* — anything else the shot needs that is none of the above: a light to be switched on, a prop to be revealed, an object whose only part in the video is to be animated on the timeline.
+
+The buttons described below fill the first three. Nothing fills *OtherObjects* for you; it is a place to put things yourself, so that everything belonging to one piece of filming stays together and disappears with it.
+
 ## Creating a Cinemachines scene
 
 Select the game object carrying the *Cinemachines Root* component and press **Create new Scene**. This also creates the folder structure the scene needs in the project.
@@ -57,6 +68,22 @@ A camera aims at whatever its **Tracking Target** or **Look At Target** names, a
 Two things follow from its being an ordinary object. You can move it, and the subject of the shot moves with it — which is easier to judge than editing the camera's offsets. And you can animate it on the timeline, so that the camera's attention travels independently of the camera itself: a shot can hold still while what it watches moves, or move while what it watches holds still.
 
 Press **Create Focus Object** in the *CinemachinesScene* component. The new object appears under *FocusObjects* in the scene. Unlike the other things created here it is not selected afterwards, so that you can create several in a row and place them at your leisure.
+
+## Backing a scene up
+
+**Backup Scene** writes the whole scene — its cameras, splines, focus objects and the rest — to a prefab, under `Assets/Resources/Prefabs/Cinemachines/Scenes`, named after the Unity scene and the Cinemachines scene together.
+
+Two uses. It is a way of keeping a piece of filming you are happy with before reworking it, since each backup is written beside the last rather than over it. And it is how a piece of filming is carried to another Unity scene, or set up a second time in the same one: drag the prefab into the hierarchy and a copy of the whole arrangement appears.
+
+What does **not** survive the journey is anything naming an object outside the scene. A camera tracking a particular building refers to a building of the Unity scene it was built in, and a copy dropped into another Unity scene finds nothing under that reference. Expect to name those targets again.
+
+The copy also owns no folder of its own until it is set up, so its timeline and signals are not those of the scene it was copied from. That is deliberate: two scenes sharing one folder would have either of them able to delete the other's assets.
+
+## Deleting a scene
+
+**Delete selected scene** removes the scene from the hierarchy **and deletes its folder from the project**, timeline, signals and all. This cannot be undone, so it asks first, and the inspector names the folder that will go before you press anything.
+
+A backup made beforehand is the only way back. See above.
 
 <!-- navigation -->
 
