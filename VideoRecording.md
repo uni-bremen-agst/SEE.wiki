@@ -1,4 +1,4 @@
-To record a video for a scene in SEE, you can use the classic means provided by Unity (via the Unity Recorder Plugin) and/or its plug-in Cinemachines directly. A more convenient way is to use our own framework which provides an easier set-up for the necessary components of Cinemachines.
+To record a video for a scene in SEE, you can use the classic means provided by Unity (via the Unity Recorder Plugin) and/or its Cinemachine package directly. A more convenient way is to use our own framework, which provides an easier set-up for the necessary Cinemachine components.
 
 # Our own Cinemachines framework
 
