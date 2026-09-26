@@ -4,7 +4,6 @@ Unity's Cinemachine package lets game makers and filmmakers create and manage cu
 
 To set them up, use any one of the following:
 
- * Create a game object and add the `Cinemachines Root` component to it by hand.
  * Choose *GameObject* → *SEE* → *Cinemachines* → *Add Cinemachines Root* from the menu bar.
  * Choose *SEE* → *Cinemachines* → *Add Cinemachines Root* from the menu bar.
 
