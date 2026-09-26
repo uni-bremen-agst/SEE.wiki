@@ -33,3 +33,9 @@ Select the scene game object and press **Create Spline**. A new game object is c
 Press **Create Signal** in the *CinemachinesScene* component to create one; it is stored in the folder of the scene. Here too a suffix may be given, in the **Suffix for Object** field, which makes the signal easier to find in a drop-down menu.
 
 A signal can then be placed on the signal track of a timeline, where it invokes the function assigned to it as the timeline reaches it.
+
+<!-- navigation -->
+
+---
+
+← [Setting up Cinemachines](CinemachinesInitialSetup) | [Overview](CinemachinesIndex) | [Using the Timeline window](CinemachinesTimeline) →

@@ -45,3 +45,9 @@ See the manual page on [Orbital Follow](https://docs.unity3d.com/Packages/com.un
 The camera is moved so as to keep the **Tracking Target** at a chosen place on the screen.
 
 See the manual page on the [Position Composer](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachinePositionComposer.html).
+
+<!-- navigation -->
+
+---
+
+← [Configuring and using splines](CinemachinesSplineUsage) | [Overview](CinemachinesIndex) | [Camera rotation options](CinemachinesCameraRotation) →

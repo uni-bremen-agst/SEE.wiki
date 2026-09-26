@@ -60,3 +60,9 @@ A method of your own is written by implementing the *ISplineAutoDolly* interface
 * `void SplineAutoDolly.ISplineAutoDolly.Validate();`
 
 *SimpleSpeedController*, in `Assets/SEE/Cinemachines/Dolly/SimpleSpeedController.cs`, is an example.
+
+<!-- navigation -->
+
+---
+
+← [Creating splines](CinemachinesCreateSpline) | [Overview](CinemachinesIndex) | [Camera position options](CinemachinesCameraPosition) →

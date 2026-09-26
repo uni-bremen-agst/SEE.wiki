@@ -29,3 +29,9 @@ A spline can also be drawn straight from the scene view: choose **Create Spline*
 
 > [!NOTE]
 > A spline created that way appears as a game object named *Spline* at the root of the Unity scene, not inside the Cinemachines scene, so you will have to move it there yourself.
+
+<!-- navigation -->
+
+---
+
+← [Using the Timeline window](CinemachinesTimeline) | [Overview](CinemachinesIndex) | [Configuring and using splines](CinemachinesSplineUsage) →

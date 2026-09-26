@@ -19,3 +19,9 @@ Name every component and game object that exists only for Cinemachine clearly, s
 > [!NOTE]
 > Only one game object carrying a `Cinemachines Root` component can be active at a time.
 > Where a scene holds more than one, all but the first are disabled.
+
+<!-- navigation -->
+
+---
+
+[Overview](CinemachinesIndex) | [Creating and managing a Cinemachines scene](CinemachinesScene) →

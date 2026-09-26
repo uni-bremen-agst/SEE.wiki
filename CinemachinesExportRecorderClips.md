@@ -19,3 +19,9 @@ Where the file is written is set under `Output File` → `Path` and `File Name`.
 > [!NOTE]
 > Recording from the timeline slows the recording client down. That is deliberate: it keeps the recording at a fixed frame rate, 30 or 60 fps say.
 > Recording as the host may bring synchronization and networking trouble with it.
+
+<!-- navigation -->
+
+---
+
+← [Camera rotation options](CinemachinesCameraRotation) | [Overview](CinemachinesIndex)

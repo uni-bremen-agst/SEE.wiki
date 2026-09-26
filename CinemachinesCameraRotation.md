@@ -51,3 +51,9 @@ See the [documentation](https://docs.unity3d.com/Packages/com.unity.cinemachine@
 `Pan Tilt` follows no object at all. Its rotation is driven from outside, by user input for instance.
 
 See the [documentation](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachinePanTilt.html).
+
+<!-- navigation -->
+
+---
+
+← [Camera position options](CinemachinesCameraPosition) | [Overview](CinemachinesIndex) | [Recording a scene with the Recorder package](CinemachinesExportRecorderClips) →
