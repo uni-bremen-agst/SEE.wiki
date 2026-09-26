@@ -69,7 +69,7 @@ A signal can then be placed on the signal track of a timeline, where it invokes 
 
 ## Creating a focus object
 
-A focus object is a marker for the camera to look at.
+A focus object is a marker for the camera to look at. Alternative to a newly created focus object, you could as well use an existing game object in the scene where the camera should look at. The focus objects created here are invisible empty game objects. After creation you can move them to the location where the camera should look at.
 
 A camera aims at whatever its **Tracking Target** or **Look At Target** names, and often no object in the scene is the right thing to name. You may want the camera to hold on the gap between two buildings, on a point that drifts across the city as the shot proceeds, or on somewhere with nothing there at all. A focus object is an empty game object you put where the attention should be, and then point the camera at it.
 
