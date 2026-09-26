@@ -23,8 +23,6 @@ The Splines package offers, under *GameObject* → *Spline*, a number of preset 
 
 The spline tool, which is always available, draws a spline directly into the scene. Its knots — the individual points of a spline — are placed on whatever surface you click, a wall or a floor say; clicking into empty space places them where the cardinal planes intersect. Press <kbd>Esc</kbd> to leave the tool when the spline is finished.
 
-![The scene view toolbar before and after the spline tool is selected](./images/cinemachines/cinemachines_scene_draw_spline_tool.jpg)
-
 A spline meant for a Cinemachines scene needs a game object carrying a *SplineContainer* component, which the *CinemachinesScene* component creates for you; see [Creating and managing a Cinemachines scene](CinemachinesScene).
 
 Splines let a camera, or any other object, move along a path fixed in advance. For that to work, the scene must hold a properly defined spline.
