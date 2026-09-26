@@ -12,7 +12,7 @@ You may append a suffix to the name of the scene by typing it into the **Scene N
 
 ## Opening the timeline
 
-Press **Open Timeline** to open the timeline of the selected scene. A window opens with the scene's [TimelineAsset](https://docs.unity3d.com/Packages/com.unity.timeline@1.8/api/UnityEngine.Timeline.TimelineAsset.html) selected and locked.
+Select the newly created scene object in the hierarchy and press **Open Timeline** to open the timeline of the selected scene. A window opens with the scene's [TimelineAsset](https://docs.unity3d.com/Packages/com.unity.timeline@1.8/api/UnityEngine.Timeline.TimelineAsset.html) selected and locked.
 
 ## Creating a Cinemachine camera
 
