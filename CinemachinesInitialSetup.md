@@ -9,7 +9,7 @@ To set them up, use any one of the following:
 
 ![Adding a Cinemachines root from the SEE menu](./images/cinemachines/cinemachines_root_creation.jpg)
 
-The editor may freeze for a moment while the asset database is updated.
+It may take a moment until the asset database is updated. In the GameObject hierarchy a new GameObject named "CinemachinesRoot" should show up. Select it and you should see the following components in the Unity Inspector.
 
 ![A Cinemachines root in the inspector](./images/cinemachines/cinemachines_root.png)
 
