@@ -27,7 +27,7 @@ The buttons described below fill the first three. Nothing fills *OtherObjects* f
 
 ## Creating a Cinemachines scene
 
-Select the game object carrying the *Cinemachines Root* component and press **Create new Scene**. This also creates the folder structure the scene needs in the project.
+Select the game object carrying the *Cinemachines Root* component and press **Add Scene**. This also creates the folder structure the scene needs in the project.
 
 You may append a suffix to the name of the scene by typing it into the **Scene Name** field first.
 
@@ -45,7 +45,7 @@ To add one, select the scene it is to belong to and press **Add Camera**. You ma
 
 A spline is the route a camera travels; see [Creating and modifying a spline](CinemachinesCreateSpline) for what one is for and how to draw it.
 
-Select the scene game object and press **Create Spline**. A new game object is created with a *SplineContainer* component attached.
+Select the scene game object and press **Add Spline**. A new game object is created with a *SplineContainer* component attached.
 
 ## Creating a signal
 
@@ -55,7 +55,7 @@ The timeline moves cameras by itself, but it cannot know what else a shot needs 
 
 [Signals](https://docs.unity3d.com/Packages/com.unity.timeline@1.8/api/UnityEngine.Timeline.SignalAsset.html) are therefore how a video stops being only camerawork and starts driving the scene it films.
 
-Press **Create Signal** in the *CinemachinesScene* component to create one; it is stored in the folder of the scene. Here too a suffix may be given, in the **Suffix for Object** field, which makes the signal easier to find in a drop-down menu.
+Press **Add Signal** in the *CinemachinesScene* component to create one; it is stored in the folder of the scene. Here too a suffix may be given, in the **Suffix for Object** field, which makes the signal easier to find in a drop-down menu.
 
 A signal can then be placed on the signal track of a timeline, where it invokes the function assigned to it as the timeline reaches it.
 
@@ -67,7 +67,7 @@ A camera aims at whatever its **Tracking Target** or **Look At Target** names, a
 
 Two things follow from its being an ordinary object. You can move it, and the subject of the shot moves with it — which is easier to judge than editing the camera's offsets. And you can animate it on the timeline, so that the camera's attention travels independently of the camera itself: a shot can hold still while what it watches moves, or move while what it watches holds still.
 
-Press **Create Focus Object** in the *CinemachinesScene* component. The new object appears under *FocusObjects* in the scene. Unlike the other things created here it is not selected afterwards, so that you can create several in a row and place them at your leisure.
+Press **Add Focus Object** in the *CinemachinesScene* component. The new object appears under *FocusObjects* in the scene. Unlike the other things created here it is not selected afterwards, so that you can create several in a row and place them at your leisure.
 
 ## Backing a scene up
 
