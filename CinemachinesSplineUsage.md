@@ -67,7 +67,7 @@ A method of your own is written by implementing the *ISplineAutoDolly* interface
 * `void SplineAutoDolly.ISplineAutoDolly.Reset();`
 * `void SplineAutoDolly.ISplineAutoDolly.Validate();`
 
-*SimpleSpeedController*, in `Assets/SEE/Cinemachines/Dolly/SimpleSpeedController.cs`, is an example.
+*SpeedProfile*, in `Assets/SEE/Cinemachines/Dolly/SpeedProfile.cs`, is an example.
 
 <!-- navigation -->
 
