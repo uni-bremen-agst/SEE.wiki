@@ -2,9 +2,11 @@
 
 ![The Cinemachine Camera component with its position options](./images/cinemachines/cinemachines_camera-component_position-menu.png)
 
-**Position Control**, under **Procedural Components**, positions the camera at runtime according to some condition, usually its relation to the **Tracking Target** or to another object.
+**Position Control**, under **Procedural Components**, decides where the camera is at each moment. This is the same dropdown the previous page reached into: `Spline Dolly` is one of its entries, and choosing it is what puts a camera on a spline.
 
-Cinemachine offers several methods, each for a different purpose.
+The other entries answer a different question. A spline settles the camera's route in advance, which is what a planned demonstration wants. The rest tie the camera to the **Tracking Target** and let it be led by whatever that object does — which is what you need when the thing being filmed is not something you have scripted: a player's avatar walking the city, another participant in a multi-user session, an object whose movement is driven from elsewhere. You cannot draw a spline for a route nobody has decided yet.
+
+Where the camera *looks* is a separate choice, made under **Rotation Control** and described in [Camera rotation options](CinemachinesCameraRotation). The two are independent, so a camera may travel a spline of your drawing while holding an avatar in frame.
 
 ## Methods
 
@@ -20,9 +22,9 @@ See [the manual page](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.
 
 ### Spline Dolly
 
-The camera takes its position from a game object carrying a `Spline Container` component with a spline defined in it, and so moves along a fixed path. It can sit at one place on that path or be moved along it by the **Automatic Dolly** option.
+The camera takes its position from a game object carrying a `Spline Container` component, and so travels a route fixed in advance. It can sit at one place on that route or be carried along it by the **Automatic Dolly** option.
 
-See the [Cinemachine manual](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineSplineDolly.html), or [Moving cameras and objects along splines](CinemachinesSplineUsage) in this wiki.
+This is the method the previous page is about. For assigning the spline, moving along it automatically and setting the pace, see [Moving cameras and objects along splines](CinemachinesSplineUsage); the [Cinemachine manual](https://docs.unity3d.com/Packages/com.unity.cinemachine@6.6/manual/CinemachineSplineDolly.html) covers the component's remaining options.
 
 ### Hard Lock to Target
 

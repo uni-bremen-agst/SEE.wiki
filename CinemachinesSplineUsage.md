@@ -97,6 +97,12 @@ A method of your own is written by implementing the *ISplineAutoDolly* interface
 
 [Speed Profile](#speed-profile) above is an example, and its source is the shortest way to see what the four amount to in practice.
 
+## When a spline is not the answer
+
+Everything on this page hangs on one choice: `Spline Dolly`, under **Procedural Components** → **Position Control**. It is one entry of several, and it suits a shot whose route you settle yourself, which is most of a planned demonstration.
+
+It cannot help where the camera has to follow something whose movement is not yours to decide — a player's avatar walking the city, or anything else driven from outside the timeline. There is no route to draw. The other entries of that dropdown tie the camera to a target instead, and are described in [Camera position options](CinemachinesCameraPosition), which comes next.
+
 <!-- navigation -->
 
 ---
