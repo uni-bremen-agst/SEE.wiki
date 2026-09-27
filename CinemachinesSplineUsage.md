@@ -48,6 +48,34 @@ There is no one unit for it. Cinemachine defines the property as a speed "in cur
 
 `Distance` is usually the one to want. It is the only one of the three in which the camera's speed through the city does not depend on how the spline happened to be drawn: lengthening a route in `Normalized` makes the camera faster, and adding a knot in `Knot` makes it slower, where in `Distance` neither changes anything.
 
+### Speed Profile
+
+`Fixed Speed` travels the whole route at one pace. Where that is wrong — a fly-through that should crawl past what is worth seeing and get the approach over with — `Speed Profile` divides the spline into sectors and gives each a speed of its own. One camera and one spline still, with the pace written down rather than assembled afterwards out of several shots.
+
+This one is ours rather than Cinemachine's; its source is `Assets/SEE/Cinemachines/Dolly/SpeedProfile.cs`.
+
+**Speed List** holds the sectors, each of them two numbers:
+
+* **Sector Start** — where the sector begins, as a fraction of the spline: 0 is the start and 1 the end. A fraction rather than a distance, so that redrawing the route does not shift the sectors off the places they were meant for.
+* **Sector Speed** — the speed travelled while that sector is in force, in the same units as `Fixed Speed` above and so governed by the same `Spline Position` setting.
+
+The sector in force is the last one to have begun. The order they are listed in makes no difference, but one of them must begin at 0: a position before every sector belongs to none of them, and there is then no speed to travel at.
+
+**Easing** is the stretch, again as a fraction of the spline, over which a sector works up to its speed from the speed of the one before it. At 0 the speed changes from one frame to the next, which on film reads as a jolt rather than as a change of pace. The run-up begins at the boundary and is cut short where the next sector begins, so a sector shorter than the easing still arrives at its speed by its own end. The first sector has nothing to ease away from and begins at its own.
+
+A slow look at the city between two brisker stretches, with `Spline Position` set to `Distance`:
+
+| Sector Start | Sector Speed |
+| --- | --- |
+| 0 | 20 |
+| 0.3 | 4 |
+| 0.7 | 20 |
+
+With **Easing** at 0.05 the camera slows into the city over the twentieth of the route before it, holds that pace across the middle, and gathers speed again after.
+
+> [!NOTE]
+> Where the profile cannot be followed the camera stays where it is, rather than travelling at some speed you did not ask for, and the console says why: an empty speed list, no sector at or before the current position, a sector whose speed is zero or less, or a dolly with no spline. Each is reported once rather than once a frame.
+
 ### Nearest Point to Target
 
 Where the camera or object is to follow its view target closely, set the method to `Nearest Point to Target`. The target is the one named by the `Tracking Target` property of the `Cinemachine Camera` component.
@@ -67,7 +95,7 @@ A method of your own is written by implementing the *ISplineAutoDolly* interface
 * `void SplineAutoDolly.ISplineAutoDolly.Reset();`
 * `void SplineAutoDolly.ISplineAutoDolly.Validate();`
 
-*SpeedProfile*, in `Assets/SEE/Cinemachines/Dolly/SpeedProfile.cs`, is an example.
+[Speed Profile](#speed-profile) above is an example, and its source is the shortest way to see what the four amount to in practice.
 
 <!-- navigation -->
 
