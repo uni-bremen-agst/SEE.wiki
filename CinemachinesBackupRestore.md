@@ -36,16 +36,16 @@ The entry refuses where the Unity scene already holds a root, only one being sup
 
 ### What comes back, and what does not
 
-The timelines and the signals come back, because they were never in the Unity scene to begin with: they are project assets under `Assets/Cinemachines/Scenes`, and the backup refers to them. The two render textures are project assets as well.
+The timelines and the signals come back, because a backup holds copies of its own, written beside the prefab, and restoring copies them into the folder the restored scene is given. So the backup does not depend on the scene it was made from — deleting that scene afterwards leaves it whole — and the restored scene does not depend on the backup: restore one twice and you have two videos that can be edited apart. The two render textures are project assets and were never in question.
 
-What cannot come back is every reference pointing *out* of the root and into the Unity scene — a camera whose **Tracking Target** is a building of the city, a signal reaction calling a method on the code city. A prefab cannot hold a reference to an object of a scene, so these are dropped as it is written.
+References pointing *out* of the root and into the Unity scene are the awkward case — a camera whose **Tracking Target** is a building of the city, a signal reaction calling a method on the code city. A prefab cannot hold a reference to an object of a scene, so these are dropped as it is written. What is kept in their place is a note of each: the game object that held it, the property it sat in, and the name of the object it pointed at.
+
+Restoring uses those names. Where the Unity scene holds exactly one object of the name recorded, the reference is put back and the console says what it now points at. Where it does not, the property is left empty, and a warning names the game object needing attention and why nothing could be done for it — nothing of that name, or several of it, or the property no longer there. The dialog counts both and lists only what is left to do.
 
 > [!NOTE]
-> They are not dropped silently. What each property held is written down as the backup is taken, while it is still known, and restoring lists them: where each sat, which property it was, and what it named. The same list goes to the console. Work through it before filming again.
+> Exactly one. Two objects of a name would make it a guess, and a guess that looks like a restoration is worse than an empty property, which at least shows that something is wanted there.
 
-In the scenario this is all for — a new kind of code-city visualization — those references could not have survived in any case, the objects they named having been rebuilt.
-
-A backup holds its own copy of each scene's timeline and signals, written beside the prefab, and restoring copies them out again into the folder the restored scene is given. So the backup does not depend on the scene it was made from, and the scene it is restored into does not depend on the backup: restore one twice and you have two videos that can be edited apart.
+This is what makes the whole exercise pay off for the case it was built for. Re-shooting after a change to the code city works because a rebuilt city gives the same names to the same code: the building called `T:SEE.Utils.Filenames@…` is that class however the city is drawn, so a camera set to track it finds it again. And where a warning does appear it is usually telling you something true about the change — that the class a shot was built around is no longer there.
 
 ## Keeping a single scene
 

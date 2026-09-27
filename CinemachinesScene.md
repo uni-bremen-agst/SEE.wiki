@@ -87,7 +87,7 @@ To bring one back, select the Cinemachines root, choose the stored scene in its 
 
 To store a whole video rather than one of its scenes — which is what is wanted before a Unity scene is committed without any filming in it — back up the root instead. See [Backing up and restoring](CinemachinesBackupRestore).
 
-What does **not** survive the journey is anything naming an object outside the scene. A camera tracking a particular building refers to a building of the Unity scene it was built in, and a copy dropped into another Unity scene finds nothing under that reference. Expect to name those targets again.
+References to objects outside the scene are dropped as the prefab is written — a camera tracking a particular building names a building of the Unity scene it was built in, and a prefab cannot hold that. The name is noted instead, and bringing the backup back looks it up: where the Unity scene you land in holds one object of that name, the reference is put back for you. Carried into a *different* Unity scene that has no such building, it cannot be, and you are told which cameras are left wanting a target. See [Backing up and restoring](CinemachinesBackupRestore).
 
 The backup takes a copy of the scene's timeline and signals with it, stored beside the prefab, and bringing it back copies them into a folder of the restored scene's own. So a backup does not depend on the scene it was made from — deleting that scene afterwards leaves it whole — and a restored scene does not depend on the backup. Two scenes never share one folder, which would leave either of them able to delete the other's assets.
 
