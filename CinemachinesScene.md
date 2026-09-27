@@ -81,18 +81,24 @@ Press **Add Focus Object** in the *CinemachinesScene* component. The new object 
 
 **Backup Scene** writes the whole scene — its cameras, splines, focus objects and the rest — to a prefab, under `Assets/Resources/Prefabs/Cinemachines/Scenes`, named after the Unity scene and the Cinemachines scene together.
 
-Two uses. It is a way of keeping a piece of filming you are happy with before reworking it, since each backup is written beside the last rather than over it. And it is how a piece of filming is carried to another Unity scene, or set up a second time in the same one: drag the prefab into the hierarchy and a copy of the whole arrangement appears.
+Two uses. It is a way of keeping a piece of filming you are happy with before reworking it, since each backup is written beside the last rather than over it. And it is how a piece of filming is carried to another Unity scene, or set up a second time in the same one.
+
+To bring one back, select the Cinemachines root, choose the stored scene in its **Backup** field and press **Add Scene from Backup**.
+
+To store a whole video rather than one of its scenes — which is what is wanted before a Unity scene is committed without any filming in it — back up the root instead. See [Backing up and restoring](CinemachinesBackupRestore).
 
 What does **not** survive the journey is anything naming an object outside the scene. A camera tracking a particular building refers to a building of the Unity scene it was built in, and a copy dropped into another Unity scene finds nothing under that reference. Expect to name those targets again.
 
 The copy also owns no folder of its own until it is set up, so its timeline and signals are not those of the scene it was copied from. That is deliberate: two scenes sharing one folder would have either of them able to delete the other's assets.
 
-> [!WARNING]
-> A backup lands under `Assets/Resources/Prefabs/Cinemachines/Scenes`, and the folders above it are in git. The backup itself is not to be: it is working material of yours, like the scene it was made from. Mind `git status` after backing one up, and see [Setting up a Unity scene for Cinemachine](CinemachinesInitialSetup) on what does and does not belong in the repository.
+A backup lands under `Assets/Resources/Prefabs/Cinemachines/Scenes`, which git ignores, as it ignores the scene folders. The framework itself is in the repository; what you generate with it is yours and stays on your machine. Add one deliberately if you mean a colleague to have it.
 
 ## Deleting a scene
 
 **Delete Scene** removes the scene from the hierarchy **and deletes its folder from the project**, timeline, signals and all. This cannot be undone, so it asks first, and the inspector names the folder that will go before you press anything.
+
+> [!WARNING]
+> It takes the timeline with it, and a backup of this scene refers to that timeline rather than holding a copy. Deleting a scene you have backed up therefore leaves the backup with its cameras and splines and no sequence. To clear a Unity scene without losing anything, delete the game objects from the hierarchy instead; that touches no asset. See [Backing up and restoring](CinemachinesBackupRestore).
 
 A backup made beforehand is the only way back. See above.
 
