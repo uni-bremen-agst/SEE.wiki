@@ -20,7 +20,7 @@ Only the Cinemachines root is saved. Anything you changed elsewhere in the scene
 
 ## Restoring
 
-Open the Unity scene the backup belongs to and choose *SEE* → *Cinemachines* → *Restore Cinemachines Root*. The entry is greyed out unless the scene in front of you has a backup, so it cannot be applied to the wrong scene.
+Open the Unity scene the backup belongs to and choose *SEE* → *Cinemachines* → *Recover Play-Mode Changes*. The entry is greyed out unless the scene in front of you has a backup, so it cannot be applied to the wrong scene.
 
 You are asked to confirm, and then:
 
