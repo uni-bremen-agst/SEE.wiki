@@ -89,7 +89,7 @@ To store a whole video rather than one of its scenes — which is what is wanted
 
 What does **not** survive the journey is anything naming an object outside the scene. A camera tracking a particular building refers to a building of the Unity scene it was built in, and a copy dropped into another Unity scene finds nothing under that reference. Expect to name those targets again.
 
-The copy also owns no folder of its own until it is set up, so its timeline and signals are not those of the scene it was copied from. That is deliberate: two scenes sharing one folder would have either of them able to delete the other's assets.
+The backup takes a copy of the scene's timeline and signals with it, stored beside the prefab, and bringing it back copies them into a folder of the restored scene's own. So a backup does not depend on the scene it was made from — deleting that scene afterwards leaves it whole — and a restored scene does not depend on the backup. Two scenes never share one folder, which would leave either of them able to delete the other's assets.
 
 A backup lands under `Assets/Resources/Prefabs/Cinemachines/Scenes`, which git ignores, as it ignores the scene folders. The framework itself is in the repository; what you generate with it is yours and stays on your machine. Add one deliberately if you mean a colleague to have it.
 
@@ -97,10 +97,9 @@ A backup lands under `Assets/Resources/Prefabs/Cinemachines/Scenes`, which git i
 
 **Delete Scene** removes the scene from the hierarchy **and deletes its folder from the project**, timeline, signals and all. This cannot be undone, so it asks first, and the inspector names the folder that will go before you press anything.
 
-> [!WARNING]
-> It takes the timeline with it, and a backup of this scene refers to that timeline rather than holding a copy. Deleting a scene you have backed up therefore leaves the backup with its cameras and splines and no sequence. To clear a Unity scene without losing anything, delete the game objects from the hierarchy instead; that touches no asset. See [Backing up and restoring](CinemachinesBackupRestore).
+A backup made beforehand is the only way back, and it is a way back: a backup carries its own copy of the timeline and the signals, so deleting the scene afterwards leaves it whole. Without one, the sequence goes with the folder.
 
-A backup made beforehand is the only way back. See above.
+To clear a Unity scene of its filming rather than dispose of a scene for good, delete the game objects from the hierarchy instead. That touches no asset at all. See [Backing up and restoring](CinemachinesBackupRestore).
 
 <!-- navigation -->
 

@@ -24,8 +24,9 @@ Everything under the root goes with it: the brains, the control camera, and each
 
 Select *CinemachinesRoot* in the hierarchy, delete it, and save the Unity scene.
 
-> [!WARNING]
-> Clear the scene that way, and not with **Delete Scene** or **Reset Cinemachines**. Those two are the only operations in the framework that delete assets, and both remove the folder holding a scene's `Timeline.playable` and its signals — which is exactly what your backup points at. A backup whose timeline has been deleted still has the cameras and the splines, and none of the sequence. Deleting the game object touches no asset at all.
+Deleting the game object touches no asset: the scene folders under `Assets/Cinemachines/Scenes` stay where they are, and git ignores them, so nothing of them reaches the repository either way.
+
+**Delete Scene** and **Reset Cinemachines** would go further and remove those folders, timelines and signals and all. That is safe once a backup exists, a backup holding copies of its own, but it is more than clearing the Unity scene calls for, and it cannot be undone. Deleting the game object is the lighter and the more reversible of the two.
 
 ### Bringing it back
 
@@ -44,8 +45,7 @@ What cannot come back is every reference pointing *out* of the root and into the
 
 In the scenario this is all for — a new kind of code-city visualization — those references could not have survived in any case, the objects they named having been rebuilt.
 
-> [!NOTE]
-> One rough edge. A restored scene gets a new, empty folder for its signals, while its timeline stays the asset the backup refers to rather than a copy of it. Restore the same backup twice and both copies drive one timeline.
+A backup holds its own copy of each scene's timeline and signals, written beside the prefab, and restoring copies them out again into the folder the restored scene is given. So the backup does not depend on the scene it was made from, and the scene it is restored into does not depend on the backup: restore one twice and you have two videos that can be edited apart.
 
 ## Keeping a single scene
 
