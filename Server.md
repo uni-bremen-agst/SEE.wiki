@@ -1,4 +1,5 @@
 SEE has another project for creating and managing dedicated server instances.
+For deployment we are using Docker.
 
 This project can be found [here](https://github.com/uni-bremen-agst/SEE-Server).
 
@@ -11,6 +12,7 @@ git clone https://github.com/uni-bremen-agst/SEE-Server.git
 # or git clone git@github.com:uni-bremen-agst/SEE-Server.git
 cd SEE-Server
 ```
+You can then choose to either use the prebuild images or build them by yourself.
 
 ## Pull Container Images
 
@@ -20,15 +22,6 @@ To pull the Backend and Frontend images as well as the Traefik reverse proxy, ex
 docker compose pull
 # or using Podman Compose
 podman-compose pull
-```
-
-You also need to pull the actual SEE game server image, which is not part of the compose file, as it is indirectly spawned by the back-end container.
-This image needs to be available on the Docker/Podman instance that is made available to the Backend (cmp. `DOCKER_SOCKET`).
-
-```sh
-docker pull ghcr.io/uni-bremen-agst/see-gameserver:latest
-# or using Podman
-podman pull ghcr.io/uni-bremen-agst/see-gameserver:latest
 ```
 
 ## Build Container Images
@@ -41,10 +34,20 @@ docker compose build
 podman-compose build
 ```
 
+You also need the actual SEE game server image, which is not part of the compose file, as it is indirectly spawned by the back-end container.
+This image needs to be available on the Docker/Podman instance that is made available to the Backend (cmp. `DOCKER_SOCKET`).
+
+It is recommended to use the prebuilt images here:
+
+```sh
+docker pull ghcr.io/uni-bremen-agst/see-gameserver:latest
+# or using Podman
+podman pull ghcr.io/uni-bremen-agst/see-gameserver:latest
+```
+
 ## Create Data Directory
 
-The data directory will be mounted into the Backend container to store persistent data.
-
+The data directory will be mounted into the backend container to store persistent data.
 From the repository root, execute:
 
 ```sh
