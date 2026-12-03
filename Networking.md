@@ -65,4 +65,4 @@ new HelloWorldAction().Execute(null);
 ## Dependencies
 
 - General networking: [NetworkComms.Net](https://www.networkcomms.net/)
-- Voice and text chat: [Vivox](https://unity.com/products/vivox)
+- Voice and text chat: [Dissonance](https://assetstore.unity.com/packages/tools/audio/dissonance-voice-chat-70078) [LiveKit](https://livekit.com/)
