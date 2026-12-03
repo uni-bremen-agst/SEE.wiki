@@ -42,7 +42,8 @@
 * [Thorsten Friedewold and Simon Leykum: Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus](literature/BA_Friedewold_Leykum.pdf "Entwicklung einer Client-Server-Lösung für den SEE-Multiplayer-Modus")
 * [Michel Krause: Integration eines interaktiven Whiteboards (Drawable) für SEE](literature/MA_Michel_Krause.pdf "Integration eines interaktiven
 Whiteboards (Drawable) für SEE")
-* Hannes Lennart Kuß: Visualisierung von Git-Repositories mit SEE
+* [Hannes Lennart Kuß: Visualisierung von Git-Repositories mit SEE](literature/BA_Hannes_Kuss.pdf "Visualisierung von Git-Repositories mit SEE")
+* 
 * Leon Erhardt: Ein Vergleich von Attract-Funktionen für die Reflexionsanalyse hinsichtlich Struktur, Code-Termen und interaktive Nutzung
 * [Ferdinand Rohlfing: Debug Adapter Protocol](literature/BA_Ferdinand_Rohlfing.pdf "Ferdinand Rohlfing: Debug Adapter Protocol")
 
