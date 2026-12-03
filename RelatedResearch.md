@@ -43,7 +43,6 @@
 * [Michel Krause: Integration eines interaktiven Whiteboards (Drawable) für SEE](literature/MA_Michel_Krause.pdf "Integration eines interaktiven
 Whiteboards (Drawable) für SEE")
 * [Hannes Lennart Kuß: Visualisierung von Git-Repositories mit SEE](literature/BA_Hannes_Kuss.pdf "Visualisierung von Git-Repositories mit SEE")
-* 
 * Leon Erhardt: Ein Vergleich von Attract-Funktionen für die Reflexionsanalyse hinsichtlich Struktur, Code-Termen und interaktive Nutzung
 * [Ferdinand Rohlfing: Debug Adapter Protocol](literature/BA_Ferdinand_Rohlfing.pdf "Ferdinand Rohlfing: Debug Adapter Protocol")
 
