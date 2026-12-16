@@ -46,7 +46,15 @@ The imported files should be checked into our Git repository.
 
 # Configure the prefab variant for player
 
-Open the prefab variant for the new player avatar and select the top-most game object in the hierarchy. Then select the menu entry _SEE/Configure CC5 Avatar_. This will automate the following steps, which are described below only for documentation purposes. You should not need to apply them manually.
+Open the prefab variant for the new player avatar and select the top-most game object in the hierarchy. Then select the menu entry _SEE/Prepare CC5 Avatar_. This will automate the following steps, which are described below only for documentation purposes. You should not need to apply them manually.
+
+## Configure texture streaming
+
+The _SEE/Prepare CC5 Avatar_ command also enables mipmap streaming for imported 2D textures used by the avatar's renderer materials, including inactive child objects. Textures without mipmaps are left unchanged.
+
+When runtime texture streaming is enabled, Unity loads the mip levels needed for the current camera view to reduce texture memory usage. The main menu's character preview enables runtime texture streaming automatically.
+
+The original texture images and their asset GUIDs remain unchanged. The import setting is stored as `streamingMipmaps: 1` in each affected texture's `.meta` file. Check in these `.meta` changes together with the avatar assets.
 
 ## Configure the animator
 
